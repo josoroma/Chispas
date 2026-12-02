@@ -63,6 +63,7 @@ export const LUGARES = {
   SENDERO: 'a narrow path where the rainforest touches the beach: giant leaves, tree roots, heliconias, little crabs on the sand',
   LA_PANGA: 'the mouth of a small creek on a Caribbean beach at dusk: an old turquoise wooden rowboat with peeling paint, no mast and no sail, lying stranded on the sand under a big sea-almond tree; rainforest on one side, calm sea on the other',
   LA_PANGA_NOCHE: 'the mouth of a small creek on a Caribbean beach at nightfall: an old turquoise wooden rowboat stranded on the sand under a sea-almond tree; fireflies glowing at the edge of the rainforest on one side, the sea sparkling with the last light on the other',
+  LA_PANGA_DIA: 'the mouth of a small creek on a Caribbean beach, by day: an old turquoise wooden rowboat with peeling paint, no mast and no sail, lying stranded on the pale sand under a big sea-almond tree; rainforest on one side, calm turquoise sea on the other',
   FERIA: 'a Saturday farmers\' market in a village square by the sea: colorful awnings, bunting, wooden stalls with tropical fruit, bread and cacao',
   COCINA_MISS_HAZEL: 'a Caribbean wooden kitchen painted yellow and green: a high shelf with glass jars, a wood stove, a window with lace curtains, coconut bread on the table',
   RIO_ARRIBA: 'a Bribri home up in the mountains of Talamanca: a clearing in the rainforest, a thatched conical house, cacao trees with yellow and red pods growing from the trunks, a river below',

@@ -88,6 +88,10 @@ Para que la acción funcione:
 - **Un animal cargado suele salir doble.** Si Cinco va en brazos o metido en algo, el modelo a veces pinta además otro Cinco de pie, igual al de su retrato. Lo seguro es dejarlo en el suelo, al lado o a los pies de alguien («At her feet stands {CINCO}»). Cuando la viñeta exige que vaya cargado (el estornudo), cuente con un repintado.
 - **Nombre a cada personaje una vez por lo que hace**, y no vuelva a él tres oraciones después: cada mención nueva es una oportunidad de que aparezca repetido.
 - **No reparta objetos entre dos**: «she points at him with her pencil» terminó con el lápiz en la mano de la otra niña. Un gesto por personaje, con sus propias manos.
+- **Isa al lado de otro niño le pega la mochila y las botas rojas.** Dele a cada uno una pose distinta, con las manos ocupadas; si no alcanza, diga lo que el otro *no* lleva («she carries no backpack and wears flat open sandals»). No es infalible: con los tres sentados en fila lo empeoró.
+- **Un objeto suelto termina en la mano de alguien** (la cuerda de un papalote, un lápiz) si esa mano no tiene otra cosa que hacer. Ocúpele las manos: «hands clasped under her chin».
+- **Las cantidades exactas se describen por lo que falta.** «One single coin» da varias; «the jar is empty except for one single golden coin lying alone at the bottom» da una. «Holding up one jar with her two hands» da un tarro en cada mano; «hugging one jar against her chest with both arms» da uno.
+- **Algo que une a tres personajes (una cuerda, una red) les cruza los rasgos.** Con dos sale limpio: deje al tercero en el texto.
 
 ## Acotaciones
 
