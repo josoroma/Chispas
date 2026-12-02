@@ -1,0 +1,17 @@
+{
+  "semilla": "ejemplo-estornudo",
+  "ancho": 900,
+  "alto": 620,
+  "fondo": "cocina",
+  "personajes": [
+    { "id": "ISA", "x": 0.26, "pose": "abierto", "expresion": "alegre", "mirada": 0.6 },
+    { "id": "CINCO", "x": 0.52, "expresion": "estornudo" },
+    { "id": "NAMU", "x": 0.74, "pose": "cruzados", "expresion": "serio", "mirada": -0.6 },
+    { "extra": "niña de las trenzas", "x": 0.92, "fila": "fondo", "expresion": "sorpresa" }
+  ],
+  "globos": [
+    { "de": "ISA", "texto": "Nadie se da cuenta. ¡Nadie viene nunca por su tarro!" },
+    { "de": "NAMU", "texto": "¿Esa plata es suya?" }
+  ],
+  "onomatopeyas": [{ "texto": "¡¡ACHÍS!!", "x": 0.52, "y": 0.5, "color": "#f7c531", "giro": -7 }]
+}

@@ -1,0 +1,295 @@
+/* Tokens del tema Luma (shadcn), copiados de docs/Design-Common.md de josoroma/OhMyOrch. No editar a mano. */
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.488 0.243 264.376);
+  --primary-foreground: oklch(0.97 0.014 254.604);
+  --secondary: oklch(0.967 0.001 286.375);
+  --secondary-foreground: oklch(0.21 0.006 285.885);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.845 0.143 164.978);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.596 0.145 163.225);
+  --chart-4: oklch(0.508 0.118 165.612);
+  --chart-5: oklch(0.432 0.095 166.913);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.546 0.245 262.881);
+  --sidebar-primary-foreground: oklch(0.97 0.014 254.604);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.424 0.199 265.638);
+  --primary-foreground: oklch(0.97 0.014 254.604);
+  --secondary: oklch(0.274 0.006 286.033);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.845 0.143 164.978);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.596 0.145 163.225);
+  --chart-4: oklch(0.508 0.118 165.612);
+  --chart-5: oklch(0.432 0.095 166.913);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.623 0.214 259.815);
+  --sidebar-primary-foreground: oklch(0.97 0.014 254.604);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+/* Estilos de Chispas sobre los tokens Luma (luma.css, que va antes en el archivo publicado).
+   La estructura (encabezado, índice lateral, botón de tema) sigue la de la guía de OhMyOrch. */
+:root {
+  color-scheme: light;
+  --radius-sm: calc(var(--radius) * .6);
+  --radius-md: calc(var(--radius) * .8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --link: var(--primary);
+  --shadow-soft: 0 2px 5px oklch(0 0 0 / 3%), 0 12px 32px oklch(0 0 0 / 4%);
+  --papel: #fffdf6;
+  --pj: var(--primary);
+  --pj-con: black;
+  --pj-cuanto: 78%;
+  --pj-texto: var(--link);
+  --josoroma-primary: #c92b60;
+  --josoroma-accent: #087fa9;
+  /* Colores del logotipo de Chispas: solo para las onomatopeyas y la chispa. */
+  --chispa-1: #e8443a; --chispa-2: #f5892a; --chispa-3: #f7c531; --chispa-4: #3fa56b; --chispa-5: #22b8b0;
+}
+.dark {
+  color-scheme: dark;
+  --link: var(--sidebar-primary);
+  --shadow-soft: 0 2px 5px oklch(0 0 0 / 12%), 0 12px 32px oklch(0 0 0 / 12%);
+  --pj-con: white;
+  --pj-cuanto: 52%;
+  --josoroma-primary: #f0639a;
+  --josoroma-accent: #3fb6dd;
+}
+* { box-sizing: border-box; }
+/* El color del nombre de cada personaje se calcula donde está su clase (.de-ISA…): una variable
+   calculada en :root ya llega resuelta y no vería el --pj de cada uno. */
+[class^="de-"], [class*=" de-"] { --pj-texto: color-mix(in oklch, var(--pj) var(--pj-cuanto), var(--pj-con)); }
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+body { margin: 0; background: var(--background); color: var(--foreground); font: 17px/1.75 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--link); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--ring); outline-offset: 4px; border-radius: var(--radius-sm); }
+::selection { color: var(--primary-foreground); background: var(--primary); }
+.skip-link { position: absolute; top: -8rem; left: 1rem; background: var(--popover); color: var(--popover-foreground); padding: .7rem 1rem; border: 1px solid var(--border); border-radius: var(--radius-lg); z-index: 10; }
+.skip-link:focus { top: 1rem; }
+
+/* Encabezado */
+.site-header { max-width: 1320px; margin: auto; padding: 1rem 2.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; border-bottom: 1px solid var(--border); }
+.marca { display: block; line-height: 0; }
+.marca img { height: 44px; width: auto; }
+.site-header nav { display: flex; align-items: center; gap: 1.25rem; font-size: .85rem; }
+.site-header nav a { text-decoration: none; color: var(--muted-foreground); }
+.site-header nav a:hover { color: var(--foreground); }
+.theme-toggle { min-height: 36px; font-size: .78rem; font-weight: 550; color: var(--foreground); border: 1px solid var(--input); background: var(--card); border-radius: 999px; padding: .35rem .85rem; box-shadow: 0 1px 2px oklch(0 0 0 / 4%); }
+.theme-toggle:hover { background: var(--accent); color: var(--accent-foreground); }
+
+/* Disposición de una historia: índice lateral y columna de lectura */
+.layout { display: grid; grid-template-columns: 220px minmax(0, 820px); gap: 3rem; max-width: 1320px; margin: 0 auto; padding: 3rem 2.5rem 2rem; justify-content: center; }
+.contents { position: sticky; top: 1.5rem; align-self: start; max-height: calc(100vh - 3rem); overflow-y: auto; scrollbar-width: thin; padding: 1.15rem; color: var(--sidebar-foreground); background: var(--sidebar); border: 1px solid var(--sidebar-border); border-radius: var(--radius-3xl); box-shadow: var(--shadow-soft); }
+.contents summary { font-size: .72rem; font-weight: 650; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
+.contents ol { list-style: none; padding: .7rem 0 0; margin: 0; }
+.contents li { margin: .1rem 0; }
+.contents a { display: block; padding: .35rem .55rem; font-size: .8rem; line-height: 1.5; color: var(--muted-foreground); text-decoration: none; border-radius: var(--radius-md); }
+.contents a:hover { color: var(--sidebar-accent-foreground); background: var(--sidebar-accent); }
+.contents a[aria-current="location"] { color: var(--sidebar-primary); background: var(--sidebar-accent); font-weight: 550; }
+.contents :focus-visible { outline-color: var(--sidebar-ring); }
+.ficha-historia { font-size: .74rem; line-height: 1.6; margin: 1.1rem .55rem 0; padding-top: 1rem; border-top: 1px solid var(--sidebar-border); color: var(--muted-foreground); }
+main { min-width: 0; }
+main:focus { outline: none; }
+h1, h2, h3 { color: var(--foreground); line-height: 1.15; letter-spacing: -.035em; }
+h1 { font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 750; margin: 0 0 1.25rem; text-wrap: balance; }
+p { margin: 0 0 1.1rem; }
+strong { color: var(--foreground); font-weight: 650; }
+.sobretitulo { font-size: .78rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground); margin: 0 0 .6rem; }
+.entrada { font-size: clamp(1.15rem, 2.4vw, 1.4rem); line-height: 1.5; letter-spacing: -.02em; color: var(--foreground); max-width: 34rem; }
+.boton { display: inline-block; min-height: 44px; padding: .6rem 1.3rem; font-weight: 600; font-size: .95rem; color: var(--primary-foreground); background: var(--primary); border-radius: 999px; text-decoration: none; box-shadow: var(--shadow-soft); }
+.boton:hover { background: color-mix(in oklch, var(--primary) 86%, white); }
+.boton.suave { color: var(--secondary-foreground); background: var(--secondary); border: 1px solid var(--border); }
+.boton.suave:hover { background: var(--accent); }
+
+/* Portada de la historia */
+.portada { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2.5rem; align-items: center; margin-bottom: 3.5rem; }
+.portada-imagen { margin: 0; }
+.portada-imagen img { width: 100%; border-radius: var(--radius-3xl); box-shadow: var(--shadow-soft); border: 1px solid var(--border); background: var(--papel); }
+.reparto { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 1.4rem 0 1.8rem; }
+.reparto a { display: flex; align-items: center; gap: .45rem; padding: .25rem .8rem .25rem .25rem; font-size: .85rem; font-weight: 550; background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: 999px; text-decoration: none; }
+.reparto a:hover { border-color: var(--pj); }
+.avatar { width: 2.6rem; height: 2.6rem; flex: none; border-radius: 50%; object-fit: cover; background: var(--papel); border: 2px solid var(--pj); }
+.reparto .avatar { width: 2rem; height: 2rem; }
+
+/* Las páginas de la historieta */
+.pagina { margin: 0 0 3.5rem; }
+.numero-pagina { display: flex; align-items: center; gap: 1rem; margin: 0 0 1.5rem; font-size: .74rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground); }
+.numero-pagina::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+.vineta { margin: 0 0 1.6rem; }
+.lamina { margin: 0 0 1.2rem; }
+.lamina img { width: 100%; border-radius: var(--radius-3xl); border: 1px solid var(--border); background: var(--papel); box-shadow: var(--shadow-soft); }
+.acotacion { color: var(--muted-foreground); font-size: .98rem; margin-bottom: .8rem; max-width: 40rem; }
+.cartela { background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-left: 3px solid var(--primary); border-radius: var(--radius-xl); box-shadow: var(--shadow-soft); padding: .85rem 1.2rem; margin: 0 0 .8rem; max-width: 40rem; }
+.globo { display: flex; align-items: flex-start; gap: .7rem; margin: 0 0 .7rem; max-width: 40rem; }
+.globo .dicho { margin: 0; padding: .6rem 1rem .7rem; background: var(--secondary); color: var(--secondary-foreground); border-radius: var(--radius-sm) var(--radius-3xl) var(--radius-3xl) var(--radius-3xl); line-height: 1.55; }
+.globo .quien { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .03em; color: var(--pj-texto); }
+.globo .como { font-size: .78rem; font-style: italic; font-weight: 400; color: var(--muted-foreground); letter-spacing: 0; }
+.globo.piensa .dicho { background: transparent; border: 1.5px dashed var(--input); font-style: italic; }
+.globo.sin-avatar { padding-left: 3.3rem; }
+.avatares { display: flex; flex: none; }
+.avatares .avatar + .avatar { margin-left: -1rem; }
+.onomatopeya { margin: .4rem 0 1rem; font-size: clamp(2rem, 9vw, 3.6rem); font-weight: 850; line-height: 1; letter-spacing: -.02em; rotate: -2deg; width: fit-content; background: linear-gradient(100deg, var(--chispa-1), var(--chispa-2) 35%, var(--chispa-3) 60%, var(--chispa-4) 82%, var(--chispa-5)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rotulo { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86rem; background: var(--muted); color: var(--foreground); border-radius: var(--radius-lg); padding: .7rem 1rem; max-width: 40rem; }
+.rotulo b { display: block; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground); }
+
+/* Cierre */
+.cierre { border-top: 1px solid var(--border); padding-top: 2.5rem; }
+.ideas { background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: var(--radius-2xl); padding: 1rem 1.3rem; margin: 2rem 0; font-size: .92rem; }
+.ideas summary { font-weight: 650; cursor: pointer; }
+.ideas ul { padding-left: 1.2rem; margin: .8rem 0 .2rem; }
+.ideas li { margin: .45rem 0; }
+.ideas li::marker { color: var(--muted-foreground); }
+.otras { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 2rem 0 1rem; }
+.otras .boton small { display: block; font-size: .68rem; font-weight: 500; opacity: .8; letter-spacing: .04em; text-transform: uppercase; }
+
+/* Portada del sitio */
+.inicio { max-width: 1160px; margin: 0 auto; padding: 3rem 2.5rem 2rem; }
+.heroe { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 3rem; align-items: center; margin-bottom: 4rem; }
+.heroe .logo-grande { width: min(100%, 26rem); margin-bottom: 1.5rem; }
+.heroe figure { margin: 0; }
+.heroe figure img { border-radius: var(--radius-4xl); border: 1px solid var(--border); box-shadow: var(--shadow-soft); background: var(--papel); }
+.inicio h2 { margin: 0 0 1.5rem; padding-top: 1.75rem; border-top: 1px solid var(--border); font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 650; }
+.estante { list-style: none; padding: 0; margin: 0 0 4rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1.5rem; }
+.tomo { display: flex; flex-direction: column; height: 100%; color: var(--card-foreground); background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-3xl); box-shadow: var(--shadow-soft); overflow: hidden; text-decoration: none; }
+a.tomo:hover { border-color: var(--ring); }
+/* Las portadas armadas miden 900 × 1427 (el dibujo y, debajo, la banda del título). */
+.tomo img { width: 100%; aspect-ratio: 900 / 1427; object-fit: cover; object-position: top; background: var(--papel); }
+.tomo .hueco { aspect-ratio: 900 / 1427; display: grid; place-items: center; background: var(--muted); color: var(--muted-foreground); font-size: 3.2rem; font-weight: 800; letter-spacing: -.04em; }
+.tomo .datos { padding: .9rem 1.1rem 1.1rem; }
+.tomo .numero { font-size: .7rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground); margin: 0 0 .2rem; }
+.tomo h3 { font-size: 1.05rem; font-weight: 650; margin: 0 0 .4rem; letter-spacing: -.02em; line-height: 1.25; }
+.tomo .trata { font-size: .82rem; line-height: 1.5; color: var(--muted-foreground); margin: 0; }
+.tomo.pronto { opacity: .72; }
+.gente { list-style: none; padding: 0; margin: 0 0 3rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+.gente a { display: flex; align-items: center; gap: .9rem; height: 100%; padding: .8rem 1rem; background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: var(--radius-2xl); text-decoration: none; }
+.gente a:hover { border-color: var(--pj); }
+.nota { color: var(--muted-foreground); font-size: .95rem; max-width: 42rem; }
+.gente .avatar { width: 3.6rem; height: 3.6rem; }
+.gente b { display: block; color: var(--pj-texto); }
+.gente span { font-size: .82rem; color: var(--muted-foreground); line-height: 1.4; display: block; }
+
+/* La página de un personaje y su alma */
+.persona { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: 2.5rem; align-items: center; margin-bottom: 2.5rem; }
+.persona figure { margin: 0; }
+.persona figure img { width: 100%; border-radius: var(--radius-3xl); border: 3px solid var(--pj); background: var(--papel); box-shadow: var(--shadow-soft); }
+.persona h1 { margin-bottom: .5rem; }
+.completo { color: var(--muted-foreground); margin: 0 0 1rem; }
+.sale-titulo { font-size: .72rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-foreground); margin: 1.4rem 0 .5rem; }
+.sale-en { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 0 0 1.6rem; font-size: .8rem; }
+.sale-en a, .sale-en span { display: inline-block; padding: .15rem .65rem; border: 1px solid var(--border); border-radius: 999px; font-weight: 550; text-decoration: none; white-space: nowrap; }
+.sale-en a { background: var(--card); color: var(--card-foreground); }
+.sale-en a:hover { border-color: var(--pj); }
+.sale-en span { color: var(--muted-foreground); }
+.botones { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0; }
+.alma > .nota { padding: .9rem 1.2rem; background: var(--card); color: var(--muted-foreground); border: 1px solid var(--border); border-left: 3px solid var(--pj); border-radius: var(--radius-xl); max-width: none; }
+.alma code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; }
+.alma section h2 { font-size: 1.35rem; font-weight: 650; margin: 2.2rem 0 .9rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+.alma section p, .alma section ul { max-width: 42rem; }
+.alma section ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+.alma section li { margin: .45rem 0; }
+.alma section li::marker { color: var(--pj-texto); }
+.alma .identidad { font-size: 1.12rem; line-height: 1.65; color: var(--foreground); }
+.cita { margin: 0 0 1rem; max-width: 40rem; }
+.cita blockquote { margin: 0; padding: .7rem 1.1rem .8rem; background: var(--secondary); color: var(--secondary-foreground); border-radius: var(--radius-sm) var(--radius-3xl) var(--radius-3xl) var(--radius-3xl); width: fit-content; }
+.cita blockquote p { margin: 0; line-height: 1.55; }
+.cita figcaption { font-size: .76rem; color: var(--muted-foreground); margin: .35rem 0 0 1.1rem; }
+.cita figcaption a { color: inherit; }
+
+/* Pie */
+.site-footer { max-width: 1320px; margin: 3rem auto 0; padding: 1.5rem 2.5rem 2.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; flex-wrap: wrap; border-top: 1px solid var(--border); color: var(--muted-foreground); font-size: .8rem; }
+.site-footer p { margin: 0; }
+.josoroma-logo { width: 8.5rem; height: auto; display: block; }
+
+@media (max-width: 1020px) {
+  .layout { grid-template-columns: 190px minmax(0, 1fr); gap: 2rem; padding: 2rem 1.5rem; }
+  .site-header, .site-footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .inicio { padding: 2rem 1.5rem; }
+}
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .site-header { padding: .8rem 1rem; }
+  .site-header nav { gap: .8rem; font-size: .8rem; }
+  .marca img { height: 36px; }
+  .layout { display: block; padding: 1.25rem 1rem; }
+  .contents { position: static; max-height: none; padding: 1rem; margin-bottom: 2rem; }
+  .contents ol { columns: 2; column-gap: 1rem; }
+  .contents li { break-inside: avoid; }
+  .portada, .heroe, .persona { grid-template-columns: 1fr; gap: 1.5rem; }
+  .portada-imagen, .persona figure { max-width: 22rem; }
+  .inicio { padding: 1.5rem 1rem; }
+  .lamina img, .heroe figure img { border-radius: var(--radius-2xl); }
+  .site-footer { padding: 1.25rem 1rem 2rem; }
+  .avatar { width: 2.2rem; height: 2.2rem; }
+  .globo.sin-avatar { padding-left: 2.9rem; }
+}
+@media (max-width: 380px) {
+  .site-header { flex-wrap: wrap; row-gap: .5rem; }
+  .site-header nav { width: 100%; justify-content: space-between; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Un color por personaje (de elenco.mjs). */
+.de-ISA { --pj: #2f5fa8; }
+.de-CINCO { --pj: #f08fa0; }
+.de-RUBY { --pj: #22b8b0; }
+.de-NAMU { --pj: #2f7d4f; }
+.de-PATACON { --pj: #d99a3a; }
+.de-YANN { --pj: #c9a36a; }
+.de-ELENA { --pj: #8a9a5b; }
+.de-MISS_HAZEL { --pj: #f2b632; }
+.de-DON_SABINO { --pj: #b9925a; }
+.de-DON_CHEPE { --pj: #7fa6c9; }
+.de-TIO_GASTON { --pj: #e9dfc6; }
+.de-DONA_NATI { --pj: #b8472f; }
+.de-TIO_WINSTON { --pj: #7fa8c2; }
+.de-MARITZA { --pj: #3d8f8a; }
+.de-DON_TONO { --pj: #f08a4b; }
+.de-LUCHO { --pj: #e2563f; }

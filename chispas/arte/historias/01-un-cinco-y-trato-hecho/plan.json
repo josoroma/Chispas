@@ -1,0 +1,152 @@
+{
+  "historia": 1,
+  "ilustraciones": [
+    {
+      "en": "portada",
+      "personajes": [
+        "ISA",
+        "CINCO"
+      ],
+      "accion": "{ISA} stands in the middle of the sandy village street, laughing and looking at the viewer, proudly holding up one small silver coin between her thumb and finger. At her feet stands {CINCO}, looking up at the coin with his ears up. She is seen full figure, and the top quarter of the picture is only calm morning sky and palm fronds",
+      "lugar": "CALLE",
+      "luz": "early morning, soft golden light",
+      "alt": "Isa, en la calle de arena de Punta Candelilla, levanta un cinco entre los dedos. A sus pies, Cinco mira la moneda."
+    },
+    {
+      "en": "p1.v5",
+      "personajes": [
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "{ISA} and {RUBY} walk side by side along the sandy village street. {ISA} proudly holds up an enormous shaved-ice cone, and her little coin purse hangs open and empty from her wrist. {RUBY} holds a small shaved-ice cone in one hand and drops a few coins into the pocket of her shorts with the other, looking at her friend with one eyebrow raised",
+      "lugar": "CALLE",
+      "luz": "bright morning",
+      "alt": "Isa lleva un copo enorme y el monedero vacío; Ruby, un copo pequeño, se guarda el vuelto."
+    },
+    {
+      "en": "p2.v6",
+      "personajes": [
+        "DON_CHEPE",
+        "ISA",
+        "CINCO"
+      ],
+      "accion": "{DON_CHEPE} stands by the pig pen raising one finger, with a sly smile, making a deal. {ISA} looks up at him with her hands clasped together, pleading, eyes wide. {CINCO} pokes his head out between the wooden boards of the pen, looking at {ISA}",
+      "lugar": "FINCA_DON_CHEPE",
+      "alt": "Don Chepe levanta un dedo: el trato es un cinco. Isa junta las manos y el chanchito espera a su lado, junto al corral."
+    },
+    {
+      "en": "p3.v5",
+      "personajes": [
+        "ISA",
+        "CINCO",
+        "RUBY"
+      ],
+      "accion": "{ISA} stands in front of the bakery holding {CINCO} in her arms. {CINCO} sneezes hard, with his eyes shut tight, his mouth wide open and his ears flapping, little droplets flying, and almost slips out of her arms. {ISA} leans back, startled, hugging him tighter. Right next to them stands {RUBY}, watching the piglet with one eyebrow raised",
+      "lugar": "PANADERIA_AFUERA",
+      "alt": "Frente a la panadería, el chanchito estornuda con todo el cuerpo en brazos de Isa. Ruby lo mira con la ceja levantada."
+    },
+    {
+      "en": "p4.v5",
+      "personajes": [
+        "NAMU",
+        "CINCO",
+        "PATACON"
+      ],
+      "accion": "{NAMU} sits calmly on the wooden bench, completely unbothered. Next to him on the bench stands a big open woven bag, and {CINCO} is climbing into it headfirst: the front half of the pink piglet is buried inside the bag, and his round pink rump, his two back legs and his curly tail stick up out of it, kicking in the air. On the ground in front of the bench {PATACON}, with plain golden fur, barks up at the bag",
+      "lugar": "PARADA",
+      "alt": "En la parada del bus, el chanchito se trepa a un bolso tejido. Patacón le ladra y Namú, sentado, ni se inmuta."
+    },
+    {
+      "en": "p5.v6",
+      "personajes": [
+        "ISA"
+      ],
+      "accion": "{ISA} jumps with both arms thrown high and her mouth wide open in a shout of joy, eyes shining with a sudden idea. Right above her head bursts one big golden four-pointed spark with bright rays",
+      "lugar": "PARADA",
+      "alt": "¡¡Chispa!! Isa salta con los brazos arriba y una chispa dorada le estalla sobre la cabeza."
+    },
+    {
+      "en": "p6.v6",
+      "personajes": [
+        "ISA",
+        "NAMU",
+        "CINCO"
+      ],
+      "accion": "{ISA} and {NAMU} shake hands firmly in front of the wooden bench, looking each other in the eye, she grinning and he serious. On the ground between them {CINCO} sits calmly, wagging his curly tail",
+      "lugar": "PARADA",
+      "alt": "Isa y Namú se dan la mano: trato. Abajo, el chanchito mueve la colita, tranquilísimo."
+    },
+    {
+      "en": "p7.v6",
+      "personajes": [
+        "RUBY",
+        "YANN",
+        "NAMU"
+      ],
+      "accion": "{RUBY} stands in the middle, proudly holding up her open spiral notebook with both hands to show her sums. On one side, behind the wooden counter, {YANN} leans in to read it, amazed. On the other side, {NAMU} watches calmly, holding a round chocolate tablet wrapped in a banana leaf",
+      "lugar": "PANADERIA",
+      "alt": "En la panadería, Ruby muestra las cuentas en su libreta. Yann se inclina a leerlas y Namú sostiene una tableta de chocolate."
+    },
+    {
+      "en": "p8.v5",
+      "personajes": [
+        "NAMU",
+        "ISA"
+      ],
+      "accion": "{NAMU} places one small silver coin in the open palm of {ISA}, with a serious, formal face. {ISA} looks at the coin in her hand with a huge smile",
+      "lugar": "PANADERIA",
+      "alt": "Namú le pone un cinco en la mano a Isa: palabra es palabra."
+    },
+    {
+      "en": "p9.v6",
+      "personajes": [
+        "ISA",
+        "CINCO",
+        "DON_CHEPE"
+      ],
+      "accion": "{ISA} kneels on the ground hugging {CINCO} tight while he licks her cheek; she laughs with her eyes closed. Behind them {DON_CHEPE} leans on the wooden gate, smiling under his hat",
+      "lugar": "FINCA_DON_CHEPE",
+      "luz": "sunset, the sun touching the hills, warm orange light and long shadows",
+      "alt": "Al atardecer, Isa abraza a Cinco, que le lame la cara. Don Chepe sonríe recostado al portón."
+    },
+    {
+      "en": "p10.v3",
+      "personajes": [
+        "ISA",
+        "RUBY",
+        "CINCO"
+      ],
+      "accion": "Close view of the inside of the old turquoise rowboat that rests on the sand. {CINCO} sits on the wooden bench in the middle of the boat, happily chewing the corner of a paper notebook. On one side of him {RUBY} kneels inside the boat and points at the chewed notebook with one open hand, eyebrows raised. On the other side {ISA} kneels inside the boat holding her own cheeks with both hands, worried. The legs of both girls are hidden inside the boat",
+      "lugar": "LA_PANGA",
+      "alt": "En la Panga, Cinco se adueña del cuaderno de chispas, con un lápiz en el hocico. Ruby señala el cuaderno; Isa se agarra la cara.",
+      "variante": 1
+    },
+    {
+      "en": "final",
+      "personajes": [
+        "NAMU",
+        "ISA",
+        "RUBY",
+        "PATACON",
+        "CINCO"
+      ],
+      "accion": "Seen from behind, with their backs to the viewer: {NAMU}, {ISA} and {RUBY} sit side by side on the edge of the old turquoise rowboat, looking at the horizon. {PATACON} sits on the sand at one end and {CINCO} at the other end, also looking at the sea. Nobody looks at the viewer",
+      "lugar": "LA_PANGA_NOCHE",
+      "alt": "Las Chispas, de espaldas en la Panga, miran las candelillas de la selva y el mar que chispea con la última luz."
+    }
+  ],
+  "acotaciones": {
+    "1.1": "Amanece en Punta Candelilla: una calle de arena entre el mar y la selva, casas de madera sobre pilotes pintadas de colores y un perezoso en un almendro.",
+    "2.3": "El quinto se rinde, se sienta y mira directo a Isa. En el costado izquierdo tiene una mancha café, redonda como una moneda.",
+    "4.1": "Isa abre su cuaderno de chispas y prueba ideas. Le ofrece conchas a una turista parada sobre miles de conchas. Le ofrece «agua de mar embotellada» a un pescador metido en el mar hasta la cintura. Le ofrece a un señor cuidarle la hamaca, donde ya duerme un perezoso. Ruby lo apunta todo en la libreta.",
+    "4.2": "Al chanchito le tiembla el hocico.",
+    "4.4": "El chanchito corre por el sendero donde la selva toca la arena. Isa y Ruby van detrás, y los cangrejos se apartan.",
+    "5.5": "Isa mira el chocolate… y se acuerda de su papá, con la caja vacía de «CHOCOLAT».",
+    "6.4": "Los dos quedan frente a frente.",
+    "7.5": "Silencio. Namú y Yann se miran. En medio, Ruby saca el lápiz de la oreja.",
+    "9.1": "Los cinco corren por la playa al atardecer: Patacón adelante, Isa con el chanchito en brazos, Ruby y Namú detrás. Las sombras son larguísimas.",
+    "9.3": "La mano de Isa deja la moneda en la palma callosa de Don Chepe.",
+    "10.1": "Anochece en la boca de la quebrada. La Panga está varada bajo el almendro de playa. Los tres se sientan dentro del bote; Patacón y Cinco se echan en la proa.",
+    "10.4": "Del lado de la selva se encienden las candelillas; del otro, el mar chispea con la última luz. Los cinco miran, de espaldas."
+  }
+}

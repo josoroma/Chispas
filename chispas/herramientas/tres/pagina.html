@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Chispas — estudio 3D</title>
+<style>html,body{margin:0;background:#222}</style>
+<script type="importmap">
+{ "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<script>
+  // Cualquier error de la página viaja al proceso de Node, que es quien lo muestra.
+  const informa = (msg, nivel = 'error') => fetch('/log?nivel=' + nivel, { method: 'POST', body: String(msg) });
+  window.addEventListener('error', (e) => { informa(`${e.message} (${(e.filename || '').split('/').pop()}:${e.lineno})`); fetch('/fin', { method: 'POST' }); });
+  window.addEventListener('unhandledrejection', (e) => { informa(e.reason && e.reason.stack ? e.reason.stack : e.reason); fetch('/fin', { method: 'POST' }); });
+</script>
+<script type="module" src="/taller/tres/principal.js"></script>
+</body>
+</html>

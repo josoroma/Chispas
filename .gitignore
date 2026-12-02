@@ -1,0 +1,8 @@
+# Lo que se reinstala: el entorno de Python del pintor (mflux, 1 GB) y las dependencias de Node del taller.
+chispas/herramientas/.venv/
+node_modules/
+__pycache__/
+
+# Del sistema y ajustes locales de Claude Code.
+.DS_Store
+.claude/settings.local.json

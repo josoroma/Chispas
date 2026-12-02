@@ -1,0 +1,18 @@
+{
+  "semilla": "ejemplo-chispa",
+  "ancho": 1000,
+  "alto": 640,
+  "fondo": "playa",
+  "cartelas": ["Viernes, cuatro de la tarde. La parada del bus."],
+  "personajes": [
+    { "id": "NAMU", "x": 0.2, "expresion": "calmo", "mirada": 0.5 },
+    { "id": "PATACON", "x": 0.34, "expresion": "atento" },
+    { "id": "ISA", "x": 0.56, "pose": "chispa", "expresion": "chispa", "chispa": true },
+    { "id": "CINCO", "x": 0.74, "expresion": "feliz" },
+    { "id": "RUBY", "x": 0.88, "pose": "pensar", "expresion": "sorpresa", "mirada": -0.5 }
+  ],
+  "globos": [
+    { "de": "ISA", "texto": "¡¡CHISPA!!", "tipo": "grito" },
+    { "de": "RUBY", "texto": "Ay, no…", "tipo": "susurro" }
+  ]
+}

@@ -1,0 +1,5 @@
+# El pintor (ia/pinta.py): FLUX.2 klein 4B sobre MLX, en Apple Silicon. Python 3.12.
+#   python3.12 -m venv chispas/herramientas/.venv
+#   chispas/herramientas/.venv/bin/pip install -r chispas/herramientas/ia/requirements.txt
+# Los pesos del modelo (16 GB) van aparte, en ~/Models/FLUX.2-klein-4B (o en CHISPAS_MODELO_IA).
+mflux==0.24.0

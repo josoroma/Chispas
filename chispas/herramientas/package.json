@@ -1,0 +1,13 @@
+{
+  "name": "chispas-taller",
+  "private": true,
+  "type": "module",
+  "description": "Taller de Chispas: render 3D del elenco y arnés de historias.",
+  "scripts": {
+    "arte": "node chispas.mjs arte",
+    "revisar": "node chispas.mjs revisar"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}
