@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="chispas/arte/marca/chispas-logo.png" alt="Chispas, historieta para niños curiosos y con chispa" width="520">
+  <img src="chispas/arte/marca/chispas-logo-sin-lema.png" alt="Chispas" width="520">
 </p>
+
+<p align="center"><i>Historieta para niños curiosos y con chispa</i></p>
 
 <p align="center">
   <b>The comic that teaches kids how money, promises and freedom actually work.</b><br>
