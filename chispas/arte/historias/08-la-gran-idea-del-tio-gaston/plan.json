@@ -1,0 +1,151 @@
+{
+  "historia": 8,
+  "ilustraciones": [
+    {
+      "en": "portada",
+      "personajes": [
+        "TIO_GASTON",
+        "CINCO"
+      ],
+      "accion": "On the sand street of the village, {TIO_GASTON} stands in the middle of the picture, seen full figure from his hat down to his brown shoes and facing the viewer. He raises one arm and points one index finger up at the sky, his chin up, his eyes shining and a huge smile under his moustache, announcing a grand idea; under his other arm he carries one long rolled-up paper poster tied with a string. On the sand right at his shoes, at the left, stands {CINCO} on his four legs, seen from the side, his snout pointing toward the LEFT edge of the picture, and he sneezes with his whole body: his eyes shut tight, his mouth wide open, his ears blown back and his curly tail stretched out straight, with a small spray of sand in front of his snout. The piglet is small, the size of a big cat: his back reaches only the middle of the man's shin. The top quarter of the picture is only calm blue sky and a few palm fronds. The scene fills the whole frame, edge to edge",
+      "lugar": "CALLE",
+      "luz": "morning, bright sun and soft golden light",
+      "alt": "En la calle de arena, el tío Gastón, de traje blanco y sombrero, apunta al cielo con un dedo, con el cartel enrollado bajo el brazo. A sus pies, Cinco estornuda con todo el cuerpo."
+    },
+    {
+      "en": "p1.v1",
+      "personajes": [
+        "TIO_GASTON",
+        "ISA"
+      ],
+      "accion": "On the dirt road at the rural bus stop, seen from the side. At the left, {TIO_GASTON} stands with his legs apart and has grabbed his niece under her arms with his two hands, lifting her up in the air at arm's length, his head tilted back to look at her, laughing with a huge smile under his moustache. At the right, held up in the air in his hands, {ISA} laughs with her mouth wide open, her two arms spread wide like wings and her ponytail flying; her face is a little higher than his hat and her red rubber boots dangle in the air at the height of his knees. On the dirt road behind the man's shoes stands one enormous brown leather suitcase, as big as a trunk, with two leather straps and brass corners, and on top of the suitcase lies one long rolled-up paper poster tied with a string. Far behind them, one old country bus painted cream and red drives away along the dirt road in a cloud of golden dust. The scene fills the whole frame, edge to edge",
+      "lugar": "PARADA",
+      "luz": "midday, bright sun and golden dust in the air",
+      "alt": "En la parada, el tío Gastón levanta a Isa en el aire, y los dos se ríen. Detrás quedan la maleta enorme, con el cartel enrollado encima, y el bus, que se aleja entre el polvo."
+    },
+    {
+      "en": "p2.v1",
+      "personajes": [
+        "TIO_GASTON",
+        "YANN"
+      ],
+      "accion": "Inside the bakery, two brothers face each other across the wooden counter. At the right, in front of the counter, {TIO_GASTON} holds with one hand, by its top edge, one big paper poster that stands upright on the counter, turned toward the viewer. The poster is just one big simple painted picture: a triangle made of small golden starfish, with one starfish at the top, two starfish in the row below it, then four, then eight. With his other hand he holds one long baguette like a teacher's pointer and taps the starfish at the top of the triangle with its tip, explaining with a huge excited smile under his moustache. At the left, behind the counter, stands {YANN}, with his two arms crossed tight over his chest, flour on his forearms, on his cheeks and in his eyebrows, looking sideways at the poster with a tired, doubtful frown and one eyebrow raised. The scene fills the whole frame, edge to edge",
+      "lugar": "PANADERIA",
+      "luz": "midday, bright light through the window",
+      "alt": "En la panadería, el tío Gastón sostiene el cartel sobre el mostrador: un triángulo de estrellitas de mar doradas. Con una baguette de puntero señala la estrella de arriba. Yann, enharinado y de brazos cruzados, lo mira sin creerle."
+    },
+    {
+      "en": "p3.v4",
+      "personajes": [
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "In the sandy village square, two girls of exactly the same height (the same age, their heads level) walk side by side toward the viewer, both seen full figure. On the left, {ISA} strides along with her chin up and a huge happy grin: with one hand she holds up beside her shoulder one big paper kite in the shape of a toucan: a flat kite made of paper and thin wooden sticks, painted like a toucan with a huge orange beak, with a long ribbon tail; in her other hand she holds one shaved-ice cone, a paper cone heaped with red shaved ice. On the right, {RUBY} walks beside her, her two afro puffs both in view, hugging her closed spiral notebook against her chest with both arms, looking sideways at the kite with one eyebrow raised and her lips pressed together. Far behind them, at the edge of the square, stands one small wooden stall hung with a few small colorful paper kites. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAZA",
+      "luz": "afternoon, bright sun",
+      "alt": "En la plaza, Isa camina feliz con el papalote del tucán en una mano y un copo rojo en la otra. A su lado, Ruby, abrazada a la libreta, mira el papalote de reojo con una ceja levantada. Atrás, el puesto de papalotes."
+    },
+    {
+      "en": "p4.v5",
+      "personajes": [
+        "ISA",
+        "CINCO"
+      ],
+      "accion": "On the pale sand in front of the old turquoise rowboat that lies stranded on the beach, a girl and a tiny piglet look at each other, both seen from the side, full figure, at the same distance from the viewer. At the left, {ISA} stands frozen, facing the right edge of the picture, her two arms hanging limp at her sides, holding in one hand one small wooden kite spool, her mouth hanging open and her eyes wide, her head bowed to look straight down at the piglet at her feet. On the sand right in front of the toes of her red boots sits {CINCO}, seen from the side, his snout pointing toward the LEFT edge of the picture and lifted straight up toward her face, looking up into her eyes, the tip of his snout a little red, one ear standing up and his other ear folded over. The piglet is tiny, the size of a big cat: sitting, the top of his head is level with the top of her red rubber boots, and his whole body is as small as her backpack. Behind the two of them, in the air, one big paper kite in the shape of a toucan: a flat kite made of paper and thin wooden sticks, painted like a toucan with a huge orange beak, with a long ribbon tail, drifts slowly down, tilted, about to land on the sand, its loose string trailing down to the spool. The scene fills the whole frame, edge to edge",
+      "lugar": "LA_PANGA_DIA",
+      "luz": "late afternoon, warm golden light and long shadows",
+      "alt": "En La Panga, Isa, con la boca abierta y el carrete en la mano, mira a Cinco. Cinco, sentado en la arena, con el hocico colorado, la mira a ella. Detrás, el papalote del tucán cae despacio."
+    },
+    {
+      "en": "p5.v5",
+      "personajes": [
+        "ISA",
+        "NAMU",
+        "PATACON"
+      ],
+      "accion": "At the old turquoise rowboat that lies stranded on the pale sand. In the middle, {ISA} sits on the edge of the rowboat with her red boots on the sand, her elbows on her knees and her chin resting on her two fists, her shoulders slumped, looking down with a sad, thoughtful frown at the sand in front of her boots, where lies flat one big paper kite in the shape of a toucan: a flat kite made of paper and thin wooden sticks, painted like a toucan with a huge orange beak, with a long ribbon tail. Right beside her, at the right, stands {NAMU}, upright and calm, his two hands holding the strap of his woven bag at his chest, looking at her with a serious, kind face, his mouth a little open, speaking softly. On the sand at the boy's boots sits {PATACON}, one ear standing up and his other ear folded over, his head tilted, looking up at the girl. The dog is of medium-small size: sitting, the top of his head reaches only the boy's knee. The girl and the boy are almost the same age and the same size. The scene fills the whole frame, edge to edge",
+      "lugar": "LA_PANGA_DIA",
+      "luz": "late afternoon, low golden light and long shadows",
+      "alt": "Isa, sentada en la borda de La Panga, con la barbilla en los puños, mira el papalote del tucán, tirado en la arena. A su lado, Namú, de pie, le habla tranquilo. A los pies de Namú, Patacón la mira con la cabeza ladeada."
+    },
+    {
+      "en": "p6.v3",
+      "personajes": [
+        "TIO_GASTON",
+        "MISS_HAZEL"
+      ],
+      "extras": true,
+      "accion": "In front of the small wooden bakery, on the sand street. In the open doorway of the bakery, up on the porch, stands {TIO_GASTON}, facing the viewer, pale and worried, with his two hands raised in front of his chest, their open palms turned toward the crowd, asking for calm: his eyebrows are knotted and raised in the middle, his mouth is open in an anxious grimace with clenched teeth, and drops of sweat fly from his forehead. In the foreground, with their backs to the viewer, a small crowd presses toward the porch: a dozen village schoolchildren between eight and twelve years old and two mothers, who are not from the reference images, all seen from behind, with different hair and plain clothes of many colors, some of them raising one fist or one open hand in the air. The crowd is made only of people: there is no pig and no dog in the picture. At the right edge of the picture, a little apart from the crowd, stands {MISS_HAZEL}, an elderly woman with her skin the same dark brown as in her reference image, seen from the side and facing the bakery, with her basket of sweet bread on one arm and her other hand on her hip, watching the doorway with a calm, knowing face, her lips pressed together. The scene fills the whole frame, edge to edge",
+      "lugar": "PANADERIA_AFUERA",
+      "luz": "afternoon, bright sun",
+      "alt": "Frente a la panadería, un montón de niños reclama, de espaldas, con las manos en alto. En la puerta, el tío Gastón, pálido y sudando, levanta las dos manos pidiendo calma. A un lado, Miss Hazel, con su canasto, mira la escena, seria."
+    },
+    {
+      "en": "p7.v5",
+      "personajes": [
+        "ISA",
+        "NAMU",
+        "RUBY"
+      ],
+      "accion": "Inside the bakery, in front of the wooden counter, three friends seen from the front. In the middle, {ISA} jumps on the spot with her two fists thrown high in the air, her eyes wide and shining and her mouth wide open in a shout of joy, her ponytail swinging. Right above the head of {ISA} bursts one big golden four-pointed spark with bright rays, which lights up the three friends with warm golden light. At the left, {NAMU} stands calm and still, his two arms hanging at his sides and his two open hands empty, his head tilted back to look up at the spark with a small smile. At the right, {RUBY} stands with her two afro puffs both in view, hugging her closed spiral notebook against her chest with both arms, looking up at the spark with her eyebrows raised and a clever half smile. The three friends are almost the same height. The scene fills the whole frame, edge to edge",
+      "lugar": "PANADERIA",
+      "luz": "afternoon light through the window, and the warm golden glow of the spark on their faces",
+      "alt": "¡¡Chispa!! En la panadería, Isa salta con los dos puños en alto y una chispa dorada le estalla sobre la cabeza. A un lado, Namú mira la chispa, tranquilo. Al otro, Ruby, abrazada a la libreta, sonríe de medio lado."
+    },
+    {
+      "en": "p8.v5",
+      "personajes": [
+        "TIO_GASTON",
+        "RUBY"
+      ],
+      "accion": "On the wooden front porch of the house. At the left, {TIO_GASTON} stands seen full figure, and with his two hands he pulls the two side pockets of his white trousers inside out, so that the two empty white pocket linings stick out at his hips like two little flags; he looks down at them with his eyebrows up and an embarrassed, sorry smile under his moustache. One small grey ball of lint falls from one of the pockets toward the plank floor. At the right, behind one small wooden table, sits {RUBY} on one wooden chair, her two afro puffs both in view, with her two hands folded on top of her closed spiral notebook, which lies on the table, looking up at him with one eyebrow raised and a patient half smile. The girl is twelve years old: sitting, her head is level with the man's belt. The scene fills the whole frame, edge to edge",
+      "lugar": "CORREDOR_MISS_HAZEL",
+      "luz": "morning, bright sun outside and cool shade on the porch",
+      "alt": "En el corredor de Miss Hazel, el tío Gastón se voltea los bolsillos del traje blanco: vacíos. Solo cae una pelusa. Ruby, sentada a la mesa con las manos sobre la libreta, lo mira con una ceja levantada."
+    },
+    {
+      "en": "p9.v6",
+      "personajes": [
+        "ISA",
+        "TIO_GASTON",
+        "CINCO"
+      ],
+      "accion": "On the pale sand of the beach, an uncle and his niece fly one kite together, standing side by side at the left side of the picture, both seen from the front with their heads tilted back, looking up. {TIO_GASTON} holds one small wooden kite spool in his two hands in front of his chest, laughing under his moustache. Right beside him, {ISA} grips the tight kite string with her two raised hands just above the spool, her mouth open in a laugh and her ponytail blowing in the wind. The girl is twelve years old and the top of her head reaches the man's chest. The string runs up from their hands, tight and straight, to the top right of the sky, where flies, high and small in the distance, one big paper kite in the shape of a toucan: a flat kite made of paper and thin wooden sticks, painted like a toucan with a huge orange beak, with a long ribbon tail streaming in the wind. On the sand at the girl's boots sits {CINCO}, seen from the side, his snout pointing toward the LEFT edge of the picture and lifted up to watch the sky, calm and content, his mouth closed, one ear standing up and his other ear folded over. The piglet is small, the size of a big cat: sitting, the top of his head is lower than the girl's knee. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAYA",
+      "luz": "late afternoon, a clear blue sky, warm golden light and a fresh sea breeze",
+      "alt": "En la playa, el tucán vuela alto. Lo sostienen entre Isa y el tío Gastón, que miran para arriba y se ríen. A los pies de Isa, Cinco mira el cielo, tranquilo. No estornuda."
+    },
+    {
+      "en": "p10.v4",
+      "personajes": [
+        "TIO_GASTON"
+      ],
+      "accion": "On market day in the sandy village square, {TIO_GASTON} rides across the picture on one old dark green delivery bicycle, seen from the side, riding toward the left edge of the picture. On the front rack of the bicycle sits one big wicker basket full of long baguettes standing upright. He pedals hard, leaning forward with his two hands on the handlebars, his chin up and a proud, happy smile under his moustache; his white linen suit is dusted with patches of flour on the sleeves, the chest and the knees. A little golden dust rises from the sand behind the back wheel. Behind him, the market stalls with their colorful awnings. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "Saturday morning, bright sun and soft golden light",
+      "alt": "Sábado de feria. El tío Gastón cruza la plaza pedaleando en la bicicleta de reparto, con una canasta llena de baguettes y el traje blanco enharinado."
+    },
+    {
+      "en": "final",
+      "personajes": [
+        "LUCHO"
+      ],
+      "accion": "At the edge of the sandy village square on market day. In the middle, behind one small wooden table, stands {LUCHO}, facing the viewer, wearing one cream apron over his blue t-shirt. With one hand he holds by its handle one small black frying pan, and he has just tossed one thin golden crêpe, which spins in the air above the pan; his other arm is raised high, waving hello with an open hand, with a cocky grin. His black-and-white soccer ball rests on the sand beside one leg of the table. Leaning against the front of the table stands one wooden signboard that is just one big simple painted picture of a golden crêpe folded into a triangle, its paint still wet and dripping a little. Right beside the table, at the left, stands one wooden two-wheeled shaved-ice pushcart painted red and white, with a small striped awning. Behind him, the market stalls with their colorful awnings. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "Saturday morning, bright sun and soft golden light",
+      "alt": "Al otro lado de la plaza, junto al carrito de los copos, Lucho, de delantal y gorra al revés, voltea una crepa en el aire y saluda con la mano. Su rótulo, recién pintado, todavía chorrea."
+    }
+  ],
+  "acotaciones": {
+    "1.1": "Ruby, Namú y Patacón miran. Cinco estornuda.",
+    "2.4": "A Isa le brillan los ojos. Se imagina el frasco del faro llenándose solo.",
+    "3.5": "Niños que se pasan billetes en el recreo, en la plaza, detrás de la iglesia. Algunos llevan una estrellita pintada con marcador en la mano.",
+    "4.3": "Siete recuerdos: la caja de la panadería, el frasco del faro, las cáscaras de barro, la jarra de agua y la masa, la lancha celeste, el banco bajo el estante, la billetera del papá de Mateo. En cada uno, Cinco estornuda.",
+    "5.3": "La libreta: la última fila, encerrada en un círculo.",
+    "8.2": "El triángulo, con flechas que ahora bajan. Los billetes viajan de cada fila a la de abajo.",
+    "9.6": "Ruby, Namú y Patacón también miran para arriba. Nadie estornuda.",
+    "10.2": "El hocico de Cinco. Tiembla. Silencio.",
+    "10.4": "Isa arma su esquina en el puesto de la panadería: «CREPAS DE ISA — ₡300».",
+    "10.5": "Al otro lado de la plaza, junto al carrito de los copos, un rótulo con la pintura todavía fresca: «CREPAS LUCHO — ₡200»."
+  }
+}

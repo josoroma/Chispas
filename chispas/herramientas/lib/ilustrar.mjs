@@ -226,7 +226,12 @@ export function trabajoEscena(o = {}) {
       extras ? 'Each character from the reference images appears exactly once.' : cuenta(personajes),
       personajes.map((id, i) => `Image ${i + 1} is ${RETRATOS[id]}.`).join(' '),
       'Keep each character\'s face, hairstyle and hair length, skin tone, outfit, colors and accessories identical to its reference image; only the pose and expression change.',
-      'Children are child-sized next to adults; the piglet and the dog reach the children\'s knees.',
+      // Los tamaños: cada animal se nombra solo si está en la escena (nombrarlos de más los siembra entre los extras).
+      [
+        'Children are child-sized next to adults.',
+        personajes.includes('CINCO') && 'The piglet is small, the size of a large cat: standing on his four legs, his back is no higher than a child\'s knee.',
+        personajes.includes('PATACON') && 'The dog is a medium-sized dog: standing, his back reaches a child\'s knee, and sitting, his head is no higher than a child\'s waist.',
+      ].filter(Boolean).join(' '),
       e.prompt,
     ];
   const [ancho, alto] = FORMATOS[formato];
