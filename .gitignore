@@ -3,6 +3,11 @@ chispas/herramientas/.venv/
 node_modules/
 __pycache__/
 
+# Los videos: las tomas filmadas, las hojas de cuadros y los montajes pesan decenas de megas por historia.
+# Se quedan en el disco, en docs/videos/, y por eso no salen en el sitio; el plan de tomas
+# (chispas/arte/historias/NN-titulo/video.json) y el registro de lo filmado sí se versionan.
+docs/videos/
+
 # Del sistema y ajustes locales de Claude Code.
 .DS_Store
 .claude/settings.local.json

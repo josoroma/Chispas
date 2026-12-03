@@ -1,0 +1,162 @@
+{
+  "historia": 1,
+  "_nota": "Plan de tomas del video. «movimiento», «camara» y «sonido» van en inglés; «dice» se copia tal cual del guion. Ver la skill chispas-video.",
+  "resolucion": "720p",
+  "proporcion": "4:3",
+  "audio": true,
+  "tomas": [
+    {
+      "id": "t01",
+      "tipo": "cartel",
+      "imagen": "portada-armada",
+      "segundos": 4
+    },
+    {
+      "id": "t02",
+      "desde": "p1.v5",
+      "segundos": 13,
+      "movimiento": "{ISA} holds her huge rainbow shaved ice up high, admires it and takes one big happy lick; her empty coin purse dangles open from her other hand. {RUBY} watches her out of the corner of her eye, glances down at the empty purse and shakes her head with a small knowing smile. Behind them the palm fronds sway and little waves roll onto the beach",
+      "sonido": "gentle waves, a soft sea breeze in the palms, a few distant seagulls",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "Punta Candelilla, Caribe de Costa Rica." },
+        { "quien": "RUBY", "texto": "¿Te quedó algo?" },
+        { "quien": "ISA", "texto": "¡Un copo buenísimo!" },
+        { "quien": "NARRADORA", "texto": "Tiene un talento enorme para las ideas. Y otro, igual de grande, para quedarse sin plata." }
+      ]
+    },
+    {
+      "id": "t03",
+      "desde": "p2.v6",
+      "segundos": 12,
+      "movimiento": "{ISA} presses her joined hands together and bounces on her toes, pleading, looking up at the old man. {DON_CHEPE} slowly shakes his head, then wags his raised finger once as he names his price, with a kind twinkle in his eyes. Inside the pen, {CINCO} pokes his snout between the planks and twitches his ears, watching the girl",
+      "sonido": "soft farm sounds: a hen far away, leaves rustling, one small piglet grunt",
+      "dice": [
+        { "quien": "ISA", "texto": "¡Regálemelo!" },
+        { "quien": "DON_CHEPE", "texto": "Regalado no. Lo regalado no se cuida." },
+        { "quien": "DON_CHEPE", "texto": "Deme un cinco y trato hecho. Pero ganado por usted: ni pedido ni prestado." }
+      ]
+    },
+    {
+      "id": "t04",
+      "desde": "p3.v5",
+      "segundos": 9,
+      "movimiento": "{CINCO} finishes one enormous sneeze that shakes his whole body, and {ISA} almost drops him: she catches him and hugs him against her chest, blinking in surprise. {RUBY} raises one eyebrow and looks at {ISA}; then she leans in to look closely at the piglet, puzzled. {CINCO} sniffles and blinks",
+      "sonido": "one loud, funny piglet sneeze at the very start, then a quiet village street with the sea far away",
+      "dice": [
+        { "quien": "RUBY", "texto": "«Casi tuyo» no es tuyo, Isa." },
+        { "quien": "ISA", "texto": "Ya sé, ya sé…" },
+        { "quien": "RUBY", "texto": "Qué raro. Estornudó justo ahí." }
+      ]
+    },
+    {
+      "id": "t05",
+      "desde": "p4.v5",
+      "segundos": 7,
+      "movimiento": "{CINCO} wriggles deeper into the woven bag on the bench: only his round bottom and his curly tail stick out, wiggling. {PATACON} barks and bounces on his front paws. {NAMU} sits on the bench without any hurry, slowly turns his head to look at the piglet and then looks up toward someone outside the picture",
+      "sonido": "a small dog barking happily, rustling inside a bag, jungle birds and insects",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "Tres de la tarde. Tres ideas. Cero cincos." },
+        { "quien": "NAMU", "texto": "¿Es suyo?" }
+      ]
+    },
+    {
+      "id": "t06",
+      "sigue": "t05",
+      "segundos": 9,
+      "movimiento": "{NAMU} lifts {CINCO} out of the bag with both hands, the way one lifts a cat, and sets him down on the bench beside him. Then he takes out of the bag one round tablet of dark chocolate wrapped in a green banana leaf and holds it up on his open palm. {PATACON} stretches his nose toward it, sniffing",
+      "sonido": "jungle birds and insects, the dog sniffing, the piglet grunting softly",
+      "dice": [
+        { "quien": "NAMU", "texto": "De mi abuela. Lo bajo los viernes para el comprador de San José. Hoy no llegó." }
+      ]
+    },
+    {
+      "id": "t07",
+      "desde": "p5.v6",
+      "segundos": 9,
+      "movimiento": "{ISA} is in the air at the top of a jump, arms up, and the golden spark above her head bursts and twinkles like a tiny firework. She lands on the sand with a little bounce, spins once on her toes and then leans forward, eager, talking fast to someone just outside the picture and counting on her fingers. Golden glints drift down around her",
+      "sonido": "one bright magical chime as the spark bursts, then soft jungle birds",
+      "dice": [
+        { "quien": "ISA", "texto": "¡¡CHISPA!!" },
+        { "quien": "ISA", "texto": "¿Y si yo te consigo quién te compre todo? Hoy. Aquí abajo. Sin subir nada." }
+      ]
+    },
+    {
+      "id": "t08",
+      "desde": "p6.v6",
+      "segundos": 7,
+      "movimiento": "{ISA} and {NAMU} stand face to face with their hands clasped; they talk, looking each other in the eye, and then they shake hands firmly, up and down, twice. Sitting on the sand between them, {CINCO} wags his curly tail, perfectly calm, and looks up at one and then at the other",
+      "sonido": "jungle birds, a light breeze",
+      "dice": [
+        { "quien": "NAMU", "texto": "¿Y usted qué gana?" },
+        { "quien": "ISA", "texto": "Un cinco." },
+        { "quien": "NAMU", "texto": "Trato. Me dicen Namú." }
+      ]
+    },
+    {
+      "id": "t09",
+      "desde": "p7.v6",
+      "segundos": 12,
+      "movimiento": "{YANN} leans over the counter, wide-eyed, to read the open notebook that {RUBY} holds up; she taps the page with one finger, line by line, and then lifts her chin, proud. {NAMU} stands beside her holding one round chocolate tablet on a banana leaf, serious as always, and gives one small shrug at the end. {YANN} nods slowly, impressed",
+      "sonido": "the quiet inside of a small bakery, birds outside the window",
+      "dice": [
+        { "quien": "YANN", "texto": "¡Es mejor que el que me mandan de San José!" },
+        { "quien": "RUBY", "texto": "Entonces a mil quinientos." },
+        { "quien": "RUBY", "texto": "Los dos salen ganando." },
+        { "quien": "RUBY", "texto": "¡Cuentas claras!" },
+        { "quien": "NAMU", "texto": "…y chocolate espeso." }
+      ]
+    },
+    {
+      "id": "t10",
+      "desde": "p8.v5",
+      "segundos": 6,
+      "movimiento": "{NAMU} lays one small coin in the cupped hands of {ISA} and gives one firm little nod. {ISA} closes her hands over the coin and beams; then she suddenly gasps, looks up at something off to one side and hops on the spot, in a hurry",
+      "sonido": "one small coin clinking, the quiet inside of a bakery",
+      "dice": [
+        { "quien": "NAMU", "texto": "Palabra es palabra." },
+        { "quien": "ISA", "texto": "¡Las seis! Allez, allez, ALLEZ!" }
+      ]
+    },
+    {
+      "id": "t11",
+      "desde": "p9.v6",
+      "segundos": 12,
+      "movimiento": "Kneeling on the ground, {ISA} hugs {CINCO} tight and rocks him gently from side to side; {CINCO} licks her cheek again and again, his curly tail wagging. {DON_CHEPE}, leaning on the wooden gate, tips his hat back and smiles down at them. The low sun flickers through the banana leaves",
+      "sonido": "evening crickets, soft happy piglet grunts, a warm breeze",
+      "dice": [
+        { "quien": "DON_CHEPE", "texto": "Trato hecho. Ya es suyo, Isa. Y lo que es de uno, uno lo cuida." },
+        { "quien": "ISA", "texto": "Costó un cinco y trae la moneda pintada… ¡Cinco!" }
+      ]
+    },
+    {
+      "id": "t12",
+      "desde": "p10.v3",
+      "segundos": 8,
+      "movimiento": "Sitting in the old rowboat, {CINCO} chews happily on a torn piece of paper, munching and wiggling his ears. {RUBY} points at him and shakes her head; {ISA} holds her cheeks with both hands, eyes wide, and then lets her shoulders drop with a sheepish little smile. Small waves roll onto the beach behind them",
+      "sonido": "small waves on the beach, the piglet munching paper",
+      "dice": [
+        { "quien": "RUBY", "texto": "Todos los días, Isa. Come TODOS los días." },
+        { "quien": "ISA", "texto": "Mañana se me ocurre algo." }
+      ]
+    },
+    {
+      "id": "t13",
+      "desde": "final",
+      "segundos": 12,
+      "movimiento": "The five friends sit still in the old rowboat with their backs to the viewer, looking out at the sea. On the jungle side, tiny fireflies light up one by one and drift slowly among the dark leaves; on the other side, the sea glitters with the last light of the day. {ISA} lifts one arm and points at the fireflies, and {PATACON} wags his tail slowly. The sky darkens softly toward night",
+      "camara": "A very slow, gentle push-in toward the boat. One continuous shot, without cuts",
+      "sonido": "calm waves at dusk, night crickets beginning to sing",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "En la boca de la quebrada hay una panga vieja que ya no sale al mar. Desde esa tarde tiene tripulación." },
+        { "quien": "ISA", "texto": "Miren… ¡chispas!" },
+        { "quien": "NAMU", "texto": "Candelillas." }
+      ]
+    },
+    {
+      "id": "t14",
+      "tipo": "cartel",
+      "imagen": "final-armada",
+      "segundos": 5
+    }
+  ]
+}

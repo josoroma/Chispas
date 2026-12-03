@@ -85,7 +85,7 @@ flowchart LR
 - **The portrait is the reference.** A new pose or scene hands the model the canonical portraits and asks for the same people doing something else.
 - **A plan, not a prompt.** Each episode has a `plan.json`: which panels get painted, who is in them, what their bodies are doing, where. The plan is validated against the script before a single image is painted.
 - **Every character has a soul.** A [`SOUL.md`](chispas/almas) in the style of [Hermes Agent](https://hermes-agent.nousresearch.com/docs/user-guide/features/personality): who they are, how they sound, what they would never do. It keeps their dialogue in character, and it can be handed to an agent that plays them. Every quote in a soul is checked against the script it claims to come from.
-- **Skills, not vibes.** Three Claude Code [skills](.claude/skills) and one [agent](.claude/agents/chispas-editor.md) hold the editorial process: write the next story, illustrate a character, publish an episode. One command, `revisar`, checks canon, links, quotes and freshness across the whole repo.
+- **Skills, not vibes.** Four Claude Code [skills](.claude/skills) and two [agents](.claude/agents) hold the editorial process: write the next story, illustrate a character, publish an episode, turn a published episode into a video. One command, `revisar`, checks canon, links, quotes and freshness across the whole repo.
 - **Two painters, one interface.** Seedream 5.0 Pro, through OpenRouter, paints the series now: about five cents an image, and every request is [logged](chispas/arte/registro-pintor.jsonl) with its prompt, its references and what it cost. The first painter, the open FLUX.2 klein 4B running on an Apple-silicon Mac, is one environment variable away, and what it painted is kept under the `arte-flux-klein` tag.
 
 ## What is real today
@@ -130,7 +130,7 @@ Rebuilding the site needs Node and ImageMagick (run `npm install` once inside `c
 | [`chispas/arte/`](chispas/arte) | Portraits, poses, brand, and each episode's plan and originals |
 | [`chispas/herramientas/`](chispas/herramientas) | The workshop: one CLI, the painter, the site generator |
 | [`docs/`](docs) | The published site, one folder per episode and per cast member |
-| [`.claude/`](.claude) | The skills and the agent that run the process |
+| [`.claude/`](.claude) | The skills and the agents that run the process |
 
 ## The ask
 

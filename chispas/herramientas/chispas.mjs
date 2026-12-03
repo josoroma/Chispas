@@ -20,6 +20,8 @@ import { leePlan, validaPlan, trabajosDePintura, nuevoPlan, rutaPlan, carpetaArt
 import { planPortada, planFinal, rotuloFinal } from './lib/portadas.mjs';
 import { escribeSitio, estado, SITIO, REPO } from './lib/sitio.mjs';
 import { validaAlmas, rutaAlma, leeAlma, slugDe } from './lib/almas.mjs';
+import { leeVideo, validaVideo, nuevoVideo, rutaVideo, presupuesto, filma, monta, hoja, rutaToma, rutaHoja, promptToma, recorteDe } from './lib/video.mjs';
+import { MODELO_VIDEO, listoParaFilmar } from './ia/filma_openrouter.mjs';
 
 const ARTE = join(RAIZ, 'arte');
 const TALLER = join(RAIZ, 'herramientas');
@@ -90,6 +92,16 @@ const AYUDA = `Taller de Chispas
                                     Pinta lo que falte del plan, arma portada y final con los logotipos y escribe docs/historias/NN-titulo/
   sitio                             Reescribe docs/: estilos, portada, las historias publicadas y la página de cada personaje con su alma
   almas                             Revisa las almas (almas/ID.md): secciones, citas contra los guiones y enlaces desde la biblia
+
+  VIDEO (una historia ya publicada, filmada toma por toma con Seedance 2.5 por OpenRouter; cada toma se cobra por segundo)
+  video N --plan                    Crea el esqueleto del plan de tomas (arte/historias/NN-titulo/video.json)
+  video N --validar                 Revisa el plan de tomas y dice cuánto dura y cuánto costaría, sin filmar
+  video N --prompt t03              Muestra el prompt que recibiría el modelo para esa toma
+  video N --animatica               Monta un borrador gratis (docs/videos/NN-titulo/): las ilustraciones quietas, con los tiempos y los subtítulos
+  video N --tope 3 [--solo t02,t05] [--rehacer]
+                                    Filma lo que falte sin pasar de ese tope en dólares, deja una hoja de cuadros por toma y monta
+  video N --montar [--parcial]      Solo monta con las tomas ya filmadas (--parcial: aunque falten)
+  video N --hojas                   Rehace la hoja de cuadros de cada toma filmada
 
   HISTORIAS
   contexto                          Qué quedó establecido, qué semillas hay y cuál es el número siguiente
@@ -283,6 +295,56 @@ async function principal() {
       console.log(`  Ábrala en ${relative(process.cwd(), join(SITIO, 'historias', g.archivo.replace(/\.md$/, ''), 'index.html'))}`);
       break;
     }
+    case 'video': {
+      // De una historia publicada a su video: plan de tomas, presupuesto, borrador gratis, filmación con tope y montaje.
+      const g = leeGuion(o._[0] ?? '');
+      const plan = leePlan(g);
+      const aqui = (ruta) => relative(process.cwd(), ruta);
+      if (o.plan) { console.log(`Plan de tomas creado: ${aqui(nuevoVideo(g, plan))}. Escriba el «movimiento» de cada toma y corra «video ${g.numero} --validar».`); break; }
+      const v = leeVideo(g);
+      const r = validaVideo(g, plan, v);
+      for (const x of r) console.log(`${x.nivel === 'error' ? '✗' : '!'} ${x.msg}`);
+      const errores = r.filter((x) => x.nivel === 'error').length;
+      if (errores) { console.log(`${errores} error(es), ${r.length - errores} aviso(s).`); throw new Error('El plan de tomas tiene errores: corríjalo antes de seguir.'); }
+      const p = presupuesto(g, v);
+      const resumen = () => {
+        for (const f of p.filas) console.log(`  ${f.id.padEnd(5)} ${f.de.padEnd(22)} ${String(f.segundos).padStart(3)} s  ${f.cartel ? 'gratis (cartel)' : `US$ ${f.costo.toFixed(2)}${f.hecha ? '  ya filmada' : ''}`}`);
+        const min = `${Math.floor(p.segundos / 60)} min ${Math.round(p.segundos % 60)} s`;
+        console.log(`Video del n.º ${g.numero}: ${v.tomas.length} tomas, ${min}, ${v.resolucion} ${v.proporcion}${v.audio ? ', con voces en español' : ', sin sonido'}, con ${MODELO_VIDEO}.`);
+        console.log(`Costo estimado: US$ ${p.total.toFixed(2)} en total; faltan ${p.porFilmar} toma(s) por filmar, cerca de US$ ${p.falta.toFixed(2)} (sin contar repeticiones).`);
+      };
+      if (o.prompt) {
+        const t = v.tomas.find((x) => x.id === o.prompt);
+        if (!t || t.tipo === 'cartel') throw new Error(`«${o.prompt}» no es una toma filmada del plan.`);
+        const c = recorteDe(g, plan, v, t);
+        if (c) console.log(`Primer cuadro: ${c.w}x${c.h} de ${c.ancho}x${c.alto} (se pierde ${c.pierde}; encuadre «${t.encuadre || 'centro'}»).\n`);
+        console.log(promptToma(plan, v, t));
+        break;
+      }
+      if (o.validar) { resumen(); console.log(r.length ? `${r.length} aviso(s).` : `✓ El plan de tomas del n.º ${g.numero} está completo.`); break; }
+      const dice = (m) => console.log(`✓ ${aqui(m.salida)}: ${m.tomas} tomas, ${Math.floor(m.segundos / 60)} min ${Math.round(m.segundos % 60)} s, ${m.medidas}${m.faltan.length ? ` (faltan ${m.faltan.join(', ')})` : ''}. Subtítulos: ${aqui(m.srt)}`);
+      if (o.animatica) { console.log('Montando la animática (no se filma nada)…'); dice(monta(g, plan, v, { animatica: true })); break; }
+      if (o.montar) { dice(monta(g, plan, v, { parcial: !!o.parcial })); break; }
+      if (o.hojas) { for (const t of v.tomas) if (existsSync(rutaToma(g, t.id))) console.log(`  ${aqui(hoja(rutaToma(g, t.id), rutaHoja(g, t.id)))}`); break; }
+      // Filmar cuesta: sin un tope aprobado no se manda nada.
+      resumen();
+      const tope = Number(o.tope);
+      if (!(tope > 0)) throw new Error(`Filmar cuesta. Enséñele este presupuesto a quien paga y corra «video ${g.numero} --tope <dólares aprobados>». Para ver el borrador gratis: «video ${g.numero} --animatica».`);
+      const faltas = listoParaFilmar();
+      if (faltas.length) throw new Error(faltas.join('\n'));
+      const solo = o.solo && o.solo !== true ? String(o.solo).split(',').map((x) => x.trim()) : null;
+      if (solo) for (const id of solo) if (!v.tomas.some((t) => t.id === id && t.tipo !== 'cartel')) throw new Error(`«${id}» no es una toma filmada del plan. Hay: ${v.tomas.filter((t) => t.tipo !== 'cartel').map((t) => t.id).join(', ')}.`);
+      const f = await filma(g, plan, v, { solo, rehacer: !!o.rehacer, tope });
+      console.log(`Filmadas: ${f.filmadas.join(', ') || 'ninguna'}. Gasto de esta corrida: US$ ${f.gasto.toFixed(3)}.`);
+      for (const id of f.filmadas) console.log(`  Mire ${aqui(rutaHoja(g, id))} antes de dar la toma por buena.`);
+      for (const x of f.fallas) console.log(`✗ ${x.id}: ${x.error}`);
+      if (f.detenida) console.log(`✗ ${f.detenida}`);
+      // Una toma que arranca del último cuadro de otra deja de empalmar si esa otra se filma de nuevo.
+      for (const id of f.filmadas) for (const t of v.tomas) if (t.sigue === id && existsSync(rutaToma(g, t.id)) && !f.filmadas.includes(t.id)) console.log(`! ${t.id} sigue a ${id}, que se filmó de nuevo: ya no empalma. Fílmela otra vez con «--solo ${t.id} --rehacer».`);
+      dice(monta(g, plan, v, { parcial: true }));
+      if (f.fallas.length || f.detenida) process.exitCode = 1;
+      break;
+    }
     case 'almas': {
       // Revisa las almas (chispas/almas/ID.md): secciones, citas contra los guiones y enlaces desde la biblia.
       const problemas = validaAlmas();
@@ -333,8 +395,8 @@ async function principal() {
       if (!navegador()) fallos.push('No hay Chrome ni Chromium: el estudio 3D no puede renderizar.');
       if (!existsSync(join(TALLER, 'node_modules', 'three'))) fallos.push('Falta three.js: corra «npm install» dentro de chispas/herramientas.');
       // El arte está al día si es más nuevo que las fichas y que el motor.
-      // Estos módulos no dibujan las láminas que arma «arte» (son el pintor, los guiones y el sitio): no cuentan.
-      const noDibujan = ['ilustrar.mjs', 'plan.mjs', 'portadas.mjs', 'sitio.mjs', 'guion.mjs', 'almas.mjs'];
+      // Estos módulos no dibujan las láminas que arma «arte» (son el pintor, los guiones, el sitio y el video): no cuentan.
+      const noDibujan = ['ilustrar.mjs', 'plan.mjs', 'portadas.mjs', 'sitio.mjs', 'guion.mjs', 'almas.mjs', 'video.mjs'];
       const fuentes = [join(TALLER, 'elenco.mjs'), ...['lib', 'tres'].flatMap((d) => readdirSync(join(TALLER, d)).filter((f) => !noDibujan.includes(f)).map((f) => join(TALLER, d, f)))];
       const ultimaFuente = Math.max(...fuentes.map((f) => statSync(f).mtimeMs));
       for (const t of trabajosDeArte()) {
@@ -376,7 +438,18 @@ async function principal() {
         if (!existsSync(publicada) || !existsSync(join(SITIO, 'elenco', slugDe(id), 'index.html'))) fallos.push(`Falta la página de ${id} en docs/elenco/: corra «sitio».`);
         else if (readFileSync(publicada, 'utf8') !== leeAlma(id)) fallos.push(`El alma de ${id} cambió y su página no: corra «sitio».`);
       }
+      // Los planes de tomas de video (video.json), si los hay, tienen que estar válidos contra su guion y su plan de ilustraciones.
+      let videos = 0;
+      for (const { guion: g } of informe) {
+        if (!existsSync(rutaVideo(g)) || !existsSync(rutaPlan(g))) continue;
+        try {
+          const malos = validaVideo(g, leePlan(g), leeVideo(g)).filter((y) => y.nivel === 'error');
+          for (const x of malos) fallos.push(`Plan de tomas del n.º ${g.numero}: ${x.msg}`);
+          if (!malos.length) videos++;
+        } catch (e) { fallos.push(e.message); }
+      }
       if (fallos.length) { fallos.forEach((f) => console.log(`✗ ${f}`)); console.log(`\n${fallos.length} problema(s).`); process.exitCode = 1; } else {
+        if (videos) console.log(`✓ ${videos} plan(es) de tomas de video válidos.`);
         console.log('✓ Estudio 3D listo (Chrome y three.js).');
         console.log(`✓ ${Object.keys(ELENCO).length} personajes: semillas estables y arte PNG al día.`);
         console.log('✓ personajes.md muestra a todo el elenco y sus enlaces existen.');
