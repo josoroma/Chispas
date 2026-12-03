@@ -51,17 +51,24 @@ export const MOTES = {
   DON_TONO: 'the shaved-ice vendor', LUCHO: 'the boy with the red cap',
 };
 
-// Lo que un personaje deja a un lado cuando ayuda dentro de una casa (cocinar, amasar, limpiar): Isa su salveque
-// y Ruby su cuaderno. En el plan de la viñeta se escribe «"sin": ["ISA", "RUBY"]». El taller quita el objeto de
-// la seña y del retrato de esa escena y le dice al modelo en qué se aparta de la imagen de referencia, que sí lo trae.
+// Lo que un personaje deja a un lado cuando está dentro de una casa (cocina, sala, cuarto): Isa su salveque,
+// Ruby su cuaderno y Namú su bolso tejido con la jícara. En el plan de la viñeta se escribe «"sin": ["ISA", "RUBY", "NAMU"]».
+// El taller quita el objeto de la seña y del retrato de esa escena y le dice al modelo en qué se aparta de la
+// imagen de referencia, que sí lo trae.
 export const SIN_ENSER = {
   ISA: {
     sena: [', red rubber boots and a cloth backpack', ' and red rubber boots'], retrato: [', a patched cloth backpack', ''],
-    nota: 'Unlike in her reference image, the ponytail girl wears no backpack in this picture: she has left it at home, and her shoulders and her back are free.',
+    // «Her shoulders are free» la pintó en camiseta sin mangas (n.º 6, p2.v1): se dice qué lleva puesto, no qué le queda libre.
+    nota: 'Unlike in her reference image, the ponytail girl wears no backpack in this picture: she has left it at home, and there are no straps over her short-sleeved striped t-shirt.',
   },
   RUBY: {
     sena: null, retrato: [', a spiral notebook in her hand', ''],
     nota: 'Unlike in her reference image, the girl with the afro puffs carries no notebook in this picture: both of her hands are free.',
+  },
+  NAMU: {
+    sena: [', black rubber boots and a woven crossbody bag', ' and black rubber boots'],
+    retrato: [', a woven crossbody bag with a small carved gourd bowl hanging from it', ''],
+    nota: 'Unlike in his reference image, the long-haired boy wears no bag in this picture: he has left his woven bag and its gourd bowl at home, and nothing hangs across his chest or at his hip.',
   },
 };
 // La seña o el retrato de un personaje, sin su enser si la viñeta lo pide. Falla si el texto ya no trae lo que hay que quitar.
