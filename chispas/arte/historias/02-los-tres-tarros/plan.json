@@ -18,7 +18,7 @@
         "YANN",
         "CINCO"
       ],
-      "accion": "On the left, {YANN} stands in front of the bakery, next to an old delivery bicycle loaded with bread baskets, lifting a baking tray of chocolate buns high above his head with both hands and looking down with an amused frown. On the ground to his right, {CINCO} stands up on his two hind legs, seen from the side, his snout pointing toward the LEFT edge of the picture, stretching up toward the tray",
+      "accion": "On the left, one old delivery bicycle loaded with bread baskets stands parked upright by itself, propped on its kickstand: one thin metal leg that slants from the middle of the bicycle's frame down to the sand, in plain view between the two wheels. Just to the right of the bicycle, in front of the bakery, stands {YANN}, lifting a baking tray of chocolate buns high above his head with both hands and looking down with an amused frown. On the ground to his right, {CINCO} stands up on his two hind legs, seen from the side, his snout pointing toward the LEFT edge of the picture, stretching up toward the tray. The sandy street is painted all the way down to the bottom edge of the picture and into both bottom corners",
       "lugar": "PANADERIA_AFUERA",
       "luz": "before dawn, dark blue sky with the last stars, warm yellow lamplight glowing from the bakery window and door",
       "alt": "Antes del amanecer, frente a la panadería, Yann levanta la bandeja de pan de chocolate por encima de la cabeza. Cinco, parado en dos patas, estira el hocico."
@@ -74,7 +74,7 @@
         "RUBY",
         "NAMU"
       ],
-      "accion": "Seen from the front, three friends sit side by side on a big driftwood log on the beach, the turquoise sea behind them. In the middle sits {ISA}, holding with both hands one big paper cup of shaved ice topped with red syrup and white condensed milk. On one side of her sits {RUBY}, lifting a spoonful to her open mouth. On the other side sits {NAMU}, dipping his spoon into the cup",
+      "accion": "Seen from the front, three friends sit side by side on a big driftwood log on the beach, the turquoise sea behind them. In the middle sits {ISA}, holding with both hands one big paper cup of shaved ice topped with red syrup and white condensed milk, with one little white plastic spoon stuck upright in the ice. On one side of her sits {RUBY}, lifting one little white plastic spoon, heaped with red shaved ice, to her open mouth. On the other side sits {NAMU}, who has just had a bite and smiles with his mouth closed: he holds one little white plastic spoon upright in front of his own chest, in one closed fist, a short spoon with one handle and one single round bowl at its top end, and his other hand rests on his own knee",
       "lugar": "PLAYA",
       "luz": "midday, bright sun",
       "alt": "Los tres, sentados en un tronco en la playa, comparten un copo grande: Isa sostiene el vaso, Ruby prueba una cucharada y Namú alista su cuchara."
@@ -116,10 +116,10 @@
         "NAMU",
         "PATACON"
       ],
-      "accion": "Under the big sea-almond tree, a big metal tin full of small bananas hangs in the air on a thick rope. The rope goes up from the tin, over a branch of the tree, and comes down on the other side to {PATACON}, who grips the end of the rope in his teeth and pulls it tight, leaning back on the sand with his four paws dug in. Under the hanging tin stands {NAMU}, reaching up with both hands to steady the tin, with a small calm smile",
+      "accion": "Under the big sea-almond tree, a big metal tin full of small bananas hangs in the air from one short thick rope that is tied with a knot around a branch of the tree. Under the hanging tin stands {NAMU}, reaching up with both hands to steady the tin, with a small calm smile. A few steps away, {PATACON} sits on his haunches on the sand, calm, his mouth closed and his head tilted, looking up at the tin and waiting",
       "lugar": "LA_PANGA_DIA",
       "luz": "afternoon, warm light",
-      "alt": "Bajo el almendro, la lata de bananos ya cuelga de una rama. Namú la guía con las manos y Patacón tira de la cuerda con los dientes."
+      "alt": "Bajo el almendro, la lata de bananos ya cuelga de una rama. Namú la acomoda con las manos y Patacón, sentado en la arena, espera."
     },
     {
       "en": "final",
