@@ -1,0 +1,149 @@
+{
+  "historia": 5,
+  "ilustraciones": [
+    {
+      "en": "portada",
+      "personajes": [
+        "RUBY"
+      ],
+      "accion": "{RUBY} stands on the pale sand of the beach, seen full figure from her head down to her sandals, facing the viewer with her feet planted apart and her chin up, with a proud, clever smile. With one hand she holds up at shoulder height one blue snorkel mask with its snorkel tube, hanging by its strap from her fingers; with her other arm she hugs her closed spiral notebook against her chest. Behind her, floating on the calm clear water close to the shore, there is one small wooden motorboat, empty, its side painted plain white with one green stripe, with a little outboard motor at its stern. The top quarter of the picture is only calm blue sky and a few palm fronds. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAYA_ARRECIFE",
+      "luz": "bright morning, soft golden light",
+      "alt": "Ruby, de pie en la playa, levanta una careta con tubo en una mano y abraza la libreta con el otro brazo. Detrás, en el agua clara, flota una lancha blanca y verde."
+    },
+    {
+      "en": "p1.v5",
+      "personajes": [
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "On the pale sand of the beach, two girls of exactly the same height (the same age, their heads level) are seen from the side, one right behind the other, both facing the right edge of the picture. In front is {RUBY}, who leans backward with her heels dug into the sand and her knees locked, hugging her closed spiral notebook against her chest with both arms, her eyes wide and her lips pressed tight; her two afro puffs are both in view. Right behind her is {ISA}, who pushes her forward with both hands on her friend's shoulders, leaning in with her whole weight, laughing fondly, her ponytail swinging. Their feet plow two furrows in the sand. Far away at the right edge, small in the distance, the short wooden dock reaches out over the calm sea. The scene fills the whole frame, edge to edge",
+      "lugar": "MUELLE",
+      "luz": "sunrise, soft pink and golden light and long shadows",
+      "alt": "En la playa, al amanecer, Isa empuja a Ruby por los hombros, riéndose. Ruby se echa para atrás con los talones clavados en la arena y la libreta abrazada. Al fondo, el muelle."
+    },
+    {
+      "en": "p2.v3",
+      "personajes": [
+        "CINCO"
+      ],
+      "extras": true,
+      "accion": "On the sand at the foot of the short wooden dock. At the right side of the picture, {CINCO} stands on his four legs, seen from the side, his snout pointing toward the LEFT edge of the picture, and sneezes with his whole body: his eyes shut tight, his mouth wide open, his ears blown back and his curly tail stretched out straight. The sneeze blasts a big spray of sand forward across the picture, all over the two shiny brown shoes of one man who stands at the left side. The man is a boat salesman who is not from the reference images: a grown man in a loud flowered shirt, dark sunglasses and white trousers, who hops back on one foot with both arms thrown out and his very wide smile turning into a grimace. The piglet is small: his back reaches only as high as the man's knee. Behind them, tied to the dock, floats one small sky-blue wooden motorboat, shiny with fresh paint. The scene fills the whole frame, edge to edge",
+      "lugar": "MUELLE",
+      "luz": "early morning, soft golden light",
+      "alt": "¡Achís! Cinco estornuda con todo el cuerpo y le llena de arena los zapatos al vendedor, un señor de camisa floreada y anteojos oscuros que brinca hacia atrás. Detrás, la lancha celeste, brillante de pintura fresca."
+    },
+    {
+      "en": "p3.v2",
+      "personajes": [
+        "TIO_WINSTON",
+        "RUBY"
+      ],
+      "accion": "On the planks of the short wooden dock. At the right, tied alongside the dock, floats one sturdy wooden motorboat, its side painted plain white with one green stripe, with an outboard motor at its stern and its bow pointing away toward the open sea. Beside it on the dock stands {TIO_WINSTON}, a man in his mid-fifties with short grey hair and a short grey beard, his skin the same dark brown as in his reference image: he bends a little to rest one big open hand on the edge of the boat, his other hand on his hip, and looks down at the girl with a calm, serious face. In front of him, at the left, stands {RUBY}, a twelve-year-old whose head reaches his chest, with her feet planted apart and her chin lifted, looking straight up at his face, her two fists clenched at her sides and her closed spiral notebook tucked under one arm. The scene fills the whole frame, edge to edge",
+      "lugar": "MUELLE",
+      "luz": "morning, bright sun",
+      "alt": "En el muelle, el tío Winston pone la mano sobre la borda de su lancha, blanca y verde, y mira a Ruby muy serio. Ruby, plantada frente a él con los puños apretados, lo mira hacia arriba."
+    },
+    {
+      "en": "p4.v1",
+      "personajes": [
+        "RUBY",
+        "MISS_HAZEL"
+      ],
+      "accion": "Inside the wooden kitchen, at the big kitchen table. On the near side of the table sits {RUBY} on a wooden chair, slumped forward with her forehead resting flat on the tabletop and her two arms hanging limp at her sides, her face hidden against the wood, her two afro puffs both in view. On the table next to her head stands one glass jar half full of golden coins, with one small drawing of a motorboat taped on the outside of the glass. On the far side of the table stands {MISS_HAZEL}, an elderly woman with her skin the same dark brown as in her reference image, kneading one big ball of bread dough on the floured tabletop with both hands, glancing down at her granddaughter with a patient, tender face. The rest of the table is bare, only dusted with flour. The scene fills the whole frame, edge to edge",
+      "lugar": "inside a Caribbean wooden kitchen painted yellow and green: a wood stove, a window with lace curtains, a wooden table, a tall wooden cupboard",
+      "luz": "late morning light through the window",
+      "alt": "En la cocina, Ruby tiene la frente pegada a la mesa y los brazos colgando, al lado del tarro de la lancha. Del otro lado de la mesa, Miss Hazel amasa pan bon y la mira de reojo, con paciencia."
+    },
+    {
+      "en": "p5.v3",
+      "personajes": [],
+      "extras": true,
+      "accion": "A memory from forty years ago, painted as a monochrome sepia watercolor like an old faded photograph: the sea, the sky, the palms and the boy are all painted only in shades of warm brown, ochre and cream. One thin teenage boy of about fifteen with dark brown skin and short black hair, barefoot, in rolled-up trousers and an old sleeveless shirt, stands knee-deep in the calm shallow sea, seen from behind and a little from the side, his whole body twisted in a big throwing motion with both arms flung forward. He has just thrown one round fishing cast net, which sails through the air in front of him and opens wide like a flower above the water, its rim ringed with small lead weights. Far behind, a low shore with coconut palms. The scene fills the whole frame, edge to edge",
+      "lugar": "the calm shallow sea off a Caribbean beach in Costa Rica, long ago, all in sepia tones",
+      "luz": "early morning, soft light, sepia tones like an old photograph on aged paper",
+      "alt": "El recuerdo, en sepia: un Winston adolescente, flaco y descalzo, con el agua a las rodillas, lanza la atarraya, que se abre como una flor sobre el mar."
+    },
+    {
+      "en": "p6.v5",
+      "personajes": [
+        "RUBY",
+        "ISA"
+      ],
+      "accion": "On the sand of the reef beach, two girls of the same height beside one big driftwood log. On the left, {RUBY} has just jumped to her feet in front of the log and stands on tiptoe with both arms thrown high in the air, holding her closed spiral notebook in one raised hand, her eyes wide and shining and her mouth wide open in a shout of joy. Right above the head of {RUBY} bursts one big golden four-pointed spark with bright rays. On the right, {ISA} stays sitting on the driftwood log, turned toward her friend, pressing both of her hands flat over her own mouth, her eyes huge and delighted above her fingers. Behind them lies the clear turquoise water of the reef. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAYA_ARRECIFE",
+      "luz": "afternoon, bright sun",
+      "alt": "¡¡Chispa!! En la playa del arrecife, Ruby se levanta de un salto con los brazos en alto y la libreta en la mano, y una chispa dorada le estalla sobre la cabeza. Isa, sentada en el tronco, se tapa la boca con las dos manos."
+    },
+    {
+      "en": "p7.v5",
+      "personajes": [
+        "NAMU",
+        "PATACON"
+      ],
+      "accion": "{NAMU} sits on the edge of the old turquoise rowboat that lies on the sand, with his black boots resting on the sand, his head bowed and his eyes on his work: he holds one long thin stick in one hand and peels the bark off it with one small pocketknife held in his other hand, and thin curls of bark fall on the sand. On the sand right beside his boots, {PATACON} sleeps curled up with his eyes closed, one ear standing up and his other ear folded over. The dog is of medium-small size: curled up, he is about as big as the boy's woven bag. The scene fills the whole frame, edge to edge",
+      "lugar": "LA_PANGA_DIA",
+      "luz": "late afternoon, warm golden light",
+      "alt": "En La Panga, Namú, sentado en la borda, pela una vara con la navaja sin levantar la vista. Patacón duerme hecho un ovillo junto a sus botas."
+    },
+    {
+      "en": "p8.v3",
+      "personajes": [
+        "RUBY",
+        "CINCO",
+        "PATACON"
+      ],
+      "accion": "On the empty sand of the reef beach, in the long shade of one leaning coconut palm. In the middle, {RUBY} sits on one low wooden stool with her elbows on her knees and her chin resting on her two fists, staring out at the empty beach with a worried frown. On the sand in front of her lies one long wooden plank, and on the plank four snorkel masks are lined up in one neat row, each mask with its own snorkel tube: four masks in all, waiting. On the sand at the right of her stool, {CINCO} sleeps flat on his belly with his eyes closed, seen from the side, his snout pointing toward the LEFT edge of the picture. On the sand at the left of her stool sits {PATACON}, one ear standing up and his other ear folded over, his head lowered, staring hard at one small red crab on the sand in front of his paws. The piglet and the dog are small: the sitting dog's head is level with the girl's knee. All the beach and the water around them are empty and still. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAYA_ARRECIFE",
+      "luz": "mid-afternoon, bright sun and long palm shadows",
+      "alt": "La playa del arrecife, vacía. Ruby espera sentada en un banquito, con la cara entre los puños, frente a las cuatro caretas alineadas sobre una tabla. Cinco duerme a un lado; al otro, Patacón vigila un cangrejo."
+    },
+    {
+      "en": "p9.v5",
+      "personajes": [
+        "PATACON",
+        "RUBY"
+      ],
+      "accion": "At the water's edge of the reef beach. At the right, {PATACON} trots out of the shallow clear water onto the wet sand, dripping wet, his head held high, his tail up, one ear standing up and his other ear folded over, carrying in his mouth one blue snorkel mask by its strap, its snorkel tube dangling. At the left, facing him, {RUBY} kneels on the wet sand with both arms stretched out toward him and both hands open, laughing with relief. Small waves foam behind the dog. The dog is of medium-small size: his back is level with the kneeling girl's waist. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAYA_ARRECIFE",
+      "luz": "late afternoon, warm golden light",
+      "alt": "Patacón sale del agua chorreando, con la cabeza en alto y la careta en el hocico, muy orgulloso. Ruby lo espera de rodillas en la arena mojada, con los brazos abiertos."
+    },
+    {
+      "en": "p10.v1",
+      "personajes": [
+        "RUBY"
+      ],
+      "accion": "At night, at the open kitchen window. On the wooden windowsill stands one glass jar half full of golden coins, with one small drawing of a motorboat taped on the outside of the glass. At the right side of the picture, {RUBY} stands close to the windowsill, seen from the side from the waist up and facing the left edge of the picture, her two afro puffs both in view. She holds one hand just above the mouth of the jar, its fingers opening, and three golden coins fall from her fingers into the jar, caught in mid-air; her other hand rests flat on the windowsill. She watches the coins fall with a small proud smile, her face and arms lit by warm yellow lamplight. White lace curtains frame the window, and outside there is the night sky with a round moon over the dark sea. The scene fills the whole frame, edge to edge",
+      "lugar": "the window of a Caribbean wooden kitchen painted yellow and green, with lace curtains, at night",
+      "luz": "night, warm yellow lamplight inside and blue moonlight outside",
+      "alt": "De noche, en la ventana de la cocina, Ruby deja caer las monedas, una por una, en el tarro del dibujo de la lancha. Afuera, la luna sobre el mar."
+    },
+    {
+      "en": "final",
+      "personajes": [
+        "MISS_HAZEL",
+        "RUBY",
+        "ISA"
+      ],
+      "extras": true,
+      "accion": "Night on the front porch of a small wooden house. The front door stands wide open and warm yellow light pours out of it. In the doorway stands {MISS_HAZEL}, an elderly woman with her skin the same dark brown as in her reference image, holding the door open with one hand and resting her other hand on her chest, her eyebrows raised in surprise. From behind her, on one side, {RUBY} leans out past the door frame, hugging her closed spiral notebook against her chest with both arms, her mouth open in surprise. From behind the grandmother's other side, {ISA} leans out too, holding on to the door frame with both hands, her eyes wide. The two girls are the same height, their heads level with the grandmother's shoulder. Along the porch, facing the door, waits a line of four village children who are not from the reference images, seen from behind and from the side, each one different. First in the line is a small girl with two long braids and a red dress, who hugs one glass jar of coins against her chest and looks up at the grandmother. Behind her waits a boy in a white undershirt who hugs one tin can. Then a tall girl with short curly hair and an orange dress, who holds one bulging sock full of coins. Last, a little boy in a yellow cap who hugs one small glass jar. The scene fills the whole frame, edge to edge",
+      "lugar": "the wooden front porch of a small Caribbean house on stilts painted yellow and green, at night: a plank floor, a porch railing, potted plants, coconut palms and a starry sky behind",
+      "luz": "night, warm yellow light from the open door and a dark blue starry sky",
+      "alt": "De noche, en el corredor de la casa, una fila de niños del pueblo espera frente a la puerta abierta: cada uno abraza un frasco, una lata o una media llena de monedas. Miss Hazel, Ruby e Isa se asoman, sorprendidas."
+    }
+  ],
+  "acotaciones": {
+    "1.1": "El muelle de madera al amanecer: lanchas de colores amarradas, pelícanos en los postes, redes tendidas. Ruby e Isa caminan por la playa hacia allá, con Cinco detrás.",
+    "1.4": "Ruby piensa en el tarro de la ventana, el del dibujo de la lancha.",
+    "3.2": "Es su propia lancha, blanca y verde. En la proa, pintado a mano: «EVERY MICKLE».",
+    "3.3": "Ruby, inmóvil. Un pelícano pasa por detrás.",
+    "3.5": "En la libreta, un solo renglón, subrayado dos veces: «= 111 AÑOS».",
+    "5.5": "De vuelta al presente. La «EVERY MICKLE» llena de turistas, con el tío Winston al timón.",
+    "6.3": "Una turista le pregunta al tío Winston, que amarra la lancha.",
+    "7.1": "La Panga. La libreta abierta: «Careta usada con tubo (tío Winston): ₡5 000. Alquiler: ₡1 000 la hora».",
+    "9.1": "Cuatro turistas flotan boca abajo sobre el arrecife, entre peces de colores. En la arena, junto al banquito de Ruby, cuatro chancletas en fila, cada una con un papelito numerado.",
+    "10.3": "En el tarro, el dibujo de la lancha tiene ahora una escalera al lado, con cinco peldaños: «CARETAS → ALETAS → KAYAK → BOTE → LANCHA». Y abajo: «₡3 000 000 — a los 19».",
+    "10.5": "Tocan a la puerta. En el corredor, una fila de niños del pueblo; cada uno abraza un frasco, una lata o una media llena de monedas. Miss Hazel, Ruby e Isa se asoman."
+  }
+}

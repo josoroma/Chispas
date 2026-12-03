@@ -63,6 +63,10 @@ export const LUGARES = {
   CABINAS_EL_ALMENDRO: 'the garden of a small family guesthouse in a Caribbean village in Costa Rica: a low wooden gate standing open on a sand path, small wooden cabins on stilts painted in soft colors with little porches, red and orange heliconias, one enormous sea-almond tree shading the yard, the rainforest behind',
   FINCA_DON_CHEPE: 'a small tropical farm: a wooden gate, a pig pen with a rusty zinc roof and wooden boards, banana plants, red earth, green hills behind',
   PLAYA: 'a wild Caribbean beach in Costa Rica: pale sand, turquoise sea, leaning coconut palms and sea-almond trees, the rainforest right behind the sand',
+  // El muelle del pueblo (final del n.º 4 y n.º 5). Sin lanchas ni rótulos: la lancha de cada viñeta se nombra en la acción.
+  MUELLE: 'the beach of a tiny Caribbean fishing village in Costa Rica: pale sand, one short old wooden dock on thick posts reaching out over the calm turquoise sea, coconut palms and sea-almond trees, the rainforest behind',
+  // La playa del arrecife, donde Ruby alquila caretas (n.º 5). Sin gente ni objetos: se nombran en la acción.
+  PLAYA_ARRECIFE: 'a small quiet Caribbean beach in Costa Rica beside a coral reef: pale sand, very clear shallow turquoise water with the dark shapes of the reef showing under the surface, a thin line of white foam far out where the waves break on the reef, leaning coconut palms and sea-almond trees, the rainforest right behind the sand',
   PARADA: 'a rural bus stop where the rainforest meets the sand: one wooden bench under a little rusty zinc roof, a dirt road, blue mountains far away',
   SENDERO: 'a narrow path where the rainforest touches the beach: giant leaves, tree roots, heliconias, little crabs on the sand',
   LA_PANGA: 'the mouth of a small creek on a Caribbean beach at dusk: an old turquoise wooden rowboat with peeling paint, no mast and no sail, lying stranded on the sand under a big sea-almond tree; rainforest on one side, calm sea on the other',
