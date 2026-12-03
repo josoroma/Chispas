@@ -214,7 +214,8 @@ export function trabajoEscena(o = {}) {
   const unaSola = 'One single continuous picture that fills the frame: not a comic page, no panels, no split image, no inset frames.';
   const escenario = donde ? `Setting, painted around them in the same style: ${donde}. Do not copy the backgrounds of the reference images.` : e.fondo;
   const partes = n === 0
-    ? [e.prompt, `Scene with no people in it: ${pasa}.`, unaSola, escenario]
+    // Sin elenco pero con extras (el grabado del mercado colonial del n.º 3) sí hay gente: no se dice «sin gente».
+    ? [e.prompt, extras ? `${pasa}.` : `Scene with no people in it: ${pasa}.`, unaSola, escenario]
     : [
       n === 1
         ? 'A new storybook illustration of the character from the reference image, in a scene.'
