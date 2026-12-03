@@ -2,18 +2,20 @@
 // modelo de video (ia/filma_openrouter.mjs) y las monta con ffmpeg en un solo MP4 con subtítulos en español.
 // El plan vive junto al de ilustraciones, en chispas/arte/historias/NN-titulo/video.json. El guion no se toca:
 // todo lo que se dice en el video se copia tal cual de él.
-import { readFileSync, existsSync, writeFileSync, mkdirSync, mkdtempSync, rmSync, copyFileSync } from 'node:fs';
+import { readFileSync, existsSync, writeFileSync, mkdirSync, mkdtempSync, rmSync, copyFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
-import { RAIZ } from './guion.mjs';
-import { carpetaArte, carpetaDe } from './plan.mjs';
+import { RAIZ, leeGuion, listaHistorias } from './guion.mjs';
+import { carpetaArte, carpetaDe, leePlan, rutaPlan } from './plan.mjs';
 import { SITIO } from './sitio.mjs';
 import { ELENCO } from '../elenco.mjs';
 import { MOTES } from '../estilos.mjs';
 import { RESOLUCIONES, PROPORCIONES, SEGUNDOS, estimaCosto, mide, filmaNube, recorteA } from '../ia/filma_openrouter.mjs';
 
-export const rutaVideo = (g) => join(carpetaArte(g), 'video.json');
+// La promo no es de una sola historia: su plan y sus carteles viven en chispas/arte/promo/.
+export const CARPETA_PROMO = join(RAIZ, 'arte', 'promo');
+export const rutaVideo = (g) => (g.promo ? join(CARPETA_PROMO, 'video.json') : join(carpetaArte(g), 'video.json'));
 // Los videos quedan junto al sitio, en docs/videos/NN-titulo/, pero git no los sube (.gitignore): pesan.
 export const carpetaVideo = (g) => join(SITIO, 'videos', carpetaDe(g));
 export const rutaToma = (g, id) => join(carpetaVideo(g), 'tomas', `${id}.mp4`);
@@ -60,9 +62,30 @@ export function medidasVideo(resolucion, proporcion) {
 }
 
 // La imagen de un ancla («p3.v5», «portada», «final») o de un cartel («portada-armada», «final-armada»).
+// En la promo las anclas llevan el número de la historia («4/p7.v4», «1/final-armada») y hay carteles propios.
+const esImagenDeCartel = (plan, en) => (plan.carteles ? en in plan.carteles : CARTELES.includes(en));
 function imagenDe(g, plan, en) {
+  if (plan.carteles) return plan.carteles[en] || plan.ilustraciones.find((i) => i.en === en)?.ruta || null;
   if (CARTELES.includes(en)) return join(carpetaArte(g), `${en}.png`);
   return plan.ilustraciones.find((i) => i.en === en)?.ruta || null;
+}
+
+// El guion y el plan «de mentira» de la promo: todo lo que dicen los doce guiones y todas las ilustraciones
+// publicadas, más las tomas ya filmadas de cada historia («1/t05»), que la promo puede reutilizar sin pagar.
+export function contextoPromo() {
+  const g = { numero: 'promo', promo: true, titulo: 'Promo', archivo: 'promo.md', paginas: [] };
+  const plan = { ilustraciones: [], carteles: {}, tomas: {} };
+  for (const archivo of listaHistorias()) {
+    const h = leeGuion(archivo);
+    g.paginas.push(...h.paginas);
+    if (!existsSync(rutaPlan(h))) continue;
+    for (const i of leePlan(h).ilustraciones) plan.ilustraciones.push({ ...i, en: `${h.numero}/${i.en}` });
+    for (const c of CARTELES) plan.carteles[`${h.numero}/${c}`] = join(carpetaArte(h), `${c}.png`);
+    const tomas = join(carpetaVideo(h), 'tomas');
+    if (existsSync(tomas)) for (const f of readdirSync(tomas)) { const m = f.match(/^([a-z0-9][a-z0-9-]*)\.mp4$/); if (m && !m[1].includes('-anterior')) plan.tomas[`${h.numero}/${m[1]}`] = join(tomas, f); }
+  }
+  if (existsSync(CARPETA_PROMO)) for (const f of readdirSync(CARPETA_PROMO)) if (f.endsWith('.png')) plan.carteles[f.replace(/\.png$/, '')] = join(CARPETA_PROMO, f);
+  return { g, plan };
 }
 // La toma de la que sale el primer cuadro: una que «sigue» a otra hereda la ilustración de la primera de la cadena.
 function raiz(v, t, vistos = new Set()) {
@@ -71,6 +94,10 @@ function raiz(v, t, vistos = new Set()) {
   return raiz(v, v.tomas.find((x) => x.id === t.sigue), vistos);
 }
 const esCartel = (t) => t.tipo === 'cartel';
+// Una toma ya filmada en otro video, que se reutiliza tal cual (o un pedazo: «corte»). No se paga otra vez.
+const esClip = (t) => t.tipo === 'clip';
+export const seFilma = (t) => !esCartel(t) && !esClip(t);
+const rutaClip = (plan, t) => plan.tomas?.[t.clip] || null;
 // Quiénes salen en una toma: los de la ilustración de la que parte, o los de sus referencias.
 function elencoDe(plan, v, t) {
   const r = raiz(v, t);
@@ -80,9 +107,9 @@ function elencoDe(plan, v, t) {
 
 export function leeVideo(g) {
   const ruta = rutaVideo(g);
-  if (!existsSync(ruta)) throw new Error(`La historia ${g.numero} no tiene plan de tomas (${corta(ruta)}). Créelo con «video ${g.numero} --plan».`);
+  if (!existsSync(ruta)) throw new Error(g.promo ? `La promo no tiene plan de tomas (${corta(ruta)}): se escribe a mano; vea la skill chispas-video.` : `La historia ${g.numero} no tiene plan de tomas (${corta(ruta)}). Créelo con «video ${g.numero} --plan».`);
   let v;
-  try { v = JSON.parse(readFileSync(ruta, 'utf8')); } catch (e) { throw new Error(`El plan de tomas de la historia ${g.numero} no es JSON válido: ${e.message}`); }
+  try { v = JSON.parse(readFileSync(ruta, 'utf8')); } catch (e) { throw new Error(`El plan de tomas de ${g.promo ? 'la promo' : `la historia ${g.numero}`} no es JSON válido: ${e.message}`); }
   v.resolucion = v.resolucion || '720p';
   v.proporcion = v.proporcion || '4:3';
   v.audio = v.audio !== false;
@@ -147,6 +174,21 @@ export function validaVideo(g, plan, v) {
   if (!v.tomas.length) error('El plan no tiene tomas.');
   const guion = dichos(g);
   const vistos = new Set();
+  // Lo que se dice: quién puede hablar, con qué voz, y que el texto esté en el guion tal cual.
+  // En la promo, la narradora dice el texto de la promo (no sale de ningún guion); los personajes, solo lo suyo.
+  const revisaDice = (t, donde) => {
+    if (!Array.isArray(t.dice)) { error(`${donde}: «dice» es una lista de { quien, texto }.`); return false; }
+    for (const d of t.dice) {
+      if (!d.quien || !d.texto) { error(`${donde}: cada línea de «dice» lleva «quien» y «texto».`); continue; }
+      if (MUDOS.includes(d.quien)) error(`${donde}: ${d.quien} no habla nunca.`);
+      else if (d.quien !== 'NARRADORA' && !ELENCO[d.quien] && !d.voz) error(`${donde}: «${d.quien}» no es del elenco: descríbale la voz en «voz», en inglés.`);
+      else if ((d.quien === 'NARRADORA' || ELENCO[d.quien]) && !VOCES[d.quien] && !d.voz) error(`${donde}: ${d.quien} no tiene voz en VOCES (lib/video.mjs).`);
+      const texto = limpia(d.texto);
+      if (g.promo && d.quien === 'NARRADORA') continue;
+      if (!guion.some((linea) => linea.includes(texto))) error(`${donde}: «${texto.slice(0, 60)}${texto.length > 60 ? '…' : ''}» no está en ${g.promo ? 'ningún guion' : 'el guion'}. ${g.promo ? 'En la promo, los personajes dicen solo lo que ya dijeron en una historia' : 'El video dice solo lo que el guion dice'}, copiado tal cual.`);
+    }
+    return true;
+  };
   for (const t of v.tomas) {
     const donde = `Toma «${t.id}»`;
     if (!/^[a-z0-9][a-z0-9-]*$/.test(t.id || '')) { error(`${donde}: el «id» va en minúsculas, sin espacios (t01, t02…).`); continue; }
@@ -159,15 +201,22 @@ export function validaVideo(g, plan, v) {
       if (!(t.segundos >= 1 && t.segundos <= 20)) error(`${donde}: un cartel dura de 1 a 20 segundos.`);
       continue;
     }
+    if (esClip(t)) {
+      vistos.add(t.id);
+      if (!rutaClip(plan, t)) error(`${donde}: «clip» debe nombrar una toma ya filmada de una historia, como «1/t05». Hay: ${Object.keys(plan.tomas || {}).join(', ') || 'ninguna'}.`);
+      if (t.corte !== undefined && !(Array.isArray(t.corte) && t.corte.length === 2 && t.corte[0] >= 0 && t.corte[1] > t.corte[0])) error(`${donde}: «corte» es [desde, hasta], en segundos.`);
+      revisaDice(t, donde);
+      continue;
+    }
     const origenes = ['desde', 'sigue', 'referencias'].filter((k) => t[k] !== undefined);
     if (origenes.length > 1) error(`${donde}: lleva «${origenes.join('» y «')}»; una toma parte de una sola cosa.`);
     if (t.desde !== undefined) {
       const img = imagenDe(g, plan, t.desde);
-      if (!img || CARTELES.includes(t.desde)) error(`${donde}: «desde» debe ser un ancla del plan de ilustraciones (${plan.ilustraciones.map((i) => i.en).join(', ')}).`);
+      if (!img || esImagenDeCartel(plan, t.desde)) error(`${donde}: «desde» debe ser un ancla del plan de ilustraciones (${g.promo ? 'con el número de la historia delante, como «4/p7.v4»' : plan.ilustraciones.map((i) => i.en).join(', ')}).`);
       else if (!existsSync(img)) error(`${donde}: la ilustración «${t.desde}» no está pintada.`);
     } else if (t.sigue !== undefined) {
       const antes = v.tomas.find((x) => x.id === t.sigue);
-      if (!antes || esCartel(antes) || !vistos.has(t.sigue)) error(`${donde}: «sigue» debe nombrar una toma filmada que esté antes en el plan.`);
+      if (!antes || !seFilma(antes) || !vistos.has(t.sigue)) error(`${donde}: «sigue» debe nombrar una toma filmada que esté antes en el plan.`);
     } else if (t.referencias !== undefined) {
       if (!Array.isArray(t.referencias) || !t.referencias.length) error(`${donde}: «referencias» es una lista de IDs del elenco.`);
       else for (const id of t.referencias) {
@@ -179,7 +228,7 @@ export function validaVideo(g, plan, v) {
     vistos.add(t.id);
     if (t.hasta !== undefined) {
       const img = imagenDe(g, plan, t.hasta);
-      if (!img || CARTELES.includes(t.hasta)) error(`${donde}: «hasta» debe ser un ancla del plan de ilustraciones.`);
+      if (!img || esImagenDeCartel(plan, t.hasta)) error(`${donde}: «hasta» debe ser un ancla del plan de ilustraciones.`);
       else if (!existsSync(img)) error(`${donde}: la ilustración «${t.hasta}» no está pintada.`);
       if (t.referencias !== undefined) error(`${donde}: «hasta» va con «desde» o con «sigue», no con «referencias».`);
     }
@@ -193,30 +242,25 @@ export function validaVideo(g, plan, v) {
       if (/[áéíóúñ¿¡]/i.test(t.movimiento)) aviso(`${donde}: el movimiento parece estar en español; el modelo lo entiende mejor en inglés.`);
     }
     if (t.sonido && /[áéíóúñ¿¡]/i.test(t.sonido)) aviso(`${donde}: el sonido parece estar en español; va en inglés.`);
-    if (!Array.isArray(t.dice)) { error(`${donde}: «dice» es una lista de { quien, texto }.`); continue; }
-    for (const d of t.dice) {
-      if (!d.quien || !d.texto) { error(`${donde}: cada línea de «dice» lleva «quien» y «texto».`); continue; }
-      if (MUDOS.includes(d.quien)) error(`${donde}: ${d.quien} no habla nunca.`);
-      else if (d.quien !== 'NARRADORA' && !ELENCO[d.quien] && !d.voz) error(`${donde}: «${d.quien}» no es del elenco: descríbale la voz en «voz», en inglés.`);
-      else if ((d.quien === 'NARRADORA' || ELENCO[d.quien]) && !VOCES[d.quien] && !d.voz) error(`${donde}: ${d.quien} no tiene voz en VOCES (lib/video.mjs).`);
-      const texto = limpia(d.texto);
-      if (!guion.some((linea) => linea.includes(texto))) error(`${donde}: «${texto.slice(0, 60)}${texto.length > 60 ? '…' : ''}» no está en el guion. El video dice solo lo que el guion dice, copiado tal cual.`);
-    }
+    if (!revisaDice(t, donde)) continue;
     const enCuadro = elencoDe(plan, v, t);
     for (const quien of new Set(t.dice.map((d) => d.quien))) if (ELENCO[quien] && enCuadro.length && !enCuadro.includes(quien)) aviso(`${donde}: ${quien} habla pero no sale en la ilustración de partida (${enCuadro.join(', ')}): su voz quedaría fuera de cuadro, o el modelo lo metería a la fuerza.`);
     const n = t.dice.reduce((a, d) => a + palabras(d.texto || ''), 0);
     if (Number.isInteger(t.segundos) && n / t.segundos > 2.8) aviso(`${donde}: ${n} palabras en ${t.segundos} s no caben a paso de cuento; suba los segundos (sugerido: ${sugiereSegundos(t.dice)}) o reparta el texto en otra toma.`);
   }
-  if (v.tomas.length && !v.tomas.some((t) => !esCartel(t))) aviso('El plan solo tiene carteles: no hay nada que filmar.');
+  if (v.tomas.length && !v.tomas.some(seFilma)) aviso('El plan no tiene tomas nuevas: no hay nada que filmar.');
   return r;
 }
 
 // Cuánto dura y cuánto costaría: por toma y en total. Lo ya filmado no se vuelve a cobrar.
-export function presupuesto(g, v) {
+export function presupuesto(g, v, plan = null) {
+  const duraClip = (t) => { const c = plan && rutaClip(plan, t); return c && existsSync(c) ? mide(c).segundos : 0; };
   const filas = v.tomas.map((t) => {
-    const cartel = esCartel(t);
-    const hecha = !cartel && existsSync(rutaToma(g, t.id));
-    return { id: t.id, de: cartel ? `cartel ${t.imagen}` : t.desde || (t.sigue ? `sigue a ${t.sigue}` : t.referencias ? `refs ${t.referencias.join('+')}` : 'texto'), segundos: t.segundos || 0, cartel, hecha, costo: cartel ? 0 : estimaCosto(t.segundos || 0, v.resolucion) };
+    // gratis: un cartel (imagen quieta) o una toma ya filmada en otro video.
+    const gratis = esCartel(t) ? 'cartel' : esClip(t) ? 'toma ya filmada' : '';
+    const hecha = !gratis && existsSync(rutaToma(g, t.id));
+    const segundos = esClip(t) ? (t.corte ? t.corte[1] - t.corte[0] : duraClip(t)) : t.segundos || 0;
+    return { id: t.id, de: esCartel(t) ? `cartel ${t.imagen}` : esClip(t) ? `clip ${t.clip}` : t.desde || (t.sigue ? `sigue a ${t.sigue}` : t.referencias ? `refs ${t.referencias.join('+')}` : 'texto'), segundos, cartel: !!gratis, gratis, hecha, costo: gratis ? 0 : estimaCosto(t.segundos || 0, v.resolucion) };
   });
   const suma = (f, k) => filas.filter(f).reduce((a, x) => a + x[k], 0);
   return { filas, segundos: suma(() => true, 'segundos'), total: suma((x) => !x.cartel, 'costo'), falta: suma((x) => !x.cartel && !x.hecha, 'costo'), porFilmar: filas.filter((x) => !x.cartel && !x.hecha).length, filmadas: filas.filter((x) => x.hecha).length };
@@ -246,6 +290,8 @@ export function promptToma(plan, v, t) {
         return `${MOTES[d.quien] || (primera ? 'one more voice' : 'that same voice')} says${primera ? `, in ${voz}` : ''}: "${texto}"`;
       });
       partes.push(`Voices: everybody speaks Spanish with a Costa Rican accent, clearly and without hurry, and each line is said once, in this order, exactly as written. ${mayuscula(lineas.join('; then '))} Nobody says anything else.`);
+      // Si solo habla la narradora, que a nadie se le mueva la boca con su voz.
+      if (t.dice.every((d) => d.quien === 'NARRADORA')) partes.push('The narrator is a voice-over: nobody in the picture speaks, and their mouths do not move with her words.');
     } else partes.push('Nobody speaks in this clip.');
     const animales = MUDOS.filter((id) => presentes.includes(id)).map((id) => MOTES[id]);
     if (animales.length) partes.push(mayuscula(`${animales.join(' and ')} ${animales.length > 1 ? 'never talk: they make' : 'never talks: it makes'} only small animal sounds.`));
@@ -291,7 +337,7 @@ export function hoja(clip, salida) {
 // Filma lo que falte (o lo que diga «solo»), una toma por vez y sin pasar del tope. Deja la hoja de cada toma nueva.
 export async function filma(g, plan, v, o = {}) {
   const { solo = null, rehacer = false, tope } = o;
-  const pendientes = v.tomas.filter((t) => !esCartel(t) && (!solo || solo.includes(t.id)));
+  const pendientes = v.tomas.filter((t) => seFilma(t) && (!solo || solo.includes(t.id)));
   const resumen = { filmadas: [], gasto: 0, fallas: [], detenida: '' };
   for (const t of pendientes) {
     if (existsSync(rutaToma(g, t.id)) && !rehacer) continue;
@@ -331,9 +377,12 @@ export function monta(g, plan, v, o = {}) {
   let [W, H] = medidasVideo(v.resolucion, v.proporcion);
   // Con tomas filmadas, el montaje toma las medidas de la primera: el modelo decide los píxeles exactos de «720p 4:3»
   // y así ninguna toma se achica ni se agranda.
-  const primera = animatica ? null : v.tomas.find((t) => !esCartel(t) && existsSync(rutaToma(g, t.id)));
-  if (primera) { const m = mide(rutaToma(g, primera.id)); if (m.ancho > 1 && m.alto > 1) [W, H] = [m.ancho - (m.ancho % 2), m.alto - (m.alto % 2)]; }
-  const faltan = animatica ? [] : v.tomas.filter((t) => !esCartel(t) && !existsSync(rutaToma(g, t.id))).map((t) => t.id);
+  // Dónde está el video de una toma: el de una reutilizada, en la historia de la que viene; el de una propia, en sus tomas.
+  const videoDe = (t) => (esClip(t) ? rutaClip(plan, t) : rutaToma(g, t.id));
+  const hayVideo = (t) => !esCartel(t) && (esClip(t) || !animatica) && !!videoDe(t) && existsSync(videoDe(t));
+  const primera = v.tomas.find(hayVideo);
+  if (primera) { const m = mide(videoDe(primera)); if (m.ancho > 1 && m.alto > 1) [W, H] = [m.ancho - (m.ancho % 2), m.alto - (m.alto % 2)]; }
+  const faltan = animatica ? [] : v.tomas.filter((t) => seFilma(t) && !existsSync(rutaToma(g, t.id))).map((t) => t.id);
   if (faltan.length && !parcial) throw new Error(`Faltan tomas por filmar: ${faltan.join(', ')}. Fílmelas, o monte lo que hay con «--parcial», o vea el borrador con «--animatica».`);
   const carpeta = carpetaVideo(g);
   mkdirSync(carpeta, { recursive: true });
@@ -346,8 +395,8 @@ export function monta(g, plan, v, o = {}) {
     let reloj = 0;
     for (const t of v.tomas) {
       const salida = join(tmp, `${t.id}.mp4`);
-      const quieta = esCartel(t) ? imagenDe(g, plan, t.imagen) : animatica ? (raiz(v, t)?.desde ? imagenDe(g, plan, raiz(v, t).desde) : null) : null;
-      if (esCartel(t) || animatica) {
+      const quieta = esCartel(t) ? imagenDe(g, plan, t.imagen) : animatica && !esClip(t) ? (raiz(v, t)?.desde ? imagenDe(g, plan, raiz(v, t).desde) : null) : null;
+      if (esCartel(t) || (animatica && !esClip(t))) {
         if (!quieta) continue;   // en la animática, una toma sin ilustración de partida no tiene qué mostrar
         const s = t.segundos;
         // El cartel entra entero, sobre su propia imagen desenfocada; la ilustración de una toma, recortada como se va a filmar.
@@ -356,12 +405,14 @@ export function monta(g, plan, v, o = {}) {
           : `[0:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}:${{ izquierda: '0', derecha: 'iw-ow' }[t.encuadre] || '(iw-ow)/2'}:${{ arriba: '0', abajo: 'ih-oh' }[t.encuadre] || '(ih-oh)/2'}[v]`;
         ffmpeg(['-loop', '1', '-framerate', '24', '-t', String(s), '-i', quieta, ...silencio(s), '-filter_complex', filtro, '-map', '[v]', '-map', '1:a', ...codifica, '-shortest', salida]);
       } else {
-        const clip = rutaToma(g, t.id);
-        if (!existsSync(clip)) continue;
+        const clip = videoDe(t);
+        if (!clip || !existsSync(clip)) continue;
         const m = mide(clip);
+        // De una toma reutilizada se puede tomar solo un pedazo («corte»: [desde, hasta], en segundos).
+        const pedazo = esClip(t) && t.corte ? ['-ss', String(t.corte[0]), '-to', String(t.corte[1])] : [];
         const video = `scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=24`;
-        if (m.sonido) ffmpeg(['-i', clip, '-vf', video, '-map', '0:v:0', '-map', '0:a:0', ...codifica, salida]);
-        else ffmpeg(['-i', clip, ...silencio(m.segundos), '-vf', video, '-map', '0:v:0', '-map', '1:a', ...codifica, '-shortest', salida]);
+        if (m.sonido) ffmpeg([...pedazo, '-i', clip, '-vf', video, '-map', '0:v:0', '-map', '0:a:0', ...codifica, salida]);
+        else ffmpeg([...pedazo, '-i', clip, ...silencio(m.segundos), '-vf', video, '-map', '0:v:0', '-map', '1:a', ...codifica, '-shortest', salida]);
       }
       const dura = mide(salida).segundos;
       // Los subtítulos de la toma se reparten por su duración, según cuántas palabras tiene cada línea.

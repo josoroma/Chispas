@@ -17,10 +17,10 @@ import { renderiza, navegador } from './tres/render.mjs';
 import { ESTILOS, promptPersonaje, promptGrupo, NOTA_REFERENCIA, promptSDXL, LORA_STORYBOOK } from './estilos.mjs';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { leePlan, validaPlan, trabajosDePintura, nuevoPlan, rutaPlan, carpetaArte } from './lib/plan.mjs';
-import { planPortada, planFinal, rotuloFinal } from './lib/portadas.mjs';
+import { planPortada, planFinal, rotuloFinal, planCartelMarca } from './lib/portadas.mjs';
 import { escribeSitio, estado, SITIO, REPO } from './lib/sitio.mjs';
 import { validaAlmas, rutaAlma, leeAlma, slugDe } from './lib/almas.mjs';
-import { leeVideo, validaVideo, nuevoVideo, rutaVideo, presupuesto, filma, monta, hoja, rutaToma, rutaHoja, promptToma, recorteDe } from './lib/video.mjs';
+import { leeVideo, validaVideo, nuevoVideo, rutaVideo, presupuesto, filma, monta, hoja, rutaToma, rutaHoja, promptToma, recorteDe, contextoPromo, seFilma, CARPETA_PROMO } from './lib/video.mjs';
 import { MODELO_VIDEO, listoParaFilmar } from './ia/filma_openrouter.mjs';
 
 const ARTE = join(RAIZ, 'arte');
@@ -102,6 +102,8 @@ const AYUDA = `Taller de Chispas
                                     Filma lo que falte sin pasar de ese tope en dólares, deja una hoja de cuadros por toma y monta
   video N --montar [--parcial]      Solo monta con las tomas ya filmadas (--parcial: aunque falten)
   video N --hojas                   Rehace la hoja de cuadros de cada toma filmada
+  video promo …                     Lo mismo para la promo de la serie (arte/promo/video.json): ilustraciones de cualquier historia
+                                    («4/p7.v4») y tomas ya filmadas («1/t05»). «video promo --carteles» dibuja sus carteles de marca
 
   HISTORIAS
   contexto                          Qué quedó establecido, qué semillas hay y cuál es el número siguiente
@@ -297,31 +299,43 @@ async function principal() {
     }
     case 'video': {
       // De una historia publicada a su video: plan de tomas, presupuesto, borrador gratis, filmación con tope y montaje.
-      const g = leeGuion(o._[0] ?? '');
-      const plan = leePlan(g);
+      // «video promo» es el video que presenta la serie: parte de ilustraciones de cualquier historia publicada y
+      // puede reutilizar tomas ya filmadas. Su plan (arte/promo/video.json) se escribe a mano.
+      const { g, plan } = o._[0] === 'promo' ? contextoPromo() : (() => { const h = leeGuion(o._[0] ?? ''); return { g: h, plan: leePlan(h) }; })();
+      const nombre = g.promo ? 'la promo' : `n.º ${g.numero}`;
       const aqui = (ruta) => relative(process.cwd(), ruta);
+      if (o.plan && g.promo) throw new Error('El plan de la promo se escribe a mano: chispas/arte/promo/video.json (vea la skill chispas-video).');
+      if (o.carteles) {
+        // Los carteles de marca de la promo («Chispas by Josoroma»): se dibujan aquí, no los filma nadie.
+        if (!g.promo) throw new Error('Los carteles de marca son de la promo; la portada y el final de una historia los arma «publicar».');
+        const armar = (leeVideo(g).carteles || []).map((c) => ({ ...planCartelMarca(c), salida: join(CARPETA_PROMO, `${c.id}.png`) }));
+        if (!armar.length) throw new Error('El plan de la promo no tiene «carteles».');
+        await renderiza(armar, { espera: 120000 });
+        for (const a of armar) console.log(`✓ ${aqui(a.salida)}`);
+        break;
+      }
       if (o.plan) { console.log(`Plan de tomas creado: ${aqui(nuevoVideo(g, plan))}. Escriba el «movimiento» de cada toma y corra «video ${g.numero} --validar».`); break; }
       const v = leeVideo(g);
       const r = validaVideo(g, plan, v);
       for (const x of r) console.log(`${x.nivel === 'error' ? '✗' : '!'} ${x.msg}`);
       const errores = r.filter((x) => x.nivel === 'error').length;
       if (errores) { console.log(`${errores} error(es), ${r.length - errores} aviso(s).`); throw new Error('El plan de tomas tiene errores: corríjalo antes de seguir.'); }
-      const p = presupuesto(g, v);
+      const p = presupuesto(g, v, plan);
       const resumen = () => {
-        for (const f of p.filas) console.log(`  ${f.id.padEnd(5)} ${f.de.padEnd(22)} ${String(f.segundos).padStart(3)} s  ${f.cartel ? 'gratis (cartel)' : `US$ ${f.costo.toFixed(2)}${f.hecha ? '  ya filmada' : ''}`}`);
+        for (const f of p.filas) console.log(`  ${f.id.padEnd(5)} ${f.de.padEnd(22)} ${String(Math.round(f.segundos)).padStart(3)} s  ${f.gratis ? `gratis (${f.gratis})` : `US$ ${f.costo.toFixed(2)}${f.hecha ? '  ya filmada' : ''}`}`);
         const min = `${Math.floor(p.segundos / 60)} min ${Math.round(p.segundos % 60)} s`;
-        console.log(`Video del n.º ${g.numero}: ${v.tomas.length} tomas, ${min}, ${v.resolucion} ${v.proporcion}${v.audio ? ', con voces en español' : ', sin sonido'}, con ${MODELO_VIDEO}.`);
+        console.log(`Video de ${nombre}: ${v.tomas.length} tomas, ${min}, ${v.resolucion} ${v.proporcion}${v.audio ? ', con voces en español' : ', sin sonido'}, con ${MODELO_VIDEO}.`);
         console.log(`Costo estimado: US$ ${p.total.toFixed(2)} en total; faltan ${p.porFilmar} toma(s) por filmar, cerca de US$ ${p.falta.toFixed(2)} (sin contar repeticiones).`);
       };
       if (o.prompt) {
         const t = v.tomas.find((x) => x.id === o.prompt);
-        if (!t || t.tipo === 'cartel') throw new Error(`«${o.prompt}» no es una toma filmada del plan.`);
+        if (!t || !seFilma(t)) throw new Error(`«${o.prompt}» no es una toma que se filme en este plan.`);
         const c = recorteDe(g, plan, v, t);
         if (c) console.log(`Primer cuadro: ${c.w}x${c.h} de ${c.ancho}x${c.alto} (se pierde ${c.pierde}; encuadre «${t.encuadre || 'centro'}»).\n`);
         console.log(promptToma(plan, v, t));
         break;
       }
-      if (o.validar) { resumen(); console.log(r.length ? `${r.length} aviso(s).` : `✓ El plan de tomas del n.º ${g.numero} está completo.`); break; }
+      if (o.validar) { resumen(); console.log(r.length ? `${r.length} aviso(s).` : `✓ El plan de tomas de ${nombre} está completo.`); break; }
       const dice = (m) => console.log(`✓ ${aqui(m.salida)}: ${m.tomas} tomas, ${Math.floor(m.segundos / 60)} min ${Math.round(m.segundos % 60)} s, ${m.medidas}${m.faltan.length ? ` (faltan ${m.faltan.join(', ')})` : ''}. Subtítulos: ${aqui(m.srt)}`);
       if (o.animatica) { console.log('Montando la animática (no se filma nada)…'); dice(monta(g, plan, v, { animatica: true })); break; }
       if (o.montar) { dice(monta(g, plan, v, { parcial: !!o.parcial })); break; }
@@ -333,7 +347,7 @@ async function principal() {
       const faltas = listoParaFilmar();
       if (faltas.length) throw new Error(faltas.join('\n'));
       const solo = o.solo && o.solo !== true ? String(o.solo).split(',').map((x) => x.trim()) : null;
-      if (solo) for (const id of solo) if (!v.tomas.some((t) => t.id === id && t.tipo !== 'cartel')) throw new Error(`«${id}» no es una toma filmada del plan. Hay: ${v.tomas.filter((t) => t.tipo !== 'cartel').map((t) => t.id).join(', ')}.`);
+      if (solo) for (const id of solo) if (!v.tomas.some((t) => t.id === id && seFilma(t))) throw new Error(`«${id}» no es una toma que se filme en este plan. Hay: ${v.tomas.filter(seFilma).map((t) => t.id).join(', ')}.`);
       const f = await filma(g, plan, v, { solo, rehacer: !!o.rehacer, tope });
       console.log(`Filmadas: ${f.filmadas.join(', ') || 'ninguna'}. Gasto de esta corrida: US$ ${f.gasto.toFixed(3)}.`);
       for (const id of f.filmadas) console.log(`  Mire ${aqui(rutaHoja(g, id))} antes de dar la toma por buena.`);
@@ -445,6 +459,14 @@ async function principal() {
         try {
           const malos = validaVideo(g, leePlan(g), leeVideo(g)).filter((y) => y.nivel === 'error');
           for (const x of malos) fallos.push(`Plan de tomas del n.º ${g.numero}: ${x.msg}`);
+          if (!malos.length) videos++;
+        } catch (e) { fallos.push(e.message); }
+      }
+      if (existsSync(rutaVideo({ promo: true }))) {
+        try {
+          const promo = contextoPromo();
+          const malos = validaVideo(promo.g, promo.plan, leeVideo(promo.g)).filter((y) => y.nivel === 'error');
+          for (const x of malos) fallos.push(`Plan de tomas de la promo: ${x.msg}`);
           if (!malos.length) videos++;
         } catch (e) { fallos.push(e.message); }
       }

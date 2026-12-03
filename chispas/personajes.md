@@ -1,9 +1,9 @@
 # Chispas — Biblia de personajes
 
-Historieta para niños curiosos y con chispa (lectores de 7 a 12 años).
+Historieta de una niñez llena de chispas y curiosidad (para leer de los 7 a los 12 años).
 Tres amigos y dos animales descubren, en un pueblito del Caribe costarricense, que la libertad, el ahorro y las buenas ideas se aprenden haciéndolas.
 
-<p align="center"><img src="arte/marca/chispas-logo.png" alt="Chispas, historieta para niños curiosos y con chispa" width="420"></p>
+<p align="center"><img src="arte/marca/chispas-logo.png" alt="Chispas, historieta de una niñez llena de chispas y curiosidad" width="420"></p>
 
 <p align="center"><img src="arte/ilustraciones/las-chispas.png" alt="Las Chispas en acuarela: Namú, Patacón, Isa, Cinco y Ruby en la playa de Punta Candelilla al atardecer" width="900"></p>
 
@@ -50,7 +50,7 @@ Punta Candelilla tiene seiscientos habitantes. Los sábados hay feria en la plaz
 </tr>
 </table>
 
-Los tres niños son también los tres mundos que se encuentran en esa costa: **Ruby es el mar**, **Namú es la selva** e **Isa es el puente**, la que llegó de lejos y tiene raíces en los dos lados.
+Los tres son también los tres mundos que se encuentran en esa costa: **Ruby es el mar**, **Namú es la selva** e **Isa es el puente**, la que llegó de lejos y tiene raíces en los dos lados.
 
 ---
 

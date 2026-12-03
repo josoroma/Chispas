@@ -2,7 +2,7 @@
   <img src="chispas/arte/marca/chispas-logo-sin-lema.png" alt="Chispas" width="520">
 </p>
 
-<p align="center"><i>Historieta para niños curiosos y con chispa</i></p>
+<p align="center"><i>Historieta de una niñez llena de chispas y curiosidad</i></p>
 
 <p align="center">
   <b>The comic that teaches kids how money, promises and freedom actually work.</b><br>
@@ -140,7 +140,7 @@ Rebuilding the site needs Node and ImageMagick (run `npm install` once inside `c
 
 ## En español
 
-Chispas es una historieta para niños curiosos y con chispa, de 7 a 12 años. Isa, Ruby y Namú, con Cinco el chanchito y Patacón el perro, viven en Punta Candelilla, en el Caribe de Costa Rica, y en cada historia se les ocurre algo: un trato, un ahorro, un negocio. Todo lo de este repositorio (guiones, biblia, almas y herramientas) está en español. Empiece por [la historia 1](https://josoroma.github.io/Chispas/historias/01-un-cinco-y-trato-hecho/) o por [la biblia de personajes](chispas/personajes.md).
+Chispas es una historieta de una niñez llena de chispas y curiosidad, para leer de los 7 a los 12 años. Isa, Ruby y Namú, con Cinco el chanchito y Patacón el perro, viven en Punta Candelilla, en el Caribe de Costa Rica, y en cada historia se les ocurre algo: un trato, un ahorro, un negocio. Todo lo de este repositorio (guiones, biblia, almas y herramientas) está en español. Empiece por [la historia 1](https://josoroma.github.io/Chispas/historias/01-un-cinco-y-trato-hecho/) o por [la biblia de personajes](chispas/personajes.md).
 
 ---
 

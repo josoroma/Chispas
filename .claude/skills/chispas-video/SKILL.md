@@ -1,6 +1,6 @@
 ---
 name: chispas-video
-description: Convierte una historia ya publicada de Chispas en un video (un MP4 con voces en español y subtítulos) - escribe el plan de tomas a partir de las ilustraciones de la historia, saca el presupuesto, arma la animática gratis, filma toma por toma con Seedance 2.5 (bytedance/seedance-2.5-20260807) por OpenRouter sin pasar del tope aprobado, revisa cada toma y monta el video con ffmpeg. Úsala siempre que pidan el video, la animación, el corto o el tráiler de una historia de Chispas, o «filmarla» ("hacé el video de la 1", "animá la historia 3", "¿cuánto cuesta el video de la 5?"), rehacer una toma, o volver a montar un video. Para ilustrar y publicar la historia usa chispas-publicar; para escribir el guion, chispas-historia.
+description: Convierte una historia ya publicada de Chispas en un video (un MP4 con voces en español y subtítulos) - escribe el plan de tomas a partir de las ilustraciones de la historia, saca el presupuesto, arma la animática gratis, filma toma por toma con Seedance 2.5 (bytedance/seedance-2.5-20260807) por OpenRouter sin pasar del tope aprobado, revisa cada toma y monta el video con ffmpeg. También hace la promo de la serie (video promo), con ilustraciones de varias historias, tomas ya filmadas y los carteles «Chispas by Josoroma». Úsala siempre que pidan el video, la animación, el corto o el tráiler de una historia de Chispas, la promo de la serie, o «filmarla» ("hacé el video de la 1", "animá la historia 3", "¿cuánto cuesta el video de la 5?"), rehacer una toma, o volver a montar un video. Para ilustrar y publicar la historia usa chispas-publicar; para escribir el guion, chispas-historia.
 ---
 
 # El video de una historia de Chispas
@@ -16,6 +16,7 @@ Filmar cuesta de verdad: unos **US$ 0,23 por segundo** a 720p. Una historia ente
 | El plan de tomas (lo escribe usted) | `chispas/arte/historias/NN-titulo/video.json` |
 | Las tomas, las hojas de cuadros y los montajes | `docs/videos/NN-titulo/` (git no los sube: pesan; por eso tampoco salen en el sitio) |
 | El registro de cada toma pedida y lo que costó | `chispas/arte/registro-video.jsonl` |
+| La promo de la serie: su plan y sus carteles de marca | `chispas/arte/promo/` (`video.json`, `cartel-*.png`); el video, en `docs/videos/promo/` |
 | El que habla con el modelo | `chispas/herramientas/ia/filma_openrouter.mjs` |
 | El plan, los prompts y el montaje | `chispas/herramientas/lib/video.mjs` (ahí están las voces: `VOCES`) |
 | Un plan terminado, de ejemplo | `chispas/arte/historias/01-un-cinco-y-trato-hecho/video.json` |
@@ -181,6 +182,31 @@ Si una toma falla, **corrija el plan** (el movimiento más simple, menos gente m
 
 Quedan `NN-titulo.mp4` (completo), `NN-titulo-parcial.mp4` (faltan tomas) o `NN-titulo-animatica.mp4` (el borrador). Los videos no se suben a git; subirlos al sitio o a otra parte lo decide la persona.
 
+## La promo de la serie
+
+Además del video de cada historia hay **una promo**: un minuto que presenta la serie entera. No es de ninguna historia, así que su plan se escribe a mano en `chispas/arte/promo/video.json` y el comando es `video promo` en vez de `video N` (con las mismas opciones: `--validar`, `--prompt`, `--animatica`, `--tope`, `--montar`, `--hojas`). Queda en `docs/videos/promo/promo.mp4`.
+
+Lo que cambia respecto de una historia:
+
+- **Las anclas llevan delante el número de la historia**: `"desde": "4/p7.v4"`, `"desde": "1/final"`. Así una promo recorre las doce historias.
+- **Se reutilizan tomas ya filmadas, sin pagarlas otra vez**: `{ "id": "p04", "tipo": "clip", "clip": "1/t05", "dice": [...] }` usa `docs/videos/01-…/tomas/t05.mp4` tal cual. Con `"corte": [2, 6.5]` entra solo ese pedazo, en segundos; como usted no oye, no corte en medio de una frase sin que la persona lo confirme. El `dice` de un clip es solo para los subtítulos.
+- **La narradora dice el texto de la promo**, que no sale de ningún guion: lo escribe usted para lo que la persona pidió. **Los personajes siguen diciendo solo lo que ya dijeron** en algún guion, tal cual.
+- **Empieza y termina con la marca: «Chispas by Josoroma».** Los carteles se describen en el plan, en `carteles`, y los dibuja `video promo --carteles` (gratis) en `chispas/arte/promo/`:
+
+```json
+"carteles": [
+  { "id": "cartel-inicio", "lema": "Historieta de una niñez llena de chispas y curiosidad" },
+  { "id": "cartel-cierre", "lema": "…", "titular": ["12 historietas para aprender", "a cooperar en paz"],
+    "enlace": ["Léalas gratis", "josoroma.github.io/Chispas"], "aviso": "Muy pronto: cada historieta, un video en YouTube" }
+]
+```
+
+  Cada cartel lleva el logotipo de Chispas, «by» y el de josoroma sobre el fondo oscuro del tema Luma (la guía de diseño de josoroma: `docs/Design-Common.md` de `josoroma/OhMyOrch`). Después se usan como cualquier cartel: `{ "tipo": "cartel", "imagen": "cartel-inicio", "segundos": 3 }`. Mírelos antes de montar.
+- **El lema no se escribe de memoria**: es `LEMA`, en `chispas/herramientas/lib/marca.mjs` (hoy, «Historieta de una niñez llena de chispas y curiosidad»); cópielo de ahí al cartel de inicio. En carteles y narración no diga «niños» ni «niñas y niños»: diga «niñez», «de 7 a 12 años», «en familia». Lo pidió la persona el 2026-12-03.
+- **De qué habla**: de lo que las historias enseñan (ponerse de acuerdo, cumplir la palabra, trabajar juntos, ayudarse, competir sin pelear: cooperar en paz) con escenas donde eso se ve. Una frase corta de la narradora por toma; el titular va en el cartel de cierre.
+
+La plata es igual: sin tope aprobado no se filma, y lo que se reutiliza no se cuenta.
+
 ## Límites de esta versión
 
 - Los subtítulos no van quemados en la imagen (el ffmpeg instalado no trae esa pieza) y no hay música de fondo.
@@ -202,3 +228,14 @@ Apunte aquí, con fecha y número de historia, lo que se aprenda: qué movimient
 - **«Looks up toward someone outside the picture»** hace que el personaje mire a la cámara. Sirve cuando le habla a alguien que no se ve.
 - **Los subtítulos van un poco tarde** respecto de la voz (medio segundo, más o menos): sus tiempos son repartidos, no escuchados.
 - **Las voces no las ha oído nadie todavía.** El archivo trae sonido y hay voz en los tramos donde tocaba, pero si dicen el texto exacto, con buen acento y con la voz de cada quien, lo tiene que confirmar la persona. Apunte aquí su veredicto.
+
+**Promo de la serie (2026-12-03): seis tomas nuevas (p02, p03, p06, p07, p08, p09) más t05 y t08 del n.º 1, 1 min 7 s.**
+
+- **Costó US$ 10,059** con un tope de US$ 13: tomas de 5, 6, 7 y 11 s a 720p 4:3. Las seis salieron bien al primer intento; no hubo que repetir ninguna. Las dos tomas reutilizadas y los dos carteles no costaron nada.
+- **Costo por duración** (igual a la cuenta de la herramienta): 5 s, US$ 1,1726; 6 s, US$ 1,4051; 7 s, US$ 1,6377; 11 s, US$ 2,5680.
+- **Una narradora sola funciona**: con «nobody in the picture speaks» las bocas de los personajes se quedan quietas mientras ella habla (p02, p06, p07, p09). No se sabe si la voz de la narradora es la misma de una toma a otra: cada toma se genera aparte y nadie la ha oído.
+- **Narradora y personaje en la misma toma** (p03: narradora + «¡¡CHISPA!!»; p08: narradora + Isa + Lucho): se ve la boca de cada quien moverse a su turno. Con tres líneas, 7 s alcanzan justo.
+- **Una toma larga y lenta aguanta 11 s** (p09, el cierre en la panga, de espaldas): el modelo además hizo anochecer el cielo y encendió luciérnagas. Nadie se lo pidió así de marcado, pero queda bien para un cierre. Si en otra toma no se quiere, dígalo: «the light and the time of day do not change».
+- **Trabajo de manos con objetos** (p06, la cocina: untar, rallar, doblar; p07, pasar una lámina de zinc en el río): las manos salieron enteras y cada personaje siguió siendo el suyo. En p07 Namú se da vuelta y por un momento no se le ve el bolso; no se nota.
+- **Los carteles de marca** («Chispas by Josoroma» sobre el fondo oscuro de Luma) se leen bien a 1112×834. El de cierre aguanta lema, titular de dos renglones, enlace y aviso; más texto ya no cabe.
+- **El sonido se midió, no se oyó**: hay voz en las ocho tomas y silencio solo en los carteles. Qué dicen, con qué acento y si la narradora suena igual en todas, lo tiene que confirmar la persona.

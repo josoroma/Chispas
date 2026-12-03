@@ -1,0 +1,107 @@
+{
+  "promo": "Chispas by Josoroma",
+  "_nota": "Plan de tomas de la promo de la serie. Las anclas llevan delante el número de la historia («4/p7.v4»); «clip» reutiliza una toma ya filmada («1/t05»). «movimiento», «camara» y «sonido» van en inglés. La narradora dice el texto de la promo; los personajes, solo lo que ya dijeron en un guion. Ver la skill chispas-video.",
+  "resolucion": "720p",
+  "proporcion": "4:3",
+  "audio": true,
+  "carteles": [
+    {
+      "id": "cartel-inicio",
+      "lema": "Historieta de una niñez llena de chispas y curiosidad"
+    },
+    {
+      "id": "cartel-cierre",
+      "lema": "De 7 a 12 años, y para leer en familia",
+      "titular": ["12 historietas para aprender", "a cooperar en paz"],
+      "enlace": ["Léalas gratis", "josoroma.github.io/Chispas"],
+      "aviso": "Muy pronto: cada historieta, un video en YouTube"
+    }
+  ],
+  "tomas": [
+    { "id": "p01", "tipo": "cartel", "imagen": "cartel-inicio", "segundos": 3 },
+    {
+      "id": "p02",
+      "desde": "2/p6.v5",
+      "segundos": 7,
+      "movimiento": "{ISA} holds the big cup of shaved ice in both hands and offers it first to one friend and then to the other, smiling. {RUBY} takes one small spoonful and savors it with her eyes closed. {NAMU} dips his spoon in next, without any hurry. Behind them the palm fronds sway and small waves roll onto the beach",
+      "sonido": "gentle waves, a soft sea breeze in the palms, a few distant seagulls",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "En Punta Candelilla, Caribe de Costa Rica, viven Isa, Ruby y Namú." }
+      ]
+    },
+    {
+      "id": "p03",
+      "desde": "1/p5.v6",
+      "segundos": 5,
+      "movimiento": "{ISA} is in the air at the top of a jump, arms up, and the golden spark above her head bursts and twinkles like a tiny firework. She lands on the sand with a little bounce and spins once on her toes, laughing. Golden glints drift down around her",
+      "sonido": "one bright magical chime as the spark bursts, then soft jungle birds",
+      "dice": [
+        { "quien": "ISA", "texto": "¡¡CHISPA!!" },
+        { "quien": "NARRADORA", "texto": "Aquí, cada problema enciende una idea." }
+      ]
+    },
+    {
+      "id": "p04",
+      "tipo": "clip",
+      "clip": "1/t05",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "Tres de la tarde. Tres ideas. Cero cincos." },
+        { "quien": "NAMU", "texto": "¿Es suyo?" }
+      ]
+    },
+    {
+      "id": "p05",
+      "tipo": "clip",
+      "clip": "1/t08",
+      "dice": [
+        { "quien": "NAMU", "texto": "¿Y usted qué gana?" },
+        { "quien": "ISA", "texto": "Un cinco." },
+        { "quien": "NAMU", "texto": "Trato. Me dicen Namú." }
+      ]
+    },
+    {
+      "id": "p06",
+      "desde": "4/p7.v4",
+      "segundos": 7,
+      "movimiento": "The three friends work side by side at the long wooden table. {ISA} slowly spreads the batter in a circle on the round iron griddle with her wooden spreader, the tip of her tongue out in concentration. {RUBY} grates chocolate over a crepe with small, steady strokes. {NAMU} presses a folded crepe flat on its banana leaf and then looks up at the two girls with a small smile. Thin steam rises from the griddle and the fire flickers in the oven behind them",
+      "sonido": "a crackling wood fire, batter sizzling softly on a hot griddle, birds outside the window",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "Historia por historia aprenden a cumplir la palabra y a trabajar juntos." }
+      ]
+    },
+    {
+      "id": "p07",
+      "desde": "10/p8.v4",
+      "segundos": 6,
+      "movimiento": "Standing in the shallow river, {ISA} passes the long sheet of corrugated zinc into the hands of {NAMU}, who takes it firmly and turns to hand it on toward {TIO_WINSTON}; he nods and steadies the sheets he is holding. Behind them, more neighbors carry sheets along the bank, one after another. The clear water flows around their boots and sunlight flickers through the leaves",
+      "sonido": "a shallow river flowing over stones, forest birds, the soft clank of metal sheets",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "A ayudar cuando el río se lleva el paso." }
+      ]
+    },
+    {
+      "id": "p08",
+      "desde": "9/p9.v4",
+      "segundos": 7,
+      "movimiento": "{ISA} and {LUCHO} stand side by side, each chewing a bite of the other's crepe and watching the other out of the corner of the eye. {ISA} swallows, raises her eyebrows and gives one small grudging nod as she speaks; {LUCHO} answers with a grin and a shrug. Then both of them break into a smile. Behind them the colored awnings and paper flags of the fair flutter in the breeze",
+      "sonido": "the cheerful murmur of a small village fair, a light sea breeze",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "Y a competir sin pelear." },
+        { "quien": "ISA", "texto": "…Está buena." },
+        { "quien": "LUCHO", "texto": "La tuya también. Carísima, pero buena." }
+      ]
+    },
+    {
+      "id": "p09",
+      "desde": "1/final",
+      "segundos": 11,
+      "movimiento": "The five friends sit still in the old rowboat with their backs to the viewer, looking out at the sea. On the jungle side, tiny fireflies light up one by one and drift slowly among the dark leaves; the sea glitters with the last light of the day. {PATACON} wags his tail slowly and {CINCO} twitches his ears. The sky darkens softly toward night",
+      "camara": "A very slow, gentle push-in toward the boat. One continuous shot, without cuts",
+      "sonido": "calm waves at dusk, night crickets beginning to sing",
+      "dice": [
+        { "quien": "NARRADORA", "texto": "Chispas: doce historietas para aprender a cooperar en paz. Muy pronto, cada una será un video en nuestro canal de YouTube." }
+      ]
+    },
+    { "id": "p10", "tipo": "cartel", "imagen": "cartel-cierre", "segundos": 6 }
+  ]
+}

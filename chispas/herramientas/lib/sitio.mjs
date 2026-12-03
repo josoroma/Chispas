@@ -8,7 +8,7 @@ import { execFileSync } from 'node:child_process';
 import { RAIZ, BIBLIA, leeGuion, listaHistorias } from './guion.mjs';
 import { leePlan, rutaPlan, carpetaDe, carpetaArte } from './plan.mjs';
 import { Lienzo } from './base.mjs';
-import { chispa } from './marca.mjs';
+import { chispa, LEMA } from './marca.mjs';
 import { ELENCO, PRINCIPALES, APOYO } from '../elenco.mjs';
 import { leeAlma, seccionesDeAlma, slugDe, anclaDe, rutaAlma } from './almas.mjs';
 
@@ -16,7 +16,6 @@ const TALLER = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const REPO = join(RAIZ, '..');
 export const SITIO = join(REPO, 'docs');
 const ARTE = join(RAIZ, 'arte');
-const LEMA = 'Historieta para niños curiosos y con chispa';
 const NOMBRES_LUGAR = { PUNTA_CANDELILLA: 'Punta Candelilla', LA_PANGA: 'la Panga', LAS_CHISPAS: 'Las Chispas', RIO_ARRIBA: 'Río Arriba' };
 
 // ── Texto ────────────────────────────────────────────────────────────────────

@@ -9,6 +9,9 @@ export const PALETA = {
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+// El lema de la serie. Vive aquí y lo usan el logotipo, las portadas y el sitio.
+export const LEMA = 'Historieta de una niñez llena de chispas y curiosidad';
+
 export function texto(x, y, cadena, o = {}) {
   const { size = 20, fill = PALETA.tinta, anchor = 'middle', weight = 700, attrs = '', font = FUENTE } = o;
   return `<text x="${n(x)}" y="${n(y)}" font-family="${font}" font-size="${size}" font-weight="${weight}" text-anchor="${anchor}" fill="${fill}"${attrs}>${esc(cadena)}</text>`;
@@ -82,7 +85,9 @@ export function logo(L, o = {}) {
     capas.borde + capas.blanco + capas.color + `<g transform="translate(-4.5,-5.5)">${capas.luz}</g>` + capas.extra;
   let alto = 100;
   if (lema) {
-    s += texto(ancho / 2, 166, typeof lema === 'string' ? lema : 'Historieta para niños curiosos y con chispa', { size: 27, fill: o.colorLema || PALETA.tinta });
+    // El lema no puede salirse del ancho de las letras: si es largo, se achica.
+    const frase = typeof lema === 'string' ? lema : LEMA;
+    s += texto(ancho / 2, 166, frase, { size: n(Math.min(27, (ancho + 24) / (frase.length * 0.5))), fill: o.colorLema || PALETA.tinta });
     alto = 176;
   }
   return { svg: `<g>${s}</g>`, ancho, alto };
