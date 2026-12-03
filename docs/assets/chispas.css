@@ -193,7 +193,8 @@ strong { color: var(--foreground); font-weight: 650; }
 /* Portada del sitio */
 .inicio { max-width: 1160px; margin: 0 auto; padding: 3rem 2.5rem 2rem; }
 .heroe { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 3rem; align-items: center; margin-bottom: 4rem; }
-.heroe .logo-grande { width: min(100%, 26rem); margin-bottom: 1.5rem; }
+/* El logotipo va solo en el encabezado; aquí el título es el lema. */
+.heroe h1 { font-size: clamp(2rem, 4.2vw, 3rem); }
 .heroe figure { margin: 0; }
 .heroe figure img { border-radius: var(--radius-4xl); border: 1px solid var(--border); box-shadow: var(--shadow-soft); background: var(--papel); }
 .inicio h2 { margin: 0 0 1.5rem; padding-top: 1.75rem; border-top: 1px solid var(--border); font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 650; }

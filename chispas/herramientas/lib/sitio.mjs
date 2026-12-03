@@ -344,8 +344,7 @@ export function htmlInicio(todas) {
   s += `  <main class="inicio" id="inicio" tabindex="-1">
     <section class="heroe">
       <div>
-        <h1>${img('images/chispas-logo-grande.webp', 'Chispas', medidasLogo('chispas-logo-grande.webp'), ' class="logo-grande"')}</h1>
-        <p class="entrada">${LEMA}.</p>
+        <h1>${LEMA}.</h1>
         <p>Isa, Ruby y Namú viven en Punta Candelilla, en el Caribe de Costa Rica, donde el mar y la selva comparten la misma calle. Con ellos andan Cinco, el chanchito, y Patacón, el perro. En cada historia se les ocurre algo: un trato, un ahorro, un negocio.</p>
 ${primera ? `        <p><a class="boton" href="historias/${primera.carpeta}/">Leer el n.º ${primera.g.numero}</a></p>\n` : ''}      </div>
 ${mGrupo ? `      <figure>${img('images/las-chispas.webp', 'Namú, Patacón, Isa, Cinco y Ruby en la playa al atardecer, junto a una panga turquesa varada.', mGrupo)}</figure>\n` : ''}    </section>
@@ -387,7 +386,6 @@ export function escribeRecursos() {
   const logo = join(ARTE, 'marca', 'chispas-logo-sin-lema.png');
   if (existsSync(logo)) {
     paraWeb(logo, join(SITIO, 'images', 'chispas-logo.webp'), { ancho: 400, calidad: 90 });
-    paraWeb(logo, join(SITIO, 'images', 'chispas-logo-grande.webp'), { ancho: 1000, calidad: 90 });
   }
   const L = new Lienzo('icono');
   writeFileSync(join(SITIO, 'images', 'favicon.svg'), L.svg(64, 64, `<rect width="64" height="64" rx="16" fill="#171717"/>${chispa(L, 32, 33, 22)}`));
