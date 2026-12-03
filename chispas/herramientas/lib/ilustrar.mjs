@@ -191,7 +191,8 @@ function cuenta(personajes) {
   const ninos = de((id) => ELENCO[id].tipo === 'humano' && ELENCO[id].edad === 'nino');
   const grandes = de((id) => ELENCO[id].tipo === 'humano' && ELENCO[id].edad !== 'nino');
   const hay = [ninos && plural(ninos, 'child', 'children'), grandes && plural(grandes, 'adult', 'adults'), personajes.includes('CINCO') && 'one piglet', personajes.includes('PATACON') && 'one dog'].filter(Boolean);
-  const noHay = [!personajes.includes('CINCO') && 'no pig', !personajes.includes('PATACON') && 'no dog'].filter(Boolean);
+  // «no pig and no dog» le servía a FLUX.2 klein; a Seedream una negación le siembra lo que niega (n.º 9, p9.v4), así que en la nube no se dice.
+  const noHay = PINTOR === 'openrouter' ? [] : [!personajes.includes('CINCO') && 'no pig', !personajes.includes('PATACON') && 'no dog'].filter(Boolean);
   return `In the whole picture there are exactly ${hay.join(', ')}${noHay.length ? `; ${noHay.join(' and ')}` : ''}. Nobody appears twice and nobody else is in the picture.`;
 }
 

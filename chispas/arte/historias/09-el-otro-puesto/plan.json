@@ -1,0 +1,152 @@
+{
+  "historia": 9,
+  "ilustraciones": [
+    {
+      "en": "portada",
+      "personajes": [
+        "ISA",
+        "LUCHO"
+      ],
+      "accion": "In the sandy village square on market day, a wide view: two rivals stand back to back in the middle of the picture, both seen full figure from head to feet and drawn rather small, standing in the lower two thirds of the picture, each one turning the head a little to look sideways at the other out of the corner of the eye. On the left stands {ISA}, her body facing the left edge of the picture, with her two arms crossed tight over her chest, her chin up, her eyebrows knitted in a stubborn frown and her lips pressed together; her patched cloth backpack is squeezed between their two backs. On the right stands {LUCHO}, his body facing the right edge of the picture, wearing one short cream apron tied around his waist, with one fist on his hip and a cocky grin; with his other hand he holds by its handle one small black frying pan, which rests on his shoulder. His black-and-white soccer ball rests on the sand at his black sneakers. The two are the same age and exactly the same height, their heads level. The whole top third of the picture, above the girl's ponytail and above the boy's red cap, is only calm empty blue sky, with a few palm fronds at its corners. The scene fills the whole frame, edge to edge",
+      "lugar": "the sandy square of a tiny Caribbean fishing village in Costa Rica on a Saturday market day, by the sea: loose pale sand underfoot, low wooden market stalls with colorful awnings far behind them, coconut palms, the turquoise sea in the distance",
+      "luz": "Saturday morning, bright sun and soft golden light",
+      "alt": "En la plaza de la feria, Isa y Lucho, espalda con espalda, se miran de reojo. Ella, de brazos cruzados y con el ceño fruncido. Él, de delantal, con la sartén al hombro y la bola a los pies, sonríe."
+    },
+    {
+      "en": "p1.v5",
+      "personajes": [
+        "ISA",
+        "CINCO"
+      ],
+      "extras": true,
+      "accion": "On market day in the sandy village square, seen from the side: everyone moves toward the left edge of the picture. In the middle, {ISA} marches across the sand with huge angry strides, leaning forward, her two arms stiff and her two fists clenched, her chin thrust out, her cheeks and her ears flushed bright red, her eyebrows knitted, her ponytail streaming behind her and little puffs of sand flying up behind her boots. Close behind her heels, at the right, trots {CINCO}, seen from the side, his snout pointing toward the LEFT edge of the picture, hurrying on his short legs to keep up, one ear standing up and his other ear folded over. The piglet is small, the size of a big cat: the top of his head is level with the top of her red rubber boots, and his whole body is as small as her backpack. Far ahead of her, at the left edge of the picture and small in the distance, a line of six grown-up customers who are not from the reference images, men and women in plain clothes of many colors, seen from behind, waits in front of one small wooden table that stands beside one wooden two-wheeled shaved-ice pushcart painted red and white, with a small striped awning. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "Saturday morning, bright sun and soft golden light",
+      "alt": "Isa cruza la plaza a zancadas, con los puños apretados y colorada hasta las orejas. Cinco trota detrás. Al fondo, junto al carrito de los copos, la fila del otro puesto."
+    },
+    {
+      "en": "p2.v5",
+      "personajes": [
+        "YANN",
+        "ISA"
+      ],
+      "accion": "At the bakery's market stall in the sandy village square: one long wooden table heaped with baguettes and round loaves, in the shade of a yellow canvas awning. Beside the end of the table, both seen full figure, stand a father and his daughter. {YANN} stands upright and calm, holding one long baguette wrapped in brown paper in one hand, his other hand resting on the table, looking down at the girl with one eyebrow raised and a patient half smile. Right beside him, {ISA} grabs the hem of his cream apron with her two fists and pulls on it hard, leaning back with all her weight, her head tilted back to look up at him, her cheeks flushed red, her eyebrows knitted and her mouth wide open, complaining. The girl is twelve years old: the top of her head reaches the man's chest. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "Saturday morning, bright sun and the cool shade of the awning",
+      "alt": "En el puesto de la panadería, Isa, colorada, le jala el delantal a Yann con las dos manos y reclama. Él, con una baguette en la mano, la mira con paciencia."
+    },
+    {
+      "en": "p3.v1",
+      "personajes": [
+        "NAMU",
+        "ISA",
+        "PATACON"
+      ],
+      "accion": "At the banana stall on market day in the sandy village square: one wooden market table piled with bunches of small yellow bananas, in the shade of a green canvas awning. Behind the table stands {NAMU}, calm and unhurried, setting one more bunch of small bananas on top of the pile with his two hands, and looking at his friend with a quiet, patient face. In front of the table, at the left, stands {ISA}, seen from the side and turned toward him, her cheeks flushed red, slapping one open hand flat on the edge of the table and stretching her other arm straight out behind her to point with one finger back across the square, her mouth wide open, complaining. Under the table, on the sand in the shade, lies {PATACON} flat on his belly with his chin on his two front paws, one ear standing up and his other ear folded over, rolling his eyes up toward the girl. The dog is of medium-small size: lying down, he fits easily under the table, and his whole body is no longer than the girl's leg. The girl and the boy are almost the same age and the same size. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "Saturday morning, bright sun and the cool shade of the awning",
+      "alt": "En el puesto de bananos, Namú acomoda un racimo más, sin apuro. Del otro lado de la mesa, Isa, colorada, reclama y señala hacia el otro lado de la plaza. Debajo de la mesa, Patacón, echado, la mira."
+    },
+    {
+      "en": "p4.v2",
+      "personajes": [
+        "LUCHO",
+        "DON_TONO"
+      ],
+      "accion": "At the edge of the sandy village square on market day. In the middle, behind one small wooden table, stands {LUCHO}, facing the viewer, wearing one cream apron over his blue t-shirt. He holds one small piece of white chalk in one raised hand, stopped still in the air, and scratches the back of his neck with his other hand, biting his lower lip, his eyebrows knitted, undecided, looking away toward the right edge of the picture. Right beside him, at the left, stands {DON_TONO}, taller and much wider than the boy, who lays one big hand on the boy's shoulder and keeps his other hand in the pocket of his white apron, looking down at the boy with a kind, serious face under his white moustache. The boy is twelve years old and the top of his head reaches the old man's chest. On the table lies one small black frying pan. The boy's black-and-white soccer ball rests on the sand beside one leg of the table. Leaning against the front of the table stands one wooden signboard that is just one big simple painted picture of a golden crêpe folded into a triangle. Right behind the old man, at the left, stands one wooden two-wheeled shaved-ice pushcart painted red and white, with a small striped awning. Behind them, the market stalls with their colorful awnings. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "late morning, bright sun",
+      "alt": "En su puesto, Lucho, con la tiza en el aire, duda y se rasca la nuca. A su lado, Don Toño le pone una mano en el hombro. Al frente de la mesa, el rótulo de la crepa; atrás, el carrito de los copos."
+    },
+    {
+      "en": "p5.v3",
+      "personajes": [
+        "ISA",
+        "CINCO"
+      ],
+      "accion": "At her market stall in the sandy village square, a wide view: a girl and a tiny piglet, both seen full figure, at the same distance from the viewer. At the right, {ISA} sits on one low wooden stool, seen in three-quarter view, her body turned toward the left edge of the picture, wearing one cream apron over her striped t-shirt: she claps her two hands over her own mouth, her shoulders hunched up and her eyes huge and round, caught, staring down at the piglet at her feet. On the sand right in front of the toes of her red boots stands {CINCO} on his four legs, seen from the side, his snout pointing toward the LEFT edge of the picture, and he sneezes with his whole body: his eyes shut tight, his mouth wide open, his ears blown back and his curly tail stretched out straight, with a small spray of sand in front of his snout. The piglet is tiny, the size of a big cat: standing, the top of his head is level with the top of her red rubber boots, his back is lower than the seat of her stool, and his whole body is as small as her backpack. Right behind the two of them stands one small wooden table covered with a red-and-white checkered cloth, in the shade of a yellow canvas awning, and on the table stand one round flat black cast-iron crêpe griddle and one empty mixing bowl. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "midday, bright sun and the cool shade of the awning",
+      "alt": "¡Achís! Junto a la mesa del puesto, Cinco estornuda con todo el cuerpo. A su lado, Isa, sentada en un banco, se tapa la boca con las dos manos, con los ojos como platos."
+    },
+    {
+      "en": "p6.v3",
+      "personajes": [
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "At the old turquoise rowboat that lies stranded on the pale sand, two girls of exactly the same height (the same age, their heads level) sit side by side on the edge of the rowboat with their feet on the sand, both seen from the front. On the left, {ISA} holds one open spiral notebook up in front of her chest with her two hands, tilted toward her face, the cream cover of the notebook turned toward the viewer, reading it with her eyes wide, her eyebrows shooting up and her mouth open in an offended gasp, her ponytail in view at one side of her head. On the right, {RUBY} has lent her that notebook and sits with her two arms crossed over her chest, her two afro puffs both in view, watching her friend sideways with a calm, clever half smile. The scene fills the whole frame, edge to edge",
+      "lugar": "LA_PANGA_DIA",
+      "luz": "afternoon, warm light",
+      "alt": "En La Panga, sentadas en la borda, Isa lee la libreta de Ruby con los ojos muy abiertos y la boca abierta, ofendida. A su lado, Ruby, de brazos cruzados, la mira de reojo con media sonrisa."
+    },
+    {
+      "en": "p7.v2",
+      "personajes": [
+        "ISA",
+        "NAMU",
+        "RUBY"
+      ],
+      "accion": "At the old turquoise rowboat that lies stranded on the pale sand, three friends seen from the front. In the middle, {ISA} has jumped to her feet inside the rowboat, seen from the knees up above the edge of the boat, with her two arms thrown high in the air and her fingers spread wide, her eyes wide and shining and her mouth wide open in a shout of joy, her ponytail swinging at one side of her head. Right above the head of {ISA} bursts one big golden four-pointed spark with bright rays, which lights up the three friends with warm golden light. At the right, {NAMU} stands on the sand beside the boat, holding up in one hand one small half-peeled banana, stopped halfway to his open mouth, and holding the strap of his woven bag with his other hand, looking up at the spark with calm, curious eyes. At the left, {RUBY} sits on the edge of the rowboat with her sandals on the sand, her two afro puffs both in view, hugging her closed spiral notebook against her chest with both arms, looking up at the spark with her eyebrows raised and a clever half smile. The three friends are almost the same age and the same size. The scene fills the whole frame, edge to edge",
+      "lugar": "LA_PANGA_DIA",
+      "luz": "afternoon, warm light, and the warm golden glow of the spark on their faces",
+      "alt": "¡¡Chispa!! En La Panga, Isa se levanta de un salto con los brazos en alto y una chispa dorada le estalla sobre la cabeza. A un lado, Namú se queda con el banano menudo a medio camino de la boca. Al otro, Ruby, abrazada a la libreta, mira la chispa con media sonrisa."
+    },
+    {
+      "en": "p8.v3",
+      "personajes": [
+        "ISA",
+        "NAMU"
+      ],
+      "accion": "At her market stall in the sandy village square: one small wooden table covered with a red-and-white checkered cloth, in the shade of a yellow canvas awning. Behind the table, facing the viewer, stands {ISA}, wearing one cream apron over her striped t-shirt, her ponytail in view at one side of her head, cooking in complete silence: her lips are squeezed tightly shut and her two cheeks are puffed out big and round, full of air, her eyebrows raised high and her eyes fixed on her work. She spreads pale batter into a perfect thin circle on one round flat black cast-iron crêpe griddle that steams on the table in front of her, turning one small wooden T-shaped spreader with one hand and gripping the edge of the table with her other hand. On the table beside the griddle lie three thin golden crêpes folded into triangles on one wide green banana leaf. Right beside her, at the right, stands {NAMU}, who holds out toward her three small peeled bananas on his two open palms, looking at her puffed cheeks with a small amused smile. The girl and the boy are almost the same age and the same size. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "Saturday morning, bright sun and the cool shade of the awning",
+      "alt": "En su puesto, Isa cocina callada, con la boca apretada y los cachetes inflados, y extiende la masa en un círculo perfecto. En la mesa, las crepas ya listas, dobladas en triángulo sobre una hoja de plátano. A su lado, Namú le alcanza bananos pelados."
+    },
+    {
+      "en": "p9.v4",
+      "personajes": [
+        "ISA",
+        "LUCHO"
+      ],
+      "extras": true,
+      "accion": "In the sandy village square at the end of market day, two rivals of exactly the same height (the same age, their heads level) stand side by side, shoulder to shoulder, facing the viewer, both seen full figure. Each one chews a big bite with one cheek bulging and looks sideways at the other out of the corner of the eye, wary and curious. On the left, {ISA}, wearing one cream bib apron over her striped t-shirt, holds in her two hands, in front of her chest, one thick golden rolled crêpe dripping with white condensed milk, with one bite missing, her ponytail in view at one side of her head. On the right, {LUCHO}, wearing one short cream apron tied around his waist, holds in his two hands, in front of his chest, one thin golden crêpe folded into a triangle on one green banana leaf, with dark melted chocolate showing at its edge and one bite missing. His black-and-white soccer ball rests on the sand at his black sneakers. Behind them stands one small wooden table covered with a red-and-white checkered cloth, in the shade of a yellow canvas awning. The two of them are alone in this corner of the square: around them there is only open sand, and far behind, the market stalls with their colorful awnings. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "late afternoon, warm golden light and long shadows",
+      "alt": "Isa y Lucho, lado a lado y de delantal, le dan un mordisco a la crepa del otro y se miran de reojo. Ella prueba la crepa gruesa de él, que chorrea leche condensada. Él, la Candelilla, sobre su hoja de plátano."
+    },
+    {
+      "en": "p10.v3",
+      "personajes": [
+        "CINCO",
+        "RUBY"
+      ],
+      "accion": "At the market stall in the sandy village square at the end of the day, a wide view. In the foreground at the right, {RUBY} sits on one upturned wooden crate, seen full figure, her two afro puffs both in view, holding her spiral notebook open on her knees with her two hands, tilted toward her so that only its cream cover shows, and looks sideways toward the table with one eyebrow raised and a clever half smile. A little farther back, at the left, stands one small wooden table covered with a red-and-white checkered cloth, in the shade of a yellow canvas awning, seen whole. Under that table, between its four legs, {CINCO} lies fast asleep curled up on his belly on the sand, seen from the side, his snout pointing toward the LEFT edge of the picture and resting on the sand, his eyes closed and a blissful smile on his face, one ear standing up and his other ear folded over, with one empty yellow banana peel draped over the top of his head like a floppy little hat. The piglet is tiny, the size of a sleeping cat: he fits whole under the table with room to spare, there is a wide gap of shade between his back and the tabletop, and his whole body is no longer than the girl's leg from knee to sandal. The scene fills the whole frame, edge to edge",
+      "lugar": "FERIA",
+      "luz": "late afternoon, warm golden light",
+      "alt": "Debajo de la mesa del puesto, Cinco duerme a pata suelta, con una cáscara de banano en la cabeza. A la par, Ruby, sentada en un cajón, con la libreta abierta, lo mira y sonríe."
+    },
+    {
+      "en": "final",
+      "personajes": [
+        "NAMU",
+        "PATACON",
+        "DON_TONO"
+      ],
+      "accion": "At the edge of the sandy village square, just as a rainstorm begins. A few big fat raindrops fall slanting from the dark sky, and each one makes a small round hole in the dry pale sand in the foreground. At the left, {NAMU} walks away fast up a narrow footpath that climbs toward the rainforest and the mountains, seen from the side in the middle of a long stride, walking toward the left edge of the picture, leaning into the wind, holding the strap of his woven bag at his chest with one hand, his long hair blown back, looking up at the black clouds with a serious face. Close beside his boots trots {PATACON}, seen from the side, heading the same way, one ear standing up and his other ear folded over, his thin tail curled up like a question mark. The dog is of medium-small size: his back is only as high as the boy's knee. At the right, farther back in the square, {DON_TONO} pulls one big sheet of clear plastic over one wooden two-wheeled shaved-ice pushcart painted red and white, with a small striped awning, holding the plastic with his two raised hands while the wind makes it billow. Over the mountains at the left tower black rain clouds. The scene fills the whole frame, edge to edge",
+      "lugar": "the edge of the small sandy square of a tiny Caribbean fishing village in Costa Rica, where the sand ends and a narrow footpath climbs toward the rainforest and the blue mountains: loose pale sand underfoot, coconut palms bending in the wind, wooden market stalls whose colorful awnings flap in the wind",
+      "luz": "late afternoon just before a rainstorm: a dark slate-grey sky, towering black rain clouds over the mountains, a strange low yellow light on the sand, strong wind",
+      "alt": "Caen las primeras gotas, gordas, sobre la arena. Namú ya sube a paso rápido por el sendero, con Patacón al lado, hacia las montañas cubiertas de nubes negras. En la plaza, Don Toño tapa el carrito de los copos con un plástico."
+    }
+  ],
+  "acotaciones": {
+    "1.1": "La feria. De un lado de la plaza, la esquina de Isa: «CREPAS DE ISA — ₡300». Del otro, junto al carrito de los copos: «CREPAS LUCHO — ₡200». La gente camina toda hacia el mismo lado.",
+    "2.4": "La crepa de Lucho: gruesa, bañada en leche condensada y leche en polvo. Un rotulito: «DOS LECHES». Un niño la devora.",
+    "4.5": "La libreta: «30 crepas × −₡50 = −₡1 500».",
+    "5.1": "Isa, sentada detrás de su mesa, mira la fila de Lucho, que volvió a formarse. Se imagina una crepa con una mosca y un niño agarrándose la panza.",
+    "6.1": "La Panga. Isa, con el cuaderno de chispas en blanco.",
+    "8.1": "La feria, una semana después. Rótulo nuevo de Isa: «La Candelilla ₡400 · Sencilla ₡200». Rótulo nuevo de Lucho: «Dos leches ₡200 · ¡NUEVO! Con copo ₡600». Y una banca para sentarse.",
+    "9.1": "Al cierre, la libreta: «Candelilla: 20 × ₡200 = ₡4 000 · Sencilla: 10 × ₡120 = ₡1 200 · GANANCIA: ₡5 200».",
+    "10.5": "Las primeras gotas, gordas, abren huequitos en la arena. Namú ya va a paso rápido por el sendero, cuesta arriba, con Patacón. Don Toño tapa el carrito con un plástico."
+  }
+}
