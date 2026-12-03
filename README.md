@@ -104,7 +104,6 @@ flowchart LR
 
 - **10 of the 12 episodes are still waiting to be illustrated.** The scripts are finished; the pipeline has run end to end 2 times.
 - **Cultural review.** The Bribri words and customs and the Limonese Creole phrases have to be reviewed with people from those communities before anything is printed. The open items are listed at the end of the [series bible](chispas/personajes.md#pendiente-de-validar).
-- **The art is mid-repaint.** The cast and episode 1 are painted with Seedream 5.0 Pro. Episode 2 still shows the earlier FLUX.2 klein art until it is repainted.
 - **The art is painted by a model.** Small traits drift between panels (a backpack that jumps to the wrong kid, a skin tone half a shade off). Every image is checked by eye and the leftovers are written down, not hidden. For a print edition, an illustrator may take it from these portraits.
 - **Prices and history need a source check.** The colón amounts are round on purpose so a ten-year-old can follow the math.
 

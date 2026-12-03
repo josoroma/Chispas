@@ -7,10 +7,10 @@
         "ISA",
         "RUBY"
       ],
-      "accion": "{ISA} stands on the pale sand of the beach, seen full figure, laughing and hugging against her chest with both arms one big, almost empty glass jar with one golden coin lying at the bottom. Right beside her stands {RUBY}, seen full figure, smiling proudly and hugging against her chest with both arms one glass jar half full of golden coins. A third glass jar, empty, stands on the sand in front of their feet. There are exactly three glass jars in the whole picture, plain clear glass with no labels. The top quarter of the picture is only calm morning sky and a few palm fronds",
+      "accion": "{ISA} stands on the pale sand of the beach, seen full figure, laughing and hugging against her chest with both arms one big, almost empty glass jar with one golden coin lying at the bottom. Right beside her stands {RUBY}, seen full figure, smiling proudly and hugging against her chest with both arms one glass jar half full of golden coins. A third glass jar, empty, stands on the sand in front of their feet. Three jars of plain clear glass in all. The top quarter of the picture is only calm morning sky and a few palm fronds",
       "lugar": "PLAYA",
       "luz": "bright morning, soft golden light",
-      "alt": "Isa y Ruby en la playa, con los tres tarros: Isa abraza uno casi vacío, Ruby sostiene otro lleno hasta la mitad y el tercero espera en la arena."
+      "alt": "Isa y Ruby en la playa, con los tres tarros: Isa abraza uno casi vacío, con una sola moneda; Ruby abraza otro con un buen puñado de monedas, y el tercero espera vacío en la arena."
     },
     {
       "en": "p1.v2",
@@ -18,7 +18,7 @@
         "YANN",
         "CINCO"
       ],
-      "accion": "{YANN} stands in front of the bakery, next to an old delivery bicycle loaded with bread baskets, lifting a baking tray of chocolate buns high above his head with both hands and looking down with an amused frown. On the ground at his feet {CINCO} stands up on his two hind legs, stretching his snout up toward the tray",
+      "accion": "On the left, {YANN} stands in front of the bakery, next to an old delivery bicycle loaded with bread baskets, lifting a baking tray of chocolate buns high above his head with both hands and looking down with an amused frown. On the ground to his right, {CINCO} stands up on his two hind legs, seen from the side, his snout pointing toward the LEFT edge of the picture, stretching up toward the tray",
       "lugar": "PANADERIA_AFUERA",
       "luz": "before dawn, dark blue sky with the last stars, warm yellow lamplight glowing from the bakery window and door",
       "alt": "Antes del amanecer, frente a la panadería, Yann levanta la bandeja de pan de chocolate por encima de la cabeza. Cinco, parado en dos patas, estira el hocico."
@@ -40,10 +40,10 @@
         "ISA",
         "CINCO"
       ],
-      "accion": "In the village market on the sand, on the left side of the picture {ISA} stands frozen, seen from the side, with her two hands clasped together under her chin, her head tilted back and her mouth open in wonder, gazing up at a big kite in the shape of a toucan with a huge orange beak, which is tied to the top of a wooden kite stall, displayed for sale high out of her reach among other small kites. On the right side of the picture {CINCO} sits on the sand with his back to her, his head tilted back and his mouth open in exactly the same way, gazing up at a fruit stall piled with bananas, papayas and pineapples",
+      "accion": "Back to back in the middle of the village market on the sand, each one spellbound by a different stall. On the left side of the picture {CINCO} sits on the sand, seen from the side, his snout pointing up toward the LEFT edge of the picture, his head tilted far back and his mouth hanging open, gazing up at a fruit stall piled high with bananas, papayas and pineapples that stands at the left edge. On the right side of the picture {ISA} stands frozen, seen from the side and facing the right edge of the picture, with her two hands clasped together under her chin, her head tilted far back and her mouth hanging open in exactly the same way, gazing up at one big paper kite in the shape of a toucan: a flat kite made of paper and thin wooden sticks, painted like a toucan with a huge orange beak, with a long ribbon tail, hanging for sale from the top of a wooden kite stall at the right edge, high out of her reach among other small kites",
       "lugar": "FERIA",
       "luz": "bright morning",
-      "alt": "En la feria, Isa se queda embobada frente a un papalote con forma de tucán. A la par, Cinco mira un puesto de fruta en la misma pose exacta."
+      "alt": "En la feria, Isa se queda embobada frente a un papalote con forma de tucán. De espaldas a ella, Cinco mira un puesto de fruta en la misma pose exacta."
     },
     {
       "en": "p4.v5",
@@ -51,8 +51,8 @@
         "RUBY",
         "ISA"
       ],
-      "accion": "Inside the wooden kitchen, {RUBY} stands on tiptoe on top of a wooden stool, stretching both arms up to reach a glass jar of coins that sits on top of a tall wooden cupboard, almost touching the ceiling. On the floor beside the stool stands {ISA}, looking up at the jar with her head tilted back and her hands on her hips",
-      "lugar": "COCINA_MISS_HAZEL",
+      "accion": "Inside the wooden kitchen, {RUBY} stands on tiptoe on top of a wooden stool, stretching both arms up to reach one glass jar of coins that sits alone on top of a tall wooden cupboard, almost touching the ceiling. On the floor beside the stool stands {ISA}, looking up at the jar with her head tilted back and her hands on her hips",
+      "lugar": "inside a Caribbean wooden kitchen painted yellow and green: a wood stove, a window with lace curtains, a wooden table, a tall wooden cupboard",
       "luz": "late morning light through the window",
       "alt": "En la cocina de Miss Hazel, Ruby, encaramada en un banco, alcanza el tarro que está encima del armario, casi en el techo. Isa mira desde abajo."
     },
@@ -63,7 +63,7 @@
         "MISS_HAZEL"
       ],
       "accion": "Inside the wooden kitchen, {ISA} sits at the kitchen table with her chin resting on her two hands and a small worried frown, staring at a small glass jar that stands on the table right in front of her: the jar is empty except for one single golden coin lying alone at the bottom, and a little drawing of a lighthouse is taped on the outside of the glass. On the other side of the table stands {MISS_HAZEL}, smiling warmly as she sets down with both hands a big round metal cookie tin, a shiny tin box with its lid off, heaped to the brim with coins. The rest of the table is bare",
-      "lugar": "COCINA_MISS_HAZEL",
+      "lugar": "inside a Caribbean wooden kitchen painted yellow and green: a wood stove, a window with lace curtains, a wooden table, a tall wooden cupboard",
       "luz": "late morning light through the window",
       "alt": "Isa, con la cara entre las manos, mira su frasco del faro, con una sola moneda. Miss Hazel pone en la mesa su lata de galletas, llena de monedas hasta el borde."
     },
@@ -84,7 +84,7 @@
       "personajes": [
         "PATACON"
       ],
-      "accion": "{PATACON} sits bolt upright on the sand like a soldier on guard, chest out and chin up, right next to a big dented metal tin with no lid, full of small bananas. A little red crab walks sideways across the sand right in front of his paws, and the dog watches it out of the corner of his eyes without moving his head",
+      "accion": "{PATACON} sits bolt upright on the sand like a soldier on guard, chest out and chin up, right next to one big dented open metal tin, full to the top with small bananas. A little red crab walks sideways across the sand right in front of his paws, and the dog watches it out of the corner of his eyes, keeping his head perfectly still",
       "lugar": "LA_PANGA_DIA",
       "luz": "early afternoon, bright sun",
       "alt": "Patacón, de guardia junto a la lata de bananos, firme como un soldado. Un cangrejo le cruza por delante y él solo mueve los ojos."
@@ -94,10 +94,10 @@
       "personajes": [
         "CINCO"
       ],
-      "accion": "A big dented metal tin lies tipped over on its side on the sand, with banana peels scattered all around it. {CINCO} lies fast asleep on his back in the open mouth of the tin, belly up and round as a ball, his four legs in the air and his eyes closed, with one banana peel sitting on his head like a hat",
+      "accion": "One big dented metal tin lies tipped over on its side on the sand, with banana peels scattered all around it. {CINCO} lies fast asleep on his back in the open mouth of the tin, his head toward the RIGHT edge of the picture, belly up and round as a ball, his four legs in the air and his eyes closed, with one banana peel sitting on his head like a hat",
       "lugar": "LA_PANGA_DIA",
       "luz": "afternoon sun",
-      "alt": "La lata volcada, cáscaras por todas partes y, adentro, Cinco dormido panza arriba, redondo como una bola, con una cáscara de sombrero."
+      "alt": "La lata volcada, cáscaras por todas partes y, adentro, Cinco dormido, redondo como una bola, con una cáscara de sombrero."
     },
     {
       "en": "p9.v6",
@@ -105,7 +105,7 @@
         "ISA",
         "CINCO"
       ],
-      "accion": "{ISA} stands on the sand with one arm raised high, pointing her index finger at the sky, her eyes wide and shining and her mouth wide open in a shout of joy. Right above her head bursts one big golden four-pointed spark with bright rays. On the sand at her feet {CINCO} sleeps curled on his side, round and full, with his eyes closed",
+      "accion": "{ISA} stands on the sand with one arm raised high, pointing her index finger at the sky, her eyes wide and shining and her mouth wide open in a shout of joy. Right above her head bursts one big golden four-pointed spark with bright rays. On the sand at her feet {CINCO} sleeps curled up, round and full, with his eyes closed and his snout pointing toward the LEFT edge of the picture",
       "lugar": "LA_PANGA_DIA",
       "luz": "afternoon sun",
       "alt": "¡¡Chispa!! Isa levanta un dedo al cielo y una chispa dorada le estalla sobre la cabeza. A sus pies, Cinco sigue dormido, repleto."
@@ -119,7 +119,7 @@
       "accion": "Under the big sea-almond tree, a big metal tin full of small bananas hangs in the air on a thick rope. The rope goes up from the tin, over a branch of the tree, and comes down on the other side to {PATACON}, who grips the end of the rope in his teeth and pulls it tight, leaning back on the sand with his four paws dug in. Under the hanging tin stands {NAMU}, reaching up with both hands to steady the tin, with a small calm smile",
       "lugar": "LA_PANGA_DIA",
       "luz": "afternoon, warm light",
-      "alt": "Bajo el almendro, la lata ya cuelga de una cuerda que pasa por encima de una rama. Namú la guía con las manos y Patacón sostiene la cuerda con los dientes."
+      "alt": "Bajo el almendro, la lata de bananos ya cuelga de una rama. Namú la guía con las manos y Patacón tira de la cuerda con los dientes."
     },
     {
       "en": "final",
@@ -128,7 +128,7 @@
         "RUBY",
         "NAMU"
       ],
-      "accion": "In the foreground on the left stands {ISA}, holding her own cheeks with both hands, her mouth wide open and her eyes huge in astonishment. Next to her stands {RUBY}, clutching her spiral notebook against her chest with both arms, her mouth wide open too and her eyebrows raised; she carries no backpack and wears flat open sandals on her bare feet. The two of them look toward the right. Far away on the right, small in the distance, {NAMU} walks away up a narrow path that climbs into the rainforest, seen from behind, raising one hand above his head without looking back",
+      "accion": "In the foreground on the left stands {ISA}, holding her own cheeks with both hands, her mouth wide open and her eyes huge in astonishment. Next to her stands {RUBY}, clutching her closed spiral notebook against her chest with both arms, her mouth wide open too and her eyebrows raised. The two of them look toward the right. Far away on the right, small in the distance, {NAMU} walks away up a narrow path that climbs into the rainforest, seen from behind, raising one hand above his head as he walks on",
       "lugar": "LA_PANGA_DIA",
       "luz": "late afternoon, warm golden light and long shadows",
       "alt": "Isa y Ruby se quedan con la boca abierta. A lo lejos, Namú se va hacia la selva y se despide con la mano en alto, sin volverse."
