@@ -83,6 +83,10 @@ export const LUGARES = {
   RIO_ARRIBA_PATIO: 'the bare-earth yard of a small community in a rainforest clearing in the Talamanca mountains of Costa Rica: small wooden houses with palm-thatch and zinc roofs, a few loose hens, banana plants, cacao trees with yellow and red pods growing from their trunks, tall rainforest all around',
   RIO_ARRIBA_SECADERO: 'a cacao drying yard in a rainforest clearing in the Talamanca mountains of Costa Rica: long low wooden trays on legs, full of brown cacao seeds drying in the sun, bare earth underfoot, a wooden house with a palm-thatch roof behind, cacao trees with yellow and red pods growing from their trunks, tall rainforest all around',
   RIO_ARRIBA_COCINA: 'an open-sided kitchen under a palm-thatch roof held up by wooden posts, in a rainforest clearing in the Talamanca mountains of Costa Rica: a raised clay hearth with a wood fire and a round clay griddle, hanging baskets and gourd bowls, a bare earth floor, cacao trees and green forest visible all around',
+  // La pulpería del pueblo, por dentro (n.º 10). Sin latas, sin rótulos y sin pulpero: lo que haga falta se nombra en la acción.
+  PULPERIA: 'inside the small wooden general store of a tiny Caribbean village in Costa Rica: plank walls painted pale green, wooden shelves crowded with bottles, paper packets, bars of soap and candles, sacks of rice and beans on the plank floor, one long worn wooden counter with an old brass scale, coils of rope hanging from the rafters, an open doorway that looks out on the sand street',
+  // El sendero del río después del temporal (n.º 10): el mismo de SENDERO_RIO, con barro y el río crecido y café.
+  SENDERO_RIO_BARRO: 'a muddy footpath that climbs through the rainforest along the bank of a wide river in the Talamanca mountains of Costa Rica, after a week of heavy rain: the river runs high and coffee-brown, the path is slippery red-brown mud with puddles, giant trees with buttress roots, hanging vines, dripping ferns and heliconias, the forest closing in on both sides of the path',
 };
 
 // La pose del retrato canónico, cuando «de pie, mirando al lector» no basta para que se vea lo que lo distingue.
