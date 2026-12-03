@@ -9,7 +9,7 @@ import { homedir, tmpdir } from 'node:os';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { azar } from './base.mjs';
-import { ESTILOS, RETRATOS, POSES_CANONICAS, VARIANTE_CANONICA, RETOQUES, LUGARES, SENAS, MOTES } from '../estilos.mjs';
+import { ESTILOS, RETRATOS, POSES_CANONICAS, VARIANTE_CANONICA, RETOQUES, LUGARES, SENAS, MOTES, SIN_ENSER, sinEnser } from '../estilos.mjs';
 import { ELENCO } from '../elenco.mjs';
 import { pintaNube, listoParaPintarNube, MODELO_NUBE } from '../ia/pinta_openrouter.mjs';
 
@@ -173,14 +173,19 @@ const LADO_POR_REFERENCIAS = [640, 640, 512, 448, 384, 384];
 const plural = (k, uno, varios) => (k === 1 ? `one ${uno}` : `${['zero', 'one', 'two', 'three', 'four', 'five'][k]} ${varios}`);
 
 // Cambia «{ID}» por la seña del personaje (la primera vez, con su número de imagen) o por su mote (después).
-export function nombraPersonajes(accion, personajes) {
+// sin: los personajes que en esta viñeta dejan su enser (ver SIN_ENSER en estilos.mjs).
+export function nombraPersonajes(accion, personajes, sin = []) {
+  for (const id of sin) {
+    if (!SIN_ENSER[id]) throw new Error(`«sin» nombra a ${id}, que no tiene enser que dejar. Hay: ${Object.keys(SIN_ENSER).join(', ')}.`);
+    if (!personajes.includes(id)) throw new Error(`«sin» nombra a ${id}, que no está en «personajes».`);
+  }
   const vistos = new Set();
   const frase = accion.replace(/\{([A-ZÑ_]+)\}/g, (_, id) => {
     const i = personajes.indexOf(id);
     if (i < 0) throw new Error(`La acción nombra a {${id}}, que no está en «personajes» (${personajes.join(', ') || 'nadie'}).`);
     if (vistos.has(id)) return MOTES[id];
     vistos.add(id);
-    return `${SENAS[id]} (image ${i + 1})`;
+    return `${sin.includes(id) ? sinEnser(id, 'sena', SENAS[id]) : SENAS[id]} (image ${i + 1})`;
   });
   return frase.replace(/(^|[.!?]\s+)([a-z])/g, (_, antes, letra) => antes + letra.toUpperCase());
 }
@@ -197,7 +202,7 @@ function cuenta(personajes) {
 }
 
 export function trabajoEscena(o = {}) {
-  const { personajes = [], accion = '', lugar = '', luz = '', estilo = 'acuarela', variante = 0, nombre = '', formato = 'ancho', extras = false } = o;
+  const { personajes = [], accion = '', lugar = '', luz = '', estilo = 'acuarela', variante = 0, nombre = '', formato = 'ancho', extras = false, sin = [] } = o;
   const e = ESTILOS[estilo];
   if (!e) throw new Error(`Estilo desconocido: ${estilo}.`);
   if (!accion) throw new Error('A la escena le falta «accion»: qué pasa, en inglés.');
@@ -210,7 +215,7 @@ export function trabajoEscena(o = {}) {
   const n = personajes.length;
   // lugar: una clave de LUGARES o un texto libre. luz: la hora o el ambiente («sunset, long shadows»), que se le suma.
   const donde = [LUGARES[lugar] || lugar, luz].filter(Boolean).join('; ');
-  const pasa = nombraPersonajes(accion.trim().replace(/[.\s]+$/, ''), personajes);
+  const pasa = nombraPersonajes(accion.trim().replace(/[.\s]+$/, ''), personajes, sin);
   // El orden importa: primero qué pasa y dónde (lo que más se pierde), después quién es quién y al final la técnica.
   const unaSola = 'One single continuous picture that fills the frame: not a comic page, no panels, no split image, no inset frames.';
   const escenario = donde ? `Setting, painted around them in the same style: ${donde}. Do not copy the backgrounds of the reference images.` : e.fondo;
@@ -225,8 +230,10 @@ export function trabajoEscena(o = {}) {
       escenario,
       unaSola,
       extras ? 'Each character from the reference images appears exactly once.' : cuenta(personajes),
-      personajes.map((id, i) => `Image ${i + 1} is ${RETRATOS[id]}.`).join(' '),
+      personajes.map((id, i) => `Image ${i + 1} is ${sin.includes(id) ? sinEnser(id, 'retrato', RETRATOS[id]) : RETRATOS[id]}.`).join(' '),
       'Keep each character\'s face, hairstyle and hair length, skin tone, outfit, colors and accessories identical to its reference image; only the pose and expression change.',
+      // Quien deja su enser en esta viñeta: se dice después de la regla general, como su única excepción.
+      sin.map((id) => SIN_ENSER[id].nota).join(' '),
       // Los tamaños: cada animal se nombra solo si está en la escena (nombrarlos de más los siembra entre los extras).
       [
         'Children are child-sized next to adults.',

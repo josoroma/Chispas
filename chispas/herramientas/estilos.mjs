@@ -51,6 +51,27 @@ export const MOTES = {
   DON_TONO: 'the shaved-ice vendor', LUCHO: 'the boy with the red cap',
 };
 
+// Lo que un personaje deja a un lado cuando ayuda dentro de una casa (cocinar, amasar, limpiar): Isa su salveque
+// y Ruby su cuaderno. En el plan de la viñeta se escribe «"sin": ["ISA", "RUBY"]». El taller quita el objeto de
+// la seña y del retrato de esa escena y le dice al modelo en qué se aparta de la imagen de referencia, que sí lo trae.
+export const SIN_ENSER = {
+  ISA: {
+    sena: [', red rubber boots and a cloth backpack', ' and red rubber boots'], retrato: [', a patched cloth backpack', ''],
+    nota: 'Unlike in her reference image, the ponytail girl wears no backpack in this picture: she has left it at home, and her shoulders and her back are free.',
+  },
+  RUBY: {
+    sena: null, retrato: [', a spiral notebook in her hand', ''],
+    nota: 'Unlike in her reference image, the girl with the afro puffs carries no notebook in this picture: both of her hands are free.',
+  },
+};
+// La seña o el retrato de un personaje, sin su enser si la viñeta lo pide. Falla si el texto ya no trae lo que hay que quitar.
+export function sinEnser(id, cual, texto) {
+  const cambio = SIN_ENSER[id]?.[cual];
+  if (!cambio) return texto;
+  if (!texto.includes(cambio[0])) throw new Error(`SIN_ENSER.${id}.${cual}: «${cambio[0]}» ya no está en el texto de ${id}; póngalos de acuerdo en estilos.mjs.`);
+  return texto.replace(cambio[0], cambio[1]);
+}
+
 // Los lugares que se repiten, descritos una sola vez para que salgan parecidos de una viñeta a otra.
 // En el plan de una historia, «lugar» puede ser una de estas claves o un texto libre en inglés.
 export const LUGARES = {

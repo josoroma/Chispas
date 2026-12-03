@@ -55,7 +55,8 @@ export function validaPlan(g, plan) {
     if ((i.personajes || []).length > 3 && i.tipo !== 'final') aviso(`${donde}: con ${i.personajes.length} personajes el modelo suele duplicar a alguno. Mejor tres o menos; si no, pinte variantes y cuente.`);
     if (!i.accion) error(`${donde}: falta «accion» (en inglés).`);
     else {
-      try { nombraPersonajes(i.accion, i.personajes || []); } catch (e) { error(`${donde}: ${e.message}`); }
+      if (i.sin !== undefined && !Array.isArray(i.sin)) error(`${donde}: «sin» debe ser una lista de IDs, como ["ISA", "RUBY"].`);
+      try { nombraPersonajes(i.accion, i.personajes || [], Array.isArray(i.sin) ? i.sin : []); } catch (e) { error(`${donde}: ${e.message}`); }
       for (const id of i.personajes || []) if (!i.accion.includes(`{${id}}`)) aviso(`${donde}: ${id} está en «personajes» pero la acción no lo nombra como {${id}}.`);
       if (/[áéíóúñ¿¡]/i.test(i.accion)) aviso(`${donde}: la acción parece estar en español; el modelo la entiende mejor en inglés.`);
     }
@@ -88,7 +89,7 @@ export function trabajosDePintura(g, plan, o = {}) {
   return plan.ilustraciones
     .filter((i) => i.tipo && (!solo || solo.includes(i.en)))
     .map((i) => trabajoEscena({
-      nombre: i.nombre, personajes: i.personajes || [], accion: i.accion, lugar: i.lugar || '', luz: i.luz || '', extras: !!i.extras,
+      nombre: i.nombre, personajes: i.personajes || [], accion: i.accion, lugar: i.lugar || '', luz: i.luz || '', extras: !!i.extras, sin: i.sin || [],
       formato: i.formato || (i.tipo === 'portada' ? 'alto' : 'ancho'), variante: variante ?? i.variante ?? 0, rehacer, salida: i.ruta,
     }));
 }

@@ -18,6 +18,9 @@
         "YANN",
         "ISA"
       ],
+      "sin": [
+        "ISA"
+      ],
       "accion": "Across the long floury worktable, two figures face each other. On the left, {YANN} leans over the table and sets down on it with both hands one round crêpe griddle: a thick, perfectly flat disc of black cast iron as wide as a big pizza, worn with use, with two small side handles. He looks at the girl with a serious, tender face. On the right, {ISA} stands at the table wearing over her clothes one cream apron far too big for her, its hem hanging down to her boots, and stares at the griddle with wide shining eyes, gripping the edge of the table with both hands. On the table next to the griddle lies one small wooden T-shaped batter spreader. The rest of the table is bare, only dusted with flour. The scene fills the whole frame, edge to edge",
       "lugar": "COCINA_PANADERIA",
       "luz": "afternoon, warm light coming in through the window",
@@ -30,7 +33,11 @@
         "ISA",
         "RUBY"
       ],
-      "accion": "At the right side of the picture, {CINCO} stands with his four hooves on top of one wooden stool beside the long worktable, seen from the side, his snout pointing toward the LEFT edge of the picture, and sneezes with his whole body over the table: his eyes shut tight, his mouth wide open and his ears blown back. The sneeze blows a huge white cloud of flour up off the table, and the cloud billows across the middle of the picture. On the far side of the cloud, at the left side of the picture, two girls of the same height stand behind the table and lean back from the flour: {ISA}, in her big cream apron, hugging one big mixing bowl against her chest with both arms, her eyes squeezed shut and her face turned aside; and next to her {RUBY}, shielding her eyes with one raised hand and pressing her closed spiral notebook against her chest with her other arm. The scene fills the whole frame, edge to edge",
+      "sin": [
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "At the right side of the picture, {CINCO} stands with his four hooves on top of one wooden stool beside the long worktable, seen from the side, his snout pointing toward the LEFT edge of the picture, and sneezes with his whole body over the table: his eyes shut tight, his mouth wide open and his ears blown back. The sneeze blows a huge white cloud of flour up off the table, and the cloud billows across the middle of the picture. On the far side of the cloud, at the left side of the picture, two girls of the same height stand behind the table and lean back from the flour: {ISA}, in her big cream apron, hugging one big mixing bowl against her chest with both arms, her eyes squeezed shut and her face turned aside; and next to her {RUBY}, shielding her eyes with one raised forearm and holding on to the edge of the table with her other hand. The scene fills the whole frame, edge to edge",
       "lugar": "COCINA_PANADERIA",
       "luz": "afternoon, warm light coming in through the window",
       "alt": "¡Achís! Cinco, subido en un banco, estornuda de lleno sobre la mesa y levanta una nube blanca de harina. Del otro lado, Isa abraza el tazón con los ojos apretados y Ruby se protege los ojos con una mano."
@@ -87,6 +94,10 @@
         "RUBY",
         "NAMU"
       ],
+      "sin": [
+        "ISA",
+        "RUBY"
+      ],
       "accion": "Seen from the front, three children of the same height stand side by side behind the long wooden worktable, each one wearing a cream apron and each one busy with a different job. On the left, {ISA} spreads pale batter into a perfect thin circle on one round flat black cast-iron crêpe griddle that steams on the table in front of her, turning one small wooden T-shaped spreader with one hand, the tip of her tongue poking out in concentration. In the middle, {RUBY} grates one block of dark chocolate over one open golden crêpe with a small metal grater, looking down at her work with her lips moving as she counts. On the right, {NAMU} folds one golden crêpe into a triangle on one wide green banana leaf with both hands, calm and careful; beside his hands stands a neat pile of triangle parcels wrapped in green banana leaf. The scene fills the whole frame, edge to edge",
       "lugar": "COCINA_PANADERIA",
       "luz": "early afternoon, bright light through the window",
@@ -97,6 +108,9 @@
       "personajes": [
         "ISA",
         "CINCO"
+      ],
+      "sin": [
+        "ISA"
       ],
       "accion": "In the bakery kitchen, {ISA}, wearing a cream apron, stands on tiptoe at the left side of the picture, lifting one plate with a tall wobbly tower of thin golden crêpes high above her head with both hands, looking up at it in alarm with her mouth open. The top crêpe of the tower has slipped off and falls through the air toward the right. Below the falling crêpe, on the floor at the right side of the picture, sits {CINCO}, seen from the side, his snout pointing toward the LEFT edge of the picture and lifted high, his mouth wide open under the falling crêpe, his eyes shining with joy. The scene fills the whole frame, edge to edge",
       "lugar": "COCINA_PANADERIA",

@@ -78,6 +78,7 @@ Para escoger la viñeta de cada página:
 | `alt` | **En español.** Lo que se ve, para quien no ve la imagen. Una o dos frases, sin «imagen de». |
 | `formato` | Opcional: `ancho` (por defecto), `alto` (por defecto en la portada), `cuadro`, `pano`. |
 | `extras` | `true` si la escena pide gente o animales que no son del elenco (una turista, la camada de chanchos). Descríbalos en la acción. |
+| `sin` | Opcional: quién deja su enser en esta viñeta, como `["ISA", "RUBY"]`. Isa deja el salveque y Ruby el cuaderno (`SIN_ENSER` en `estilos.mjs`). **Póngalo siempre que estén dentro de una casa ayudando en algo** (cocinar, amasar, limpiar, servir): nadie cocina con el salveque puesto ni con el cuaderno en la mano. Y no les ponga el objeto en la acción. Afuera, o adentro cuando la escena trata de sus cuentas, lo llevan como siempre. |
 | `variante` | Otra tirada de semilla (0 si falta). Es lo que se cambia cuando una imagen sale mal. |
 | `rotulo` | Solo en `final`: el texto de la banda, si no debe ser el «Continuará en…» del guion. |
 
