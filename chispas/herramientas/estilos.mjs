@@ -57,6 +57,10 @@ export const LUGARES = {
   CALLE: 'the one unpaved sand street of a tiny Caribbean fishing village in Costa Rica, between the sea and the rainforest: loose sand underfoot, no pavement and no sidewalks, small wooden houses on stilts painted in bright colors, coconut palms, a bicycle leaning on a fence',
   PANADERIA: 'inside a small village bakery: wooden shelves with baguettes and round loaves, a wooden counter with an old cash register, a window that looks out on green mountains, warm morning light',
   PANADERIA_AFUERA: 'in front of a small wooden village bakery painted yellow and blue, with a porch railing, a striped awning and a window showing loaves of bread, on an unpaved sand street with coconut palms',
+  // La cocina de atrás, donde Isa hace las crepas (n.º 4). Sin objetos sueltos: los que hagan falta se nombran en la acción.
+  COCINA_PANADERIA: 'the back kitchen of a small village bakery in a wooden house: whitewashed plank walls, a big brick bread oven with its iron door closed, one long wooden worktable dusted with flour, a tiled floor, a window with open wooden shutters that looks out on banana plants and green mountains',
+  // Las Cabinas El Almendro, de Maritza (n.º 4). Sin rótulo: las letras pintadas salen con garabatos.
+  CABINAS_EL_ALMENDRO: 'the garden of a small family guesthouse in a Caribbean village in Costa Rica: a low wooden gate standing open on a sand path, small wooden cabins on stilts painted in soft colors with little porches, red and orange heliconias, one enormous sea-almond tree shading the yard, the rainforest behind',
   FINCA_DON_CHEPE: 'a small tropical farm: a wooden gate, a pig pen with a rusty zinc roof and wooden boards, banana plants, red earth, green hills behind',
   PLAYA: 'a wild Caribbean beach in Costa Rica: pale sand, turquoise sea, leaning coconut palms and sea-almond trees, the rainforest right behind the sand',
   PARADA: 'a rural bus stop where the rainforest meets the sand: one wooden bench under a little rusty zinc roof, a dirt road, blue mountains far away',

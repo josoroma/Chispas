@@ -93,7 +93,7 @@ flowchart LR
 | | |
 |---|---|
 | Episodes scripted | **12** (120 pages, 674 panels, 828 lines of dialogue) |
-| Episodes illustrated and published | **3** |
+| Episodes illustrated and published | **4** |
 | Cast members with a canonical portrait, a visual sheet and a soul | **16** |
 | Time per illustration | one to two minutes |
 | Script to published episode | about 35 minutes, repaints included |
@@ -102,7 +102,7 @@ flowchart LR
 
 ## What is not done
 
-- **9 of the 12 episodes are still waiting to be illustrated.** The scripts are finished; the pipeline has run end to end 3 times.
+- **8 of the 12 episodes are still waiting to be illustrated.** The scripts are finished; the pipeline has run end to end 4 times.
 - **Cultural review.** The Bribri words and customs and the Limonese Creole phrases have to be reviewed with people from those communities before anything is printed. The open items are listed at the end of the [series bible](chispas/personajes.md#pendiente-de-validar).
 - **The art is painted by a model.** Small traits drift between panels (a backpack that jumps to the wrong kid, a skin tone half a shade off). Every image is checked by eye and the leftovers are written down, not hidden. For a print edition, an illustrator may take it from these portraits.
 - **Prices and history need a source check.** The colón amounts are round on purpose so a ten-year-old can follow the math.

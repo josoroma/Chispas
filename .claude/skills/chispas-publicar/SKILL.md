@@ -123,7 +123,14 @@ En una viñeta **sin** ilustración, la página muestra la descripción del guio
 5. **La acción es la de la viñeta** y no hay letras ni rótulos pintados.
 6. **Nadie lleva lo de otro.** Los rasgos se pegan al vecino: la mancha de Cinco en el lomo de Patacón, la mochila o las pecas de Isa en Namú o en Ruby, las botas rojas en otros pies. Mire a cada uno por separado.
 
-Cuando una falla, en este orden:
+Dos arreglos no cuestan nada; pruébelos antes de repintar, y deje la `nota` en el registro:
+
+- **Cinco mira a la derecha con la mancha a la vista** (o sea, en el costado derecho): voltee la imagen en espejo, `magick f.png -flop f.png`. Solo si no hay letras ni otro rasgo con lado.
+- **Borde de papel blanco**, que se nota en modo oscuro: recórtelo al centro y devuelva la imagen a su tamaño, `magick f.png -gravity center -crop 90.5%x90.5%+0+0 +repage -resize ANCHOxALTO^ -gravity center -extent ANCHOxALTO f.png` (con las medidas que ya tenía). Mire que no se haya cortado una cabeza o una mano.
+
+Después de cualquiera de los dos, `chispas publicar N --sin-pintar` rehace portada, final y página.
+
+Cuando una falla de otra manera, en este orden:
 
 1. Reescriba la `accion` o el `lugar` (más cuerpo, más posición, el lugar repetido) y repinte con `--solo … --rehacer`.
 2. Repinte sin cambiar nada (en la nube cada tirada es distinta) o suba `variante` (1, 2, 3…) en el plan. La variante que quede buena se deja anotada.

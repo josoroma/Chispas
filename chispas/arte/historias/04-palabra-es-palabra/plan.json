@@ -1,0 +1,149 @@
+{
+  "historia": 4,
+  "ilustraciones": [
+    {
+      "en": "portada",
+      "personajes": [
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "Two girls of exactly the same height run side by side along the sandy village street, straight toward the viewer, both seen full figure, carrying between them one big round wicker basket covered with a red-and-white checkered cloth: each girl grips one handle of the basket with one hand. On the left runs {ISA}, with her ponytail flying behind her, her mouth open in a breathless grin and her free arm swinging. On the right runs {RUBY}, pressing her closed spiral notebook against her chest with her free arm, her eyes fixed straight ahead, determined. Puffs of sand fly up behind their feet. The top quarter of the picture is only calm blue sky and a few palm fronds",
+      "lugar": "CALLE",
+      "luz": "early afternoon, bright sun",
+      "alt": "Isa y Ruby corren por la calle de arena y cargan entre las dos un canasto grande, tapado con un mantel de cuadros."
+    },
+    {
+      "en": "p1.v2",
+      "personajes": [
+        "YANN",
+        "ISA"
+      ],
+      "accion": "Across the long floury worktable, two figures face each other. On the left, {YANN} leans over the table and sets down on it with both hands one round crêpe griddle: a thick, perfectly flat disc of black cast iron as wide as a big pizza, worn with use, with two small side handles. He looks at the girl with a serious, tender face. On the right, {ISA} stands at the table wearing over her clothes one cream apron far too big for her, its hem hanging down to her boots, and stares at the griddle with wide shining eyes, gripping the edge of the table with both hands. On the table next to the griddle lies one small wooden T-shaped batter spreader. The rest of the table is bare, only dusted with flour. The scene fills the whole frame, edge to edge",
+      "lugar": "COCINA_PANADERIA",
+      "luz": "afternoon, warm light coming in through the window",
+      "alt": "En la cocina de la panadería, Yann pone sobre la mesa enharinada la plancha redonda de hierro, negra de tanto uso, y a su lado la paleta de madera. Isa, de delantal, la mira con los ojos muy abiertos."
+    },
+    {
+      "en": "p2.v4",
+      "personajes": [
+        "CINCO",
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "At the right side of the picture, {CINCO} stands with his four hooves on top of one wooden stool beside the long worktable, seen from the side, his snout pointing toward the LEFT edge of the picture, and sneezes with his whole body over the table: his eyes shut tight, his mouth wide open and his ears blown back. The sneeze blows a huge white cloud of flour up off the table, and the cloud billows across the middle of the picture. On the far side of the cloud, at the left side of the picture, two girls of the same height stand behind the table and lean back from the flour: {ISA}, in her big cream apron, hugging one big mixing bowl against her chest with both arms, her eyes squeezed shut and her face turned aside; and next to her {RUBY}, shielding her eyes with one raised hand and pressing her closed spiral notebook against her chest with her other arm. The scene fills the whole frame, edge to edge",
+      "lugar": "COCINA_PANADERIA",
+      "luz": "afternoon, warm light coming in through the window",
+      "alt": "¡Achís! Cinco, subido en un banco, estornuda de lleno sobre la mesa y levanta una nube blanca de harina. Del otro lado, Isa abraza el tazón con los ojos apretados y Ruby se protege los ojos con una mano."
+    },
+    {
+      "en": "p3.v6",
+      "personajes": [
+        "ISA",
+        "NAMU",
+        "PATACON"
+      ],
+      "accion": "{ISA} kneels up straight inside the old turquoise rowboat that lies on the sand, her legs hidden inside the boat, with both arms thrown high in the air, holding one small closed red notebook in one raised hand, her eyes wide and shining and her mouth wide open in a shout of joy. Right above her head bursts one big golden four-pointed spark with bright rays. At the right, {NAMU} sits on the edge of the rowboat with his black boots resting on the sand, his body turned toward her, watching her with a calm small smile, holding one small brown paper bag on his knees with both hands. On the sand beside the boy's boots sits {PATACON}, looking up at the spark with his head tilted. The scene fills the whole frame, edge to edge",
+      "lugar": "LA_PANGA_DIA",
+      "luz": "mid-afternoon, bright sun",
+      "alt": "¡¡Chispa!! En La Panga, Isa se levanta de golpe con los brazos en alto y el cuaderno en la mano, y una chispa dorada le estalla sobre la cabeza. Namú, sentado en la borda con la bolsa de la pulpería, la mira tranquilo. Patacón los mira desde la arena."
+    },
+    {
+      "en": "p4.v5",
+      "personajes": [
+        "MARITZA",
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "At the open wooden gate of the guesthouse garden, in silence. On the left stands {MARITZA}, her skin the same warm light-brown as in her reference image, with her arms crossed firmly over her chest, her chin lowered a little and her mouth a straight serious line, looking down at the girl in front of her. In the middle, facing her, stands {ISA}, stiff as a post, with her eyes squeezed shut, her shoulders hunched up to her ears and her two fists clenched at her sides, waiting. Right next to {ISA}, shoulder to shoulder with her and exactly as tall as she is (the two girls are the same age and the same height, their heads level), stands {RUBY}, hugging her closed spiral notebook against her chest with both arms and glancing up at the woman with wide worried eyes. The scene fills the whole frame, edge to edge",
+      "lugar": "CABINAS_EL_ALMENDRO",
+      "luz": "morning, bright sun and the cool shade of the big tree",
+      "alt": "En el portón de las cabinas, Maritza, de brazos cruzados y muy seria, mira a Isa sin decir nada. Isa espera tiesa, con los ojos apretados y los puños cerrados. A su lado, Ruby abraza la libreta y mira a Maritza de reojo."
+    },
+    {
+      "en": "p5.v2",
+      "personajes": [
+        "MARITZA"
+      ],
+      "accion": "{MARITZA}, a grown woman of about forty with fine smile lines by her eyes and the same warm light-brown skin as in her reference image, stands alone in front of a cabin porch, leaning one straw broom against the wooden porch post with one hand and resting her other hand on her hip, and at last she smiles: a wide warm smile with crinkled eyes, her head tilted a little, looking straight at the viewer. She is seen from the knees up and fills most of the picture, in the shade of the enormous sea-almond tree. The scene fills the whole frame, edge to edge",
+      "lugar": "CABINAS_EL_ALMENDRO",
+      "luz": "morning, bright sun and the cool shade of the big tree",
+      "alt": "Bajo el almendro, Maritza detiene la escoba, se lleva una mano a la cintura y por fin sonríe."
+    },
+    {
+      "en": "p6.v3",
+      "personajes": [
+        "NAMU",
+        "ISA"
+      ],
+      "accion": "Inside the bakery, in front of the wooden counter, two children of the same height face each other. On the left, {NAMU} lifts out of his open woven bag two round flat tablets of dark chocolate, each one wrapped in a green banana leaf: he holds one tablet in each hand and offers them forward, with a calm small smile. On the right, {ISA} clutches the top of her own head with both hands, her mouth wide open and her eyebrows raised high in surprise and relief, staring at the two tablets. The scene fills the whole frame, edge to edge",
+      "lugar": "PANADERIA",
+      "luz": "morning",
+      "alt": "En la panadería, Namú saca del bolso dos tabletas de chocolate más, envueltas en hoja de plátano, una en cada mano. Isa, con las manos en la cabeza, no lo puede creer."
+    },
+    {
+      "en": "p7.v4",
+      "personajes": [
+        "ISA",
+        "RUBY",
+        "NAMU"
+      ],
+      "accion": "Seen from the front, three children of the same height stand side by side behind the long wooden worktable, each one wearing a cream apron and each one busy with a different job. On the left, {ISA} spreads pale batter into a perfect thin circle on one round flat black cast-iron crêpe griddle that steams on the table in front of her, turning one small wooden T-shaped spreader with one hand, the tip of her tongue poking out in concentration. In the middle, {RUBY} grates one block of dark chocolate over one open golden crêpe with a small metal grater, looking down at her work with her lips moving as she counts. On the right, {NAMU} folds one golden crêpe into a triangle on one wide green banana leaf with both hands, calm and careful; beside his hands stands a neat pile of triangle parcels wrapped in green banana leaf. The scene fills the whole frame, edge to edge",
+      "lugar": "COCINA_PANADERIA",
+      "luz": "early afternoon, bright light through the window",
+      "alt": "La línea de trabajo, los tres con delantal: Isa extiende la masa en un círculo perfecto sobre la plancha, Ruby ralla chocolate sobre una crepa y Namú dobla cada una en triángulo y la envuelve en hoja de plátano."
+    },
+    {
+      "en": "p8.v3",
+      "personajes": [
+        "ISA",
+        "CINCO"
+      ],
+      "accion": "In the bakery kitchen, {ISA}, wearing a cream apron, stands on tiptoe at the left side of the picture, lifting one plate with a tall wobbly tower of thin golden crêpes high above her head with both hands, looking up at it in alarm with her mouth open. The top crêpe of the tower has slipped off and falls through the air toward the right. Below the falling crêpe, on the floor at the right side of the picture, sits {CINCO}, seen from the side, his snout pointing toward the LEFT edge of the picture and lifted high, his mouth wide open under the falling crêpe, his eyes shining with joy. The scene fills the whole frame, edge to edge",
+      "lugar": "COCINA_PANADERIA",
+      "luz": "afternoon, warm light coming in through the window",
+      "alt": "Isa levanta una torre de crepas para ponerla a salvo. La de arriba resbala y cae… directo hacia Cinco, que espera abajo con la boca abierta."
+    },
+    {
+      "en": "p9.v5",
+      "personajes": [],
+      "extras": true,
+      "accion": "A group of happy birdwatchers sit along one long wooden table in the garden, eating warm chocolate crêpes folded into triangles and wrapped in green banana leaves. They are grown-up tourists of different ages and skin tones, men and women, in khaki vests and sun hats, all chewing with blissful faces. In the foreground, in the middle of the picture, sits one birdwatcher, a man with a round face, a floppy hat and a grey moustache smeared with chocolate. He bends low over the table and holds one pair of black binoculars to his eyes with both of his hands, peering through them from very close at one crêpe triangle that lies on a green banana leaf on the table right in front of him, studying it as seriously as if it were a rare bird. The scene fills the whole frame, edge to edge",
+      "lugar": "the garden of a small family guesthouse in a Caribbean village in Costa Rica: one long wooden table set in the shade of an enormous sea-almond tree, small wooden cabins on stilts painted in soft colors behind, red and orange heliconias",
+      "luz": "mid-afternoon, dappled light under the tree",
+      "alt": "En la mesa larga de las cabinas, bajo el almendro, los pajareros comen crepas con cara de dicha. Uno, con chocolate en el bigote, se inclina sobre la suya y la examina con los binoculares, como si fuera un ave rara."
+    },
+    {
+      "en": "p10.v3",
+      "personajes": [
+        "CINCO",
+        "PATACON"
+      ],
+      "extras": true,
+      "accion": "Close view from above of the middle bench of the old turquoise rowboat. On the worn wooden bench lies one wide green banana leaf, and on the leaf lies one thin golden crêpe cut into five pieces. Three children's hands reach in toward the pieces, each about to pick up one piece. From the left edge of the picture reaches one fair hand with a few freckles, coming out of a short blue-and-white striped sleeve. From the top edge of the picture, in the middle, reaches down one cinnamon-brown hand, coming out of a short green sleeve. From the right edge of the picture reaches one dark brown hand, coming out of a short turquoise sleeve. Only the hands and forearms of the three children are in the picture. At the bottom right corner, {CINCO} stretches his neck up over the edge of the bench, seen from the side, his snout pointing toward the LEFT edge of the picture and reaching for the nearest piece. At the bottom left corner, the head of {PATACON} pokes in over the edge of the bench, his black nose sniffing at another piece. The scene fills the whole frame, edge to edge",
+      "lugar": "inside an old turquoise wooden rowboat with peeling paint, stranded on the pale sand of a Caribbean beach",
+      "luz": "sunset, warm golden light",
+      "alt": "En el banco de La Panga, la crepa cincuenta y uno, partida en cinco pedazos sobre una hoja de plátano. Se acercan tres manos, la trompa de Cinco y el hocico de Patacón."
+    },
+    {
+      "en": "final",
+      "personajes": [
+        "RUBY",
+        "ISA"
+      ],
+      "accion": "In the foreground at the left, two girls of exactly the same height stand side by side on the sand, both seen from the side and both facing the right edge of the picture, gazing at the dock. One of them is {RUBY}, who hugs her closed spiral notebook against her chest with both arms and stares at the dock without blinking, her lips parted, lost in thought. Next to her is {ISA}, who leans forward to look in the same direction, shading her eyes with one hand and gripping the strap of her backpack with her other hand. At the right, tied with one rope to the last post of the short wooden dock, apart and all alone, floats one small sky-blue wooden motorboat, empty, with a little outboard motor at its stern, rocking on the calm water. The scene fills the whole frame, edge to edge",
+      "lugar": "the beach of a tiny Caribbean fishing village in Costa Rica: pale sand, one short old wooden dock on posts reaching out over the calm sea, coconut palms and sea-almond trees, the rainforest behind",
+      "luz": "sunset, an orange and pink sky, warm golden light and long shadows",
+      "alt": "Al atardecer, Ruby abraza la libreta y no le quita los ojos al muelle. Isa sigue su mirada: allá, amarrada aparte, se mece una lancha celeste."
+    }
+  ],
+  "acotaciones": {
+    "1.1": "La cocina de la panadería por la tarde: mesa enharinada, hornos apagados, luz entrando por la ventana. Isa, con un delantal que le queda enorme y el cuaderno de chispas abierto.",
+    "1.5": "En la libreta: «HAY: harina para 20. FALTA para 30: harina, huevos, leche, mantequilla = ₡3 000. Chocolate, 2 tabletas = ₡3 000. FALTAN: ₡6 000».",
+    "3.1": "La Panga, a media tarde. Isa, acostada en el fondo del bote, con el cuaderno de chispas lleno de tachones sobre la cara. Llegan Namú y Patacón; él trae una bolsa de la pulpería.",
+    "3.3": "Namú, sentado en la borda, mira el mar. Patacón y Cinco lo miran a él.",
+    "8.5": "En la plancha, la última crepa: dorada, redonda, perfecta. Los tres la miran sin respirar.",
+    "9.1": "Los cinco corren por la calle de arena con un canasto tapado con un mantel de cuadros.",
+    "10.1": "La Panga, al atardecer. La libreta de Ruby: «ENTRÓ: ₡15 000. SALIÓ: fiado de don Yann ₡1 000 · ingredientes ₡3 000 · chocolate ₡3 000 · Ruby ₡2 000 · Namú ₡2 000. QUEDA: ₡4 000».",
+    "10.5": "Isa sigue la mirada de Ruby. En el muelle, amarrada aparte, una lancha celeste con un rótulo: «SE VENDE»."
+  }
+}
