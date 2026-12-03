@@ -16,7 +16,7 @@ Dos partes: primero la **ilustración** (el modelo de imágenes, que da el arte 
 
 | Opción | Qué hace |
 |---|---|
-| `ID [ID…]`, `grupo`, `todos` | A quién. Varios ID comparten una sola carga del modelo. |
+| `ID [ID…]`, `grupo`, `todos` | A quién. Varios ID se pintan uno tras otro, en un solo comando. |
 | `--accion "…"` | En inglés. Pinta una **pose nueva** con el retrato canónico de referencia. Sale en `arte/ilustraciones/poses/`. |
 | `--lugar "…"` | En inglés, solo con `--accion`. Dónde ocurre: reemplaza el fondo botánico por un escenario. |
 | `--rehacer` | Repinta aunque el archivo exista. Sin esto, lo que ya está pintado se salta. |
@@ -25,7 +25,7 @@ Dos partes: primero la **ilustración** (el modelo de imágenes, que da el arte 
 | `--referencia` | `auto` (lo normal), `ninguna` (solo texto), `ilustracion` (el retrato canónico), `3d` (el render 3D; conserva proporciones de muñeco). |
 | `--semilla N`, `--salida ruta.png` | Para fijar a mano la semilla o el destino (un solo ID). |
 
-**Semillas.** El retrato usa la semilla del ID (`ISA` → siempre la misma). Una pose usa la semilla de ID + acción + lugar: la misma orden repite la imagen y otra acción da otra tirada. El grupo usa la de `LAS_CHISPAS`.
+**Semillas.** El retrato usa la semilla del ID (`ISA` → siempre la misma). Una pose usa la semilla de ID + acción + lugar: la misma orden repite la imagen y otra acción da otra tirada. El grupo usa la de `LAS_CHISPAS`. Eso vale para el pintor local: al de la nube la semilla se le envía igual, pero el servicio no repite la imagen.
 
 **Tamaños.** Personas, 896 × 1152; animales, 1024 × 1024; grupo, 1216 × 704. Las referencias se reducen a 640 px (384 en el grupo) antes de entrar al modelo.
 
@@ -40,7 +40,7 @@ await pinta([
 ]);
 ```
 
-Un trabajo es `{ prompt, semilla, ancho, alto, pasos, referencias, salida, rehacer }`. `pinta` los escribe en un JSON y llama a `ia/pinta.py`, que carga el modelo una vez por modo (con referencias y sin ellas).
+Un trabajo es `{ prompt, semilla, ancho, alto, pasos, referencias, salida, rehacer }`. `pinta` los escribe en un JSON y llama a `ia/pinta.py`, que carga el modelo una vez por modo (con referencias y sin ellas). Con `CHISPAS_PINTOR=openrouter` los pasa en cambio a `ia/pinta_openrouter.mjs`, que pide cada imagen a la API de imágenes de OpenRouter (la proporción aceptada más cercana a `ancho`:`alto`, a 1.5K), la ajusta a `ancho`×`alto` y la anota en `arte/registro-pintor.jsonl`. `pasos` y `ladoReferencia` solo los usa el pintor local.
 
 ## El taller 3D
 

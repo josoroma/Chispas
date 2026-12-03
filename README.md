@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>The comic that teaches kids how money, promises and freedom actually work.</b><br>
-  Written, illustrated and published from one laptop.
+  Written, illustrated and published from one git repo.
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 **Chispas** is a Spanish-language comic for readers aged 7 to 12. Three friends, a piglet and a dog in a village on Costa Rica's Caribbean coast learn saving, pricing, credit, competition and keeping your word by making deals, not by being lectured.
 
-Behind the comic is **a studio that fits in a git repo**: scripts in Markdown, an open image model that runs locally and draws the same character every time, a `SOUL.md` for every cast member, and Claude Code skills that take a script to a published, illustrated page in about half an hour.
+Behind the comic is **a studio that fits in a git repo**: scripts in Markdown, an image model that redraws each character from one canonical portrait, a `SOUL.md` for every cast member, and Claude Code skills that take a script to a published, illustrated page in about half an hour.
 
 ## The problem
 
@@ -70,8 +70,8 @@ Season one is twelve episodes, one idea each:
 ```mermaid
 flowchart LR
   A["Script<br>historias/NN.md"] --> B["Illustration plan<br>plan.json"]
-  B --> C["Local image model<br>FLUX.2 klein 4B"]
-  P["Canonical portraits<br>seed = character ID"] --> C
+  B --> C["Image model<br>Seedream 5.0 Pro"]
+  P["Canonical portraits<br>one per character"] --> C
   C --> D{"Look at<br>every image"}
   D -- "wrong count,<br>wrong face" --> B
   D -- ok --> E["Cover + final image<br>with both logos"]
@@ -81,12 +81,12 @@ flowchart LR
   G --> H
 ```
 
-- **The seed is the name.** Every character's canonical portrait is painted from a fixed description and a seed derived from their ID. Run the command again and you get the same image, bit for bit.
+- **The portrait is the character.** Every cast member has one canonical portrait, painted from a fixed description. The image service does not repeat a picture even when it gets the same seed, so the saved file is the canon, and it is not repainted without a reason.
 - **The portrait is the reference.** A new pose or scene hands the model the canonical portraits and asks for the same people doing something else.
 - **A plan, not a prompt.** Each episode has a `plan.json`: which panels get painted, who is in them, what their bodies are doing, where. The plan is validated against the script before a single image is painted.
 - **Every character has a soul.** A [`SOUL.md`](chispas/almas) in the style of [Hermes Agent](https://hermes-agent.nousresearch.com/docs/user-guide/features/personality): who they are, how they sound, what they would never do. It keeps their dialogue in character, and it can be handed to an agent that plays them. Every quote in a soul is checked against the script it claims to come from.
 - **Skills, not vibes.** Three Claude Code [skills](.claude/skills) and one [agent](.claude/agents/chispas-editor.md) hold the editorial process: write the next story, illustrate a character, publish an episode. One command, `revisar`, checks canon, links, quotes and freshness across the whole repo.
-- **No cloud.** The model is open (Apache 2.0) and runs on an Apple-silicon Mac. No API keys, no per-image bill, nothing leaves the machine.
+- **Two painters, one interface.** Seedream 5.0 Pro, through OpenRouter, paints the series now: about five cents an image, and every request is [logged](chispas/arte/registro-pintor.jsonl) with its prompt, its references and what it cost. The first painter, the open FLUX.2 klein 4B running on an Apple-silicon Mac, is one environment variable away, and what it painted is kept under the `arte-flux-klein` tag.
 
 ## What is real today
 
@@ -95,15 +95,16 @@ flowchart LR
 | Episodes scripted | **12** (120 pages, 674 panels, 828 lines of dialogue) |
 | Episodes illustrated and published | **2** |
 | Cast members with a canonical portrait, a visual sheet and a soul | **16** |
-| Time per illustration | about 100 seconds, 4 steps |
+| Time per illustration | one to two minutes |
 | Script to published episode | about 35 minutes, repaints included |
-| Cloud spend | $0 |
+| Cost per illustration | about US$0.05, logged image by image |
 | Readers | Not measured yet. This is day one. |
 
 ## What is not done
 
 - **10 of the 12 episodes are still waiting to be illustrated.** The scripts are finished; the pipeline has run end to end 2 times.
 - **Cultural review.** The Bribri words and customs and the Limonese Creole phrases have to be reviewed with people from those communities before anything is printed. The open items are listed at the end of the [series bible](chispas/personajes.md#pendiente-de-validar).
+- **The art is mid-repaint.** The cast portraits are now painted with Seedream 5.0 Pro. The episodes on the site still show the earlier FLUX.2 klein art until each one is repainted.
 - **The art is painted by a model.** Small traits drift between panels (a backpack that jumps to the wrong kid, a skin tone half a shade off). Every image is checked by eye and the leftovers are written down, not hidden. For a print edition, an illustrator may take it from these portraits.
 - **Prices and history need a source check.** The colón amounts are round on purpose so a ten-year-old can follow the math.
 
@@ -114,14 +115,14 @@ node chispas/herramientas/chispas.mjs revisar
 ```
 
 ```bash
-node chispas/herramientas/chispas.mjs publicar 2
+CHISPAS_PINTOR=openrouter node chispas/herramientas/chispas.mjs publicar 3
 ```
 
 ```bash
 node chispas/herramientas/chispas.mjs sitio
 ```
 
-Rebuilding the site needs Node and ImageMagick (run `npm install` once inside `chispas/herramientas`). Painting needs an Apple-silicon Mac, Chrome, the Python environment in [`ia/requirements.txt`](chispas/herramientas/ia/requirements.txt) and the FLUX.2 klein 4B weights (16 GB) in `~/Models/FLUX.2-klein-4B`.
+Rebuilding the site needs Node and ImageMagick (run `npm install` once inside `chispas/herramientas`). Painting with `CHISPAS_PINTOR=openrouter` needs an OpenRouter key in a `.env` file at the repo root (`OPENROUTER_API_KEY=...`; git ignores it), and every image is billed. Without that variable the local painter runs instead: it needs an Apple-silicon Mac, the Python environment in [`ia/requirements.txt`](chispas/herramientas/ia/requirements.txt) and the FLUX.2 klein 4B weights (16 GB) in `~/Models/FLUX.2-klein-4B`.
 
 | Where | What |
 |---|---|

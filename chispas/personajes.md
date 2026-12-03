@@ -9,7 +9,7 @@ Tres amigos y dos animales descubren, en un pueblito del Caribe costarricense, q
 
 Este archivo es la referencia fija: cada personaje tiene un **ID** único. En guiones y páginas futuras se cita por ese ID y no se le cambia nombre, edad ni aspecto.
 
-Las imágenes de este documento son **ilustraciones de libro de cuentos en acuarela**, pintadas en esta misma computadora por un modelo de imágenes abierto. Cada retrato sale de la descripción del personaje y de una **semilla que es su propio ID**: la misma semilla da siempre la misma ilustración. Ver [Arte y marca](#arte-y-marca).
+Las imágenes de este documento son **ilustraciones de libro de cuentos en acuarela**, pintadas por un modelo de imágenes. Cada retrato sale de la descripción fija del personaje; el retrato que quedó guardado es el **canónico**, y con él como referencia se pinta todo lo demás. Ver [Arte y marca](#arte-y-marca).
 
 ---
 
@@ -255,9 +255,12 @@ node chispas/herramientas/chispas.mjs almas
 
 <p align="center"><img src="arte/ilustraciones/elenco.png" alt="El elenco completo de Chispas en acuarela, con nombres e ID" width="900"></p>
 
-El arte de Chispas son **ilustraciones de libro de cuentos**: acuarela, lápiz de color y papel con textura. Las pinta **FLUX.2 klein 4B**, un modelo de imágenes abierto (licencia Apache 2.0) que corre en esta Mac sobre [mflux](https://github.com/mflux-community/mflux), sin servicios externos. Cada imagen tarda entre 35 y 50 segundos.
+El arte de Chispas son **ilustraciones de libro de cuentos**: acuarela, lápiz de color y papel con textura. Desde diciembre de 2026 las pinta **Seedream 5.0 Pro**, un modelo de imágenes en la nube, por medio de [OpenRouter](https://openrouter.ai). Cada imagen tarda entre uno y dos minutos y cuesta unos cinco centavos de dólar: US$ 0,045 con un retrato de referencia o sin ninguno, más US$ 0,003 por cada retrato de referencia a partir del segundo.
 
-- **La semilla es el nombre.** El retrato canónico de cada personaje se pinta con su descripción fija y una semilla derivada de su ID. Repetir el comando repite la imagen. Cada tarjeta lleva impresa su semilla.
+El pintor anterior, **FLUX.2 klein 4B**, es un modelo abierto que corre en esta Mac sobre [mflux](https://github.com/mflux-community/mflux), sin servicios externos, y sigue en el taller. Lo que pintó (los primeros retratos y las historias 1 y 2) quedó guardado en la etiqueta de git `arte-flux-klein`.
+
+- **El retrato guardado es el canónico.** Cada retrato se pinta con la descripción fija del personaje y una semilla derivada de su ID. Pero el servicio no repite una imagen aunque reciba la misma semilla: repetir el comando pinta otro retrato. Por eso el retrato oficial es el archivo que está en [arte/ilustraciones](arte/ilustraciones), y no se repinta sin motivo. Cada tarjeta lleva impresa la semilla que se pidió.
+- **Cada imagen queda anotada.** [arte/registro-pintor.jsonl](arte/registro-pintor.jsonl) guarda, por cada imagen pedida, el modelo, el prompt, las referencias, la semilla, lo que costó y, si se descartó, por qué.
 - **El retrato canónico manda.** Para una pose nueva o una escena, el modelo recibe el retrato canónico como imagen de referencia y vuelve a dibujar al mismo personaje. Así se pintó el grupo de arriba: con los cinco retratos como referencia.
 - **Una pose es el mismo personaje haciendo otra cosa.** Se pide con `--accion` (qué hace) y, si hace falta, `--lugar` (dónde). Abajo, cinco pruebas pintadas a partir de los retratos.
 - **La descripción vive en dos lugares que deben decir lo mismo.** En español, en las «Fichas visuales fijas» de este documento; en inglés (los modelos de imagen lo entienden mejor), en [herramientas/estilos.mjs](herramientas/estilos.mjs).
@@ -291,18 +294,19 @@ Reglas que no se rompen, las pinte quien las pinte:
 - Isa lleva **una** cola despeinada, camiseta marinera sin cuello, short amarillo y botas rojas.
 - El logotipo no usa ninguna tipografía instalada: las letras son trazos propios. La chispa es el punto de la «i».
 
-El taller necesita Node, Chrome, el entorno de mflux y los pesos del modelo en `~/Models/FLUX.2-klein-4B` (16 GB). Para pintar a un personaje, una pose suya, a todos, o armar las tarjetas:
+El taller necesita Node, Chrome e ImageMagick. El pintor se escoge con la variable `CHISPAS_PINTOR`:
+
+- `openrouter` pinta con Seedream 5.0 Pro. Pide una llave de OpenRouter en el archivo `.env` de la raíz (`OPENROUTER_API_KEY=…`), que git no sube. **Cada imagen se cobra.**
+- `local`, que es el valor por defecto, pinta con FLUX.2 klein 4B. Pide el entorno de mflux y los pesos del modelo en `~/Models/FLUX.2-klein-4B` (16 GB).
+
+Para pintar una pose de un personaje, repintar su retrato (`--rehacer`; sin eso, lo que ya existe no se toca) o armar las tarjetas:
 
 ```bash
-node chispas/herramientas/chispas.mjs ilustrar ISA
+CHISPAS_PINTOR=openrouter node chispas/herramientas/chispas.mjs ilustrar ISA --accion "running fast and laughing, ponytail flying behind her" --lugar "a Caribbean beach at the mouth of a creek, late-afternoon light"
 ```
 
 ```bash
-node chispas/herramientas/chispas.mjs ilustrar ISA --accion "running fast and laughing, ponytail flying behind her" --lugar "a Caribbean beach at the mouth of a creek, late-afternoon light"
-```
-
-```bash
-node chispas/herramientas/chispas.mjs ilustrar todos
+CHISPAS_PINTOR=openrouter node chispas/herramientas/chispas.mjs ilustrar ISA --rehacer
 ```
 
 ```bash
@@ -391,4 +395,4 @@ Las seis semillas originales ya son historias (n.º 3 a 8). Estas quedan sembrad
 - **Precios.** Todas las cifras en colones (crepas, zinc, lancha, vacuna, pasaje) son redondas y aproximadas, pensadas para que las cuentas se puedan seguir. Revisarlas contra precios reales del año de publicación.
 - **Dibujo retroactivo.** El nudo de mariposa de Doña Nati tiene que verse en las tabletas desde el n.º 1.
 - **El aspecto del elenco de apoyo.** Las fichas visuales de los once personajes de apoyo se fijaron al dibujarlos; los guiones solo daban un par de rasgos de cada uno. Revisar en especial cómo se representa a Don Sabino y a Doña Nati (ropa, sombrero, trenza) con personas de la comunidad bribri, y a Miss Hazel y al tío Winston con personas afrolimonenses.
-- **Las ilustraciones las pinta un modelo de imágenes.** FLUX.2 klein 4B corre en local y su licencia (Apache 2.0) permite uso comercial, pero no es la mano de un ilustrador: entre una imagen y otra puede variar un rasgo, y hay que mirar cada una contra su ficha antes de darla por buena. Para una edición impresa conviene decidir si se publica así o si un artista parte de estos retratos.
+- **Las ilustraciones las pinta un modelo de imágenes.** Seedream 5.0 Pro es un servicio de pago en la nube (de ByteDance, por OpenRouter): antes de una edición impresa hay que leer sus condiciones de uso comercial, que aquí no se han revisado. Y no es la mano de un ilustrador: entre una imagen y otra puede variar un rasgo, y hay que mirar cada una contra su ficha antes de darla por buena. Para una edición impresa conviene decidir si se publica así o si un artista parte de estos retratos.

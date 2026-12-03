@@ -1,6 +1,6 @@
 ---
 name: chispas-publicar
-description: Convierte un guion ya escrito de Chispas (chispas/historias/NN-titulo.md) en una historia publicada del sitio de GitHub Pages (docs/historias/NN-titulo/) - escoge qué viñetas se pintan, escribe el plan de ilustraciones, pinta con el modelo local, arma la portada y la imagen final con los logotipos de Chispas y de josoroma, y genera la página con el estilo Luma. Úsala siempre que pidan crear, publicar, ilustrar, montar o subir a la web una historia de Chispas a partir de su .md ("publicá la 3", "hacé la historia 5", "el n.º 2 para el sitio"), regenerar docs/, o cambiar una ilustración de una historia ya publicada. Para escribir un guion nuevo usa chispas-historia; para retratos y poses sueltas, chispas-arte.
+description: Convierte un guion ya escrito de Chispas (chispas/historias/NN-titulo.md) en una historia publicada del sitio de GitHub Pages (docs/historias/NN-titulo/) - escoge qué viñetas se pintan, escribe el plan de ilustraciones, pinta con el modelo de imágenes, arma la portada y la imagen final con los logotipos de Chispas y de josoroma, y genera la página con el estilo Luma. Úsala siempre que pidan crear, publicar, ilustrar, montar o subir a la web una historia de Chispas a partir de su .md ("publicá la 3", "hacé la historia 5", "el n.º 2 para el sitio"), regenerar docs/, o cambiar una ilustración de una historia ya publicada. Para escribir un guion nuevo usa chispas-historia; para retratos y poses sueltas, chispas-arte.
 ---
 
 # Publicar una historia de Chispas
@@ -22,7 +22,7 @@ Un guion (`chispas/historias/NN-titulo.md`) ya dice todo lo que pasa. Publicarlo
 ## El flujo
 
 ```bash
-chispas() { node chispas/herramientas/chispas.mjs "$@"; }
+chispas() { CHISPAS_PINTOR=openrouter node chispas/herramientas/chispas.mjs "$@"; }   # con el pintor de la nube
 
 chispas validar 3            # el guion tiene que estar válido antes de empezar
 chispas guion 3              # el guion como JSON, para leerlo viñeta por viñeta
@@ -35,9 +35,12 @@ chispas publicar 3 --solo p6.v6,final --rehacer    # repinta solo esas
 chispas sitio                # reescribe docs/ sin pintar (tras cambiar estilos, textos o un alma)
 ```
 
+- **Chispas se pinta con Seedream 5.0 Pro, por OpenRouter**: `CHISPAS_PINTOR=openrouter` delante de `publicar` (el atajo de arriba ya lo pone). Sin esa variable pinta el modelo local, FLUX.2 klein, y la historia saldría con otro trazo. La skill `chispas-arte` explica los dos pintores y qué hacer si la llave o el crédito fallan.
+- **Cada imagen se cobra**: unos US$ 0,05 (US$ 0,045 con una referencia o sin ninguna, más US$ 0,003 por cada referencia a partir de la segunda), también las que se descartan. Una historia de doce imágenes cuesta entre US$ 0,60 y US$ 1,20 según cuánto se repinte.
+- **En la nube, repintar da otra imagen** aunque el plan no cambie. No hay vuelta atrás: antes de un `--rehacer`, copie fuera del repositorio la imagen que va a perder, por si la nueva sale peor.
 - `publicar` no repinta lo que ya existe: se puede interrumpir y volver a correr.
-- Una ilustración tarda entre 50 segundos y 2 minutos. Una historia entera (12 imágenes más repintados), de 20 a 40 minutos.
-- **Un solo pintor a la vez.** Nunca corra dos `publicar` o `ilustrar` juntos, ni con `arte` o `storyboard`: comparten la GPU.
+- Una ilustración tarda entre 1 y 2 minutos. Una historia entera (12 imágenes más repintados), de 20 a 40 minutos.
+- **Un solo pintor a la vez.** Nunca corra dos `publicar` o `ilustrar` juntos; con el pintor local, tampoco con `arte` o `storyboard`, que comparten la GPU.
 - Corra los comandos largos en segundo plano y espere el aviso; no los sondee.
 
 ## Qué se pinta
@@ -123,12 +126,16 @@ En una viñeta **sin** ilustración, la página muestra la descripción del guio
 Cuando una falla, en este orden:
 
 1. Reescriba la `accion` o el `lugar` (más cuerpo, más posición, el lugar repetido) y repinte con `--solo … --rehacer`.
-2. Suba `variante` (1, 2, 3…) en el plan y repinte. La variante que quede buena se deja anotada.
+2. Repinte sin cambiar nada (en la nube cada tirada es distinta) o suba `variante` (1, 2, 3…) en el plan. La variante que quede buena se deja anotada.
 3. Quite un personaje de la escena o escoja otra viñeta de la página.
 
 Un defecto chico (unas pecas de más, un tono de piel apenas distinto entre dos viñetas) no vale un intento: anótelo y siga. Uno que cambia quién es quién o cuántos son (dos chanchos, la mancha en el perro, un personaje que falta), sí.
 
 Después de tres intentos sin lograrlo, deje la mejor, y **dígalo** en su informe: qué viñeta, qué falla.
+
+Cada imagen pedida a la nube queda en `chispas/arte/registro-pintor.jsonl`. A la línea de una imagen descartada agréguele un campo `nota` que diga por qué; el informe da además cuánto costó la historia (la suma de `costo_usd` de sus líneas).
+
+Si el servicio **rechaza** un pedido (`RECHAZADA`), no busque cómo esquivar su filtro: reescriba la acción con palabras llanas una vez y, si sigue rechazada, pinte otra viñeta de esa página y dígalo.
 
 ## La página
 
@@ -153,6 +160,7 @@ El estilo es el tema **Luma** de la guía de diseño, en modo oscuro por defecto
 
 - **«no tiene plan de ilustraciones»**: `chispas plan N`.
 - **«Faltan los retratos canónicos de…»**: `chispas ilustrar ID` (skill `chispas-arte`), mirar el retrato, y volver.
-- **`[METAL] Command buffer execution failed`**: el pintor reintenta solo. Si insiste, hay otro proceso en la GPU.
+- **«OpenRouter no aceptó la llave» o «No hay crédito suficiente»**: pare y avísele a la persona. No reintente ni cambie de pintor a mitad de la historia.
+- **`[METAL] Command buffer execution failed`** (pintor local): el pintor reintenta solo. Si insiste, hay otro proceso en la GPU.
 - **«todavía no se publica: faltan por pintar…»**: alguna ilustración del plan no existe; corra `publicar N` otra vez.
 - **La página no cambia**: `chispas sitio` la reescribe; las imágenes web solo se rehacen si el original es más nuevo.

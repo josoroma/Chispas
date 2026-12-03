@@ -1,0 +1,145 @@
+{
+  "historia": 3,
+  "ilustraciones": [
+    {
+      "en": "portada",
+      "personajes": [
+        "ISA",
+        "NAMU"
+      ],
+      "accion": "In a clearing in the rainforest stands one small cacao tree, with big yellow and red cacao pods growing straight out of its trunk. On the left side of the trunk stands {ISA}, seen full figure, with her head tilted back and her mouth open in wonder, stretching one arm up to touch a yellow pod with her fingertips. On the right side of the trunk stands {NAMU}, seen full figure, calm, with his arms crossed over his chest and a small proud smile, watching her. The tree is small, hardly taller than the children, and the top quarter of the picture is only calm morning sky and a few leaves",
+      "lugar": "a clearing in the rainforest of the Talamanca mountains of Costa Rica: a grove of cacao trees with yellow and red pods growing from their trunks, bare earth underfoot, a wooden house with a palm-thatch roof far behind, green mountains",
+      "luz": "bright morning, soft golden light",
+      "alt": "Isa y Namú, de pie junto a un árbol de cacao cargado de mazorcas amarillas y rojas. Isa estira la mano para tocar una; Namú la mira con los brazos cruzados."
+    },
+    {
+      "en": "p1.v4",
+      "personajes": [
+        "ISA",
+        "CINCO",
+        "ELENA"
+      ],
+      "accion": "On a muddy path that climbs beside a wide green river, {ISA} walks hugging against her chest with both arms one big brown paper bag, with the tips of three baguettes sticking out of the top of the bag. Close behind her heels trots {CINCO}, with his snout lifted high toward the bag, sniffing the bread with his eyes half closed. A few steps ahead of them on the path walks {ELENA}, looking back over her shoulder with a smile",
+      "lugar": "SENDERO_RIO",
+      "luz": "morning, green light filtering through the leaves",
+      "alt": "En el sendero del río, Isa abraza la bolsa del pan. Cinco la sigue con el hocico levantado, hipnotizado. Elena los acompaña, sonriendo."
+    },
+    {
+      "en": "p2.v2",
+      "personajes": [
+        "DON_SABINO"
+      ],
+      "accion": "{DON_SABINO} stands beside a long wooden drying tray full of brown cacao seeds, pushing a long wooden rake through the seeds with both of his big hands and looking down at his work with a calm smile. More long wooden trays full of cacao seeds stretch behind him in the sun",
+      "lugar": "RIO_ARRIBA_SECADERO",
+      "luz": "late morning, bright sun",
+      "alt": "En el secadero, Don Sabino mueve con un rastrillo de palo las semillas de cacao, que se secan al sol en bandejas largas de madera."
+    },
+    {
+      "en": "p3.v6",
+      "personajes": [
+        "RUBY",
+        "ISA"
+      ],
+      "accion": "In the foreground, {RUBY} stands in the open wooden porch of a house, under a row of round carved gourd bowls that hang on strings from the roof beam, each gourd carved with the figure of an animal. She pulls the yellow pencil out from behind her ear with one hand and holds her spiral notebook in her other hand, watching with one eyebrow raised and a knowing half smile; she carries no backpack and wears flat open sandals. Far away on the other side of the clearing, small in the distance, {ISA} runs off at full speed, seen from behind, with her ponytail flying",
+      "lugar": "the open wooden porch of a house in a rainforest clearing in the Talamanca mountains of Costa Rica: wooden posts, a palm-thatch roof, a low wooden bench, bare earth in front, cacao trees and other small wooden houses around",
+      "luz": "midday, bright sun and cool shade under the porch roof",
+      "alt": "En el corredor de la vecina, bajo una fila de jícaras labradas, Ruby saca el lápiz de la oreja. A lo lejos, Isa ya va corriendo."
+    },
+    {
+      "en": "p4.v5",
+      "personajes": [
+        "ISA",
+        "CINCO"
+      ],
+      "accion": "{ISA} stands in the bare-earth yard with her hair messy and loose strands sticking out, holding up one empty open hand in front of her face, palm up and fingers spread, and staring at it with her mouth open in shock; with her other hand she grips the strap of the backpack on her back. Behind her, on the ground, sits {CINCO}, chewing with his cheeks bulging full, as round as two balls, breadcrumbs all over his snout and on the ground around him, looking away to one side with innocent eyes",
+      "lugar": "RIO_ARRIBA_PATIO",
+      "luz": "midday, bright sun",
+      "alt": "Isa, despeinada, se queda con la mano vacía en el aire. A su lado, Cinco mastica con boronas en el hocico y se hace el desentendido."
+    },
+    {
+      "en": "p5.v3",
+      "personajes": [],
+      "extras": true,
+      "accion": "An old engraving of a market day in a small colonial town in Costa Rica, more than three hundred years ago, drawn with fine brown ink lines and cross-hatching and tinted with pale washes of color, like a print in an old history book. In the middle of the picture, at a wooden stall piled with folded cloth, a woman with warm brown skin and a long dark braid, in a white blouse, a long full skirt and a shawl, holds a folded length of cloth under one arm and with her other hand counts small dark cacao seeds, one by one, into the open palm of the cloth seller. The seller is a man with warm brown skin, a wide-brimmed straw hat, a plain white shirt and rolled-up trousers, who stands behind the stall holding out his open hand. Behind them, two or three townspeople carry baskets and clay jars across the plaza. Everyone is drawn with dignity and natural proportions",
+      "lugar": "the dirt plaza of a small Spanish colonial town in the Central Valley of Costa Rica around the year 1700: low whitewashed adobe houses with red clay-tile roofs, wooden market stalls with cloth awnings, green mountains behind",
+      "luz": "soft daylight, sepia tones like aged paper",
+      "alt": "Un grabado antiguo: un mercado de la Costa Rica colonial. Una mujer compra tela y le cuenta semillas de cacao, una por una, en la mano al vendedor."
+    },
+    {
+      "en": "p6.v5",
+      "personajes": [
+        "CINCO"
+      ],
+      "accion": "{CINCO} stands on the bare earth beside a puddle of mud and sneezes with his whole body: his eyes shut tight, his mouth wide open, his ears flapping back and his four legs braced apart. The sneeze blows up a big cloud of dust in front of his snout, and a few empty brown cacao husks tumble away on the ground",
+      "lugar": "RIO_ARRIBA_SECADERO",
+      "luz": "early afternoon, bright sun",
+      "alt": "Cinco estornuda con todo el cuerpo, los ojos apretados y las orejas hacia atrás. Levanta una nube de polvo y salen rodando unas cáscaras de cacao."
+    },
+    {
+      "en": "p7.v5",
+      "personajes": [
+        "ISA",
+        "PATACON"
+      ],
+      "accion": "In the middle of the bare-earth yard, {ISA} loses her balance, hopping on one foot with both arms thrown up in the air and her mouth open in a shout. A wide green banana leaf and dozens of small dark brown cacao seeds fly up in the air above her hands. Low to the ground, {PATACON} races at full speed right past her legs, his body stretched out in a gallop, his ears flat back, his eyes wide with fright and his tail between his legs",
+      "lugar": "RIO_ARRIBA_PATIO",
+      "luz": "afternoon sun",
+      "alt": "Patacón, con los ojos desorbitados, pasa como un rayo junto a las piernas de Isa. Ella pierde el equilibrio, y la hoja de plátano y las semillas vuelan por el aire."
+    },
+    {
+      "en": "p8.v2",
+      "personajes": [
+        "NAMU",
+        "ISA",
+        "PATACON"
+      ],
+      "accion": "{ISA} kneels on the bare earth, holding out with both hands a wide green banana leaf heaped with small dark brown cacao seeds, and looks up with surprise. Standing in front of her, {NAMU} drops three more cacao seeds from his fingers onto the leaf, with a calm, gentle face, his other hand resting on the small woven bag at his hip; he carries nothing on his back. Right behind the boy, {PATACON} crouches low on the ground, pressed against the back of the boy's black boots, with only his head peeking out between the boy's legs, his ears flat, his eyes wide and his tail tucked under his body, trembling",
+      "lugar": "RIO_ARRIBA_PATIO",
+      "luz": "afternoon sun",
+      "alt": "Namú pone tres de sus semillas en la hoja de plátano que Isa sostiene de rodillas. Patacón, pegado a las piernas de Namú, todavía tiembla."
+    },
+    {
+      "en": "p9.v3",
+      "personajes": [
+        "ISA",
+        "CINCO",
+        "PATACON"
+      ],
+      "accion": "In the cacao drying yard, {ISA} stands holding up one small round carved gourd bowl in one raised hand, like a trophy, and punching her other fist high into the air, with her eyes wide and shining and her mouth wide open in a shout of joy. Right above her head bursts one big golden four-pointed spark with bright rays. On the ground on one side of her sits {CINCO}, looking up at her. On the ground on the other side of her sits {PATACON}, with plain golden fur, looking up at her too with his head tilted",
+      "lugar": "RIO_ARRIBA_SECADERO",
+      "luz": "afternoon, warm light",
+      "alt": "¡¡Chispa!! Isa levanta su jícara y el puño: una chispa dorada le estalla sobre la cabeza. A un lado la mira Cinco; al otro, Patacón."
+    },
+    {
+      "en": "p10.v3",
+      "personajes": [
+        "RUBY",
+        "DONA_NATI"
+      ],
+      "accion": "Inside the open kitchen, two figures face each other, both seen from the side, in profile. On the left, {RUBY} holds out one open hand, palm up, heaped with small dark brown cacao seeds, looking up with a sure, hopeful smile, and keeps her spiral notebook tucked under her other arm. On the right, {DONA_NATI} bends a little toward the girl, holding with both hands one round tablet of dark chocolate wrapped in a green banana leaf, with a warm approving smile. Her grey hair is gathered into ONE single long braid that hangs down over the shoulder nearest to us (one braid, not two braids). Behind them, steam rises from a clay pot on the hearth",
+      "lugar": "RIO_ARRIBA_COCINA",
+      "luz": "afternoon daylight",
+      "alt": "En la cocina, Ruby abre la mano frente a Doña Nati: sus veinte semillas, intactas. Doña Nati sonríe, con una tableta de chocolate envuelta en hoja."
+    },
+    {
+      "en": "final",
+      "personajes": [
+        "ELENA",
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "On the muddy path beside the river, {ELENA} stretches one arm straight out toward {ISA}, offering her a mobile phone held in that hand, with her other hand on her hip and a very serious face; she carries nothing on her back, only the binoculars around her neck. {ISA} stands facing her, staring at the phone with wide eyes and a nervous grin, with both hands raised and open in front of her chest, not yet taking it. A step behind them stands {RUBY}, with her eyes closed and one hand slapped flat on her own forehead, hugging her spiral notebook against her chest with her other arm; she carries no backpack and wears flat open sandals",
+      "lugar": "SENDERO_RIO",
+      "luz": "late afternoon, warm golden light and long shadows",
+      "alt": "En el sendero, con el sol de la tarde, Elena le alarga el teléfono a Isa, muy seria. Isa lo mira con una sonrisa nerviosa y Ruby se lleva la mano a la frente."
+    }
+  ],
+  "acotaciones": {
+    "1.1": "Un sendero de barro sube junto a un río verde, entre árboles gigantes. En fila: Elena adelante, con binoculares al cuello; Ruby; Isa, con una bolsa de papel de la que asoman baguettes; y Cinco, trotando al final.",
+    "2.1": "Río Arriba: un claro en la selva, casas de madera con techo de palma y de zinc, gallinas sueltas y cacaotales con mazorcas amarillas y rojas pegadas a los troncos.",
+    "3.4": "Isa se voltea los bolsillos del short. Se acuerda de sus tres frascos, allá lejos, en el estante de Miss Hazel.",
+    "6.4": "Isa mira el suelo: cáscaras vacías de cacao y un charco de barro. Se imagina una cáscara rellena de barro, igualita a una semilla.",
+    "7.4": "Arriba, en las ramas, una tropa de congos. Todo vibra.",
+    "10.5": "Elena le pasa el teléfono a Isa, muy seria. Ruby, con la mano en la frente. Namú ya se devuelve, cuesta arriba."
+  }
+}

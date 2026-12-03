@@ -1,18 +1,24 @@
-// Ilustración con un modelo de imágenes local (FLUX.2 klein 4B sobre mflux/MLX).
-// El taller 3D pone la identidad (render de referencia); el modelo la vuelve a dibujar en estilo de libro de cuentos.
-// La semilla sale del nombre: el mismo personaje, con el mismo prompt, da siempre la misma ilustración.
+// Ilustración con un modelo de imágenes. Hay dos pintores y se escoge con CHISPAS_PINTOR:
+//   local       FLUX.2 klein 4B sobre mflux/MLX, en esta Mac (ia/pinta.py). Es el valor por defecto.
+//   openrouter  Seedream 5.0 Pro en la nube, por OpenRouter (ia/pinta_openrouter.mjs). Cuesta por imagen.
+// Los dos reciben los mismos trabajos y dejan los mismos archivos, con las mismas medidas.
+// La semilla sale del nombre: el mismo personaje, con el mismo prompt, pide siempre la misma tirada.
 import { writeFileSync, existsSync, mkdtempSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { homedir, tmpdir } from 'node:os';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { azar } from './base.mjs';
-import { ESTILOS, RETRATOS, VARIANTE_CANONICA, RETOQUES, LUGARES, SENAS, MOTES } from '../estilos.mjs';
+import { ESTILOS, RETRATOS, POSES_CANONICAS, VARIANTE_CANONICA, RETOQUES, LUGARES, SENAS, MOTES } from '../estilos.mjs';
 import { ELENCO } from '../elenco.mjs';
+import { pintaNube, listoParaPintarNube, MODELO_NUBE } from '../ia/pinta_openrouter.mjs';
 
 const TALLER = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const MODELO_IA = process.env.CHISPAS_MODELO_IA || join(homedir(), 'Models', 'FLUX.2-klein-4B');
 const PYTHON = join(TALLER, '.venv', 'bin', 'python');
+// Qué pintor se usa: 'local' u 'openrouter'.
+export const PINTOR = (process.env.CHISPAS_PINTOR || 'local').toLowerCase();
+export const NOMBRE_PINTOR = PINTOR === 'openrouter' ? `${MODELO_NUBE.split('/').pop()} (OpenRouter)` : `${MODELO_IA.split('/').pop()} (local)`;
 
 // Semilla de difusión a partir de un nombre (entero de 31 bits). variante cambia la tirada sin cambiar el nombre.
 export const semillaDe = (nombre, variante = 0) => (azar(`${nombre}/ilustracion/${variante}`).semilla % 2147483647);
@@ -45,7 +51,7 @@ export function promptSoloTexto(id, estilo = 'acuarela', accion = '') {
   return [
     e.prompt,
     `Full-body illustration of ${RETRATOS[id]}.`,
-    accion ? `${accion[0].toUpperCase()}${accion.slice(1)}.` : 'Standing relaxed, looking at the viewer with a gentle smile.',
+    accion ? `${accion[0].toUpperCase()}${accion.slice(1)}.` : POSES_CANONICAS[id] || 'Standing relaxed, looking at the viewer with a gentle smile.',
     animal ? 'Natural animal anatomy, drawn with affection and personality.' : 'Natural children\'s-book proportions, soft hand-drawn features, an expressive face.',
     e.paleta,
     e.fondo,
@@ -54,6 +60,8 @@ export function promptSoloTexto(id, estilo = 'acuarela', accion = '') {
 }
 
 export function listoParaPintar() {
+  if (PINTOR === 'openrouter') return listoParaPintarNube();
+  if (PINTOR !== 'local') return [`CHISPAS_PINTOR debe ser «local» u «openrouter» (es «${PINTOR}»).`];
   const faltas = [];
   if (!existsSync(PYTHON)) faltas.push('Falta el entorno de mflux: en chispas/herramientas, «uv venv .venv --python 3.12 && uv pip install --python .venv/bin/python mflux».');
   if (!existsSync(join(MODELO_IA, 'transformer', 'diffusion_pytorch_model.safetensors'))) faltas.push(`Faltan los pesos de FLUX.2 klein 4B en ${MODELO_IA} (o defina CHISPAS_MODELO_IA).`);
@@ -64,6 +72,7 @@ export function listoParaPintar() {
 export function pinta(trabajos, o = {}) {
   const faltas = listoParaPintar();
   if (faltas.length) return Promise.reject(new Error(faltas.join('\n')));
+  if (PINTOR === 'openrouter') return pintaNube(trabajos, o);
   const archivo = join(mkdtempSync(join(tmpdir(), 'chispas-ia-')), 'trabajos.json');
   writeFileSync(archivo, JSON.stringify({ modelo: MODELO_IA, trabajos }));
   return new Promise((ok, falla) => {

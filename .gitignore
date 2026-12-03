@@ -6,3 +6,5 @@ __pycache__/
 # Del sistema y ajustes locales de Claude Code.
 .DS_Store
 .claude/settings.local.json
+.env
+.env.*

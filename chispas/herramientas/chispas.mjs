@@ -5,7 +5,7 @@ import { readFileSync, existsSync, statSync, readdirSync } from 'node:fs';
 import { join, resolve, relative, basename } from 'node:path';
 import { ELENCO, PRINCIPALES, APOYO } from './elenco.mjs';
 import { planFigura, planTarjeta, planTarjetaIlustrada, planReferencia, planReferenciaGrupo, planHoja, planGrupo, planElenco, planElencoIlustrado, planLogo, planChispa } from './lib/laminas.mjs';
-import { pinta, trabajoPersonaje, trabajoGrupo, trabajoRetoque, listoParaPintar, MODELO_IA } from './lib/ilustrar.mjs';
+import { pinta, trabajoPersonaje, trabajoGrupo, trabajoRetoque, listoParaPintar, PINTOR, NOMBRE_PINTOR } from './lib/ilustrar.mjs';
 import { extra, EXTRAS_FIJOS } from './lib/extras.mjs';
 import { planEscena, planPagina } from './lib/escena.mjs';
 import { RAIZ, leeGuion, validaTodo, validaGuion, contexto, nuevaHistoria, listaHistorias } from './lib/guion.mjs';
@@ -77,7 +77,8 @@ const AYUDA = `Taller de Chispas
   storyboard N [--pagina P] [--salida carpeta]
   catalogo                          IDs, poses, expresiones, fondos, objetos y extras fijos
 
-  ILUSTRACIÓN DE LIBRO DE CUENTOS (FLUX.2 klein 4B local, sobre mflux; la semilla sale del nombre)
+  ILUSTRACIÓN DE LIBRO DE CUENTOS (la semilla sale del nombre)
+  Pintor: CHISPAS_PINTOR=local (FLUX.2 klein 4B en esta Mac; por defecto) u openrouter (Seedream 5.0 Pro; cuesta por imagen y pide OPENROUTER_API_KEY en .env)
   ilustrar ID [ID…]|grupo|todos [--accion "running, laughing"] [--lugar "on the beach at sunset"] [--variante N] [--rehacer] [--estilo acuarela|tinta|retro]\n           [--referencia auto|ninguna|ilustracion|3d] [--semilla N] [--salida ruta.png]
   prompt ID|grupo [--estilo acuarela|tinta|retro|storybook] [--accion "waving hello"]
   prompts [--estilo E]              Escribe chispas/arte/prompts/<estilo>.md con el prompt de cada personaje
@@ -161,7 +162,7 @@ async function principal() {
       break;
     }
     case 'ilustrar': {
-      // Ilustración de libro de cuentos con FLUX.2 klein 4B local. La semilla sale del nombre.
+      // Ilustración de libro de cuentos con el pintor que diga CHISPAS_PINTOR (local u openrouter). La semilla sale del nombre.
       const faltas = listoParaPintar();
       if (faltas.length) throw new Error(faltas.join('\n'));
       const quienes = o._.map((x) => x.toUpperCase());
@@ -185,8 +186,9 @@ async function principal() {
         else throw new Error(`No conozco a «${q}». Válidos: ${Object.keys(ELENCO).join(', ')}, grupo, todos.`);
       }
       // Los retratos canónicos que se pinten ahora reciben después su retoque, si lo tienen.
-      const retoques = t.filter((x) => (x.modo === 'ninguna' || (x.id === 'GRUPO' && !variante)) && !accion && estilo === 'acuarela' && (x.rehacer || !existsSync(x.salida))).map((x) => trabajoRetoque(x.id, x)).filter(Boolean);
-      console.log(`Pintando ${t.length} ilustración(es) con ${MODELO_IA.split('/').pop()}…`);
+      // Los retoques corrigen manías de FLUX.2 klein (orejas, cola, tonos de piel del grupo): solo van con el pintor local.
+      const retoques = PINTOR !== 'local' ? [] : t.filter((x) => (x.modo === 'ninguna' || (x.id === 'GRUPO' && !variante)) && !accion && estilo === 'acuarela' && (x.rehacer || !existsSync(x.salida))).map((x) => trabajoRetoque(x.id, x)).filter(Boolean);
+      console.log(`Pintando ${t.length} ilustración(es) con ${NOMBRE_PINTOR}…`);
       await pinta(t);
       if (retoques.length) {
         console.log(`Retocando ${retoques.length} retrato(s): ${retoques.map((x) => x.id).join(', ')}…`);
@@ -265,7 +267,7 @@ async function principal() {
         const t = trabajosDePintura(g, plan, { solo, rehacer: !!o.rehacer });
         const porPintar = t.filter((x) => x.rehacer || !existsSync(x.salida));
         if (porPintar.length) {
-          console.log(`Pintando ${porPintar.length} ilustración(es) del n.º ${g.numero} con ${MODELO_IA.split('/').pop()}…`);
+          console.log(`Pintando ${porPintar.length} ilustración(es) del n.º ${g.numero} con ${NOMBRE_PINTOR}…`);
           await pinta(porPintar);
         } else console.log('Todas las ilustraciones del plan ya están pintadas.');
       }
