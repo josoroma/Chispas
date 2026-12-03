@@ -73,6 +73,10 @@ export const LUGARES = {
   LA_PANGA_NOCHE: 'the mouth of a small creek on a Caribbean beach at nightfall: an old turquoise wooden rowboat stranded on the sand under a sea-almond tree; fireflies glowing at the edge of the rainforest on one side, the sea sparkling with the last light on the other',
   LA_PANGA_DIA: 'the mouth of a small creek on a Caribbean beach, by day: an old turquoise wooden rowboat with peeling paint, no mast and no sail, lying stranded on the pale sand under a big sea-almond tree; rainforest on one side, calm turquoise sea on the other',
   FERIA: 'a Saturday farmers\' market in a village square by the sea: colorful awnings, bunting, wooden stalls with tropical fruit, bread and cacao',
+  // La plaza en un día cualquiera, sin feria (n.º 6). Sin gente ni carritos: el carrito de los copos se nombra en la acción.
+  PLAZA: 'the small sandy square of a tiny Caribbean fishing village in Costa Rica, by the sea: loose pale sand underfoot, one enormous sea-almond tree in the middle of the square, small wooden houses on stilts painted in bright colors along one side, coconut palms, the turquoise sea behind',
+  // El corredor de la casa de Miss Hazel, de día (n.º 6). De noche va en texto libre, como en la final del n.º 5.
+  CORREDOR_MISS_HAZEL: 'the wooden front porch of a small Caribbean house on stilts painted yellow and green: a plank floor, a wooden porch railing, potted plants, the sand street and coconut palms beyond the railing',
   COCINA_MISS_HAZEL: 'a Caribbean wooden kitchen painted yellow and green: a high shelf with glass jars, a wood stove, a window with lace curtains, coconut bread on the table',
   RIO_ARRIBA: 'a Bribri home up in the mountains of Talamanca: a clearing in the rainforest, a thatched conical house, cacao trees with yellow and red pods growing from the trunks, a river below',
   SENDERO_RIO: 'a muddy footpath that climbs through the rainforest along the bank of a wide green river in the Talamanca mountains of Costa Rica: giant trees with buttress roots, hanging vines, ferns and heliconias, round river stones, the forest closing in on both sides of the path',

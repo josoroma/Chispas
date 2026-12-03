@@ -1,0 +1,149 @@
+{
+  "historia": 6,
+  "ilustraciones": [
+    {
+      "en": "portada",
+      "personajes": [
+        "MISS_HAZEL",
+        "RUBY"
+      ],
+      "accion": "On the sand street of the village, two figures stand side by side, shoulder to shoulder, both seen full figure from head to feet and facing the viewer. On the left stands {MISS_HAZEL}, an elderly woman with her skin the same dark brown as in her reference image, hugging one big glass jar full of golden coins against her chest with both arms, her chin up, with a calm, proud smile. On the right stands {RUBY}, a twelve-year-old whose head reaches the grandmother's shoulder, her two afro puffs both in view: with one hand she reaches up to pinch the yellow pencil tucked behind her ear, with her other arm she presses her closed spiral notebook against her hip, and she looks up sideways at the jar with a clever half smile. Behind them, small and low in the distance, stands one little wooden house on stilts painted yellow and green. The top quarter of the picture is only calm blue sky and a few palm fronds. The scene fills the whole frame, edge to edge",
+      "lugar": "CALLE",
+      "luz": "morning, bright sun and soft golden light",
+      "alt": "Miss Hazel, de pie en la calle de arena, abraza un frasco grande lleno de monedas. A su lado, Ruby, con la libreta contra la cadera, se toca el lápiz de la oreja y mira el frasco de reojo. Atrás, la casa amarilla y verde."
+    },
+    {
+      "en": "p1.v2",
+      "personajes": [
+        "MISS_HAZEL"
+      ],
+      "extras": true,
+      "accion": "Night on the front porch of a small wooden house, in the warm yellow light that pours out of the open front door. At the right, in front of the door, stands {MISS_HAZEL}, an elderly woman with her skin the same dark brown as in her reference image, with her two hands planted on her hips, her head tilted and one eyebrow raised, looking down with a curious half smile. In front of her, at the left, stands a small village girl of about seven who is not from the reference images: brown skin, two long black braids tied with red ribbons, and a red dress. The little girl hugs one glass jar of coins against her chest with both arms and looks straight up at the grandmother with a serious, hopeful face; the top of her head reaches the grandmother's waist. Behind the little girl, two more village kids wait in line along the porch, each one different: a boy in a white undershirt who hugs one tin can, and a taller girl with short curly hair and an orange dress who holds one bulging cloth sock. The scene fills the whole frame, edge to edge",
+      "lugar": "the wooden front porch of a small Caribbean house on stilts painted yellow and green, at night: a plank floor, a porch railing, potted plants, coconut palms and a starry sky behind",
+      "luz": "night, warm yellow light from the open door and a dark blue starry sky",
+      "alt": "De noche, en el corredor, Miss Hazel, con las manos en la cintura, mira a la primera de la fila: una niña de trenzas que abraza un frasco de monedas. Detrás esperan un niño con una lata y una muchacha con una media."
+    },
+    {
+      "en": "p2.v1",
+      "personajes": [
+        "NAMU",
+        "ISA",
+        "PATACON"
+      ],
+      "accion": "Inside the wooden kitchen, in front of the yellow plank wall. At the left, {NAMU} stands on tiptoe on the floor with both arms stretched straight up above his head, pressing one end of one long bare wooden plank flat against the wall, high up, almost touching the ceiling, his head tilted back to watch it. At the right, {ISA} stands on top of one low wooden stool at the other end of the plank: with one hand she steadies the plank against the wall and with her other hand she swings one hammer, the tip of her tongue poking out in concentration. On the floor between the two of them sits {PATACON}, looking up at the plank, one ear standing up and his other ear folded over, holding gently in his mouth one small cardboard box of nails. The dog is of medium-small size: sitting, his head is only as high as the boy's knee. The scene fills the whole frame, edge to edge",
+      "lugar": "inside a Caribbean wooden kitchen painted yellow and green: a wood stove, a window with lace curtains, a wooden table, a tall wooden cupboard",
+      "luz": "afternoon, warm light coming in through the window",
+      "alt": "En la cocina, Namú, de puntillas, levanta con los dos brazos una punta de una tabla larga, que casi toca el techo. Isa, subida en un banco, sostiene la otra punta y alza el martillo. Entre los dos, Patacón sostiene la cajita de clavos con el hocico."
+    },
+    {
+      "en": "p3.v2",
+      "personajes": [
+        "DON_TONO"
+      ],
+      "accion": "In the middle of the sandy village square, one wooden two-wheeled shaved-ice pushcart painted red and white, with a small striped awning, has broken down and leans hard to one side: one of its wheels has come off and lies flat on the sand, and one big block of clear ice has slid off the tilted cart and rests on the sand. One small bronze bell hangs from the post of the awning. Right beside the fallen wheel crouches {DON_TONO}, squatting low on his heels, with one hand resting on the fallen wheel and his other hand pushing his straw hat back on his head, staring at the broken axle with a worried frown under his white moustache, his white apron wet. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAZA",
+      "luz": "midday, bright sun",
+      "alt": "En la plaza, el carrito de los copos, vencido de un lado: la rueda en el suelo y el bloque de hielo resbalado en la arena. Don Toño, en cuclillas junto a la rueda, se echa el sombrero para atrás, preocupado."
+    },
+    {
+      "en": "p4.v4",
+      "personajes": [
+        "CINCO",
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "Inside the wooden kitchen. High on the yellow plank wall, almost at the ceiling, runs one long wooden shelf crowded from end to end with glass jars of coins, tin cans and one knotted cloth sock; all the jars shake and tilt against each other, with small motion lines around them. At the left side, right under the shelf, {ISA} stands on top of one low wooden stool with both of her arms still flung wide open, and turns her head down toward the floor with startled round eyes. On the floor right beside that low stool stands {CINCO}, a tiny piglet no bigger than a house cat: the top of his back is lower than the seat of the low stool. He is seen from the side, his snout pointing toward the LEFT edge of the picture, and he sneezes with his whole body: his eyes shut tight, his mouth wide open, his ears blown back and his curly tail stretched out straight. At the right, on the floor, stands {RUBY}, her two afro puffs both in view, hugging her closed spiral notebook against her chest with both arms and looking down at the tiny piglet near her sandals with one eyebrow raised; his back does not reach her knee. The scene fills the whole frame, edge to edge",
+      "lugar": "inside a Caribbean wooden kitchen painted yellow and green: a wood stove, a window with lace curtains, a wooden table, a tall wooden cupboard",
+      "luz": "morning light through the window",
+      "alt": "¡Achís! En el piso de la cocina, Cinco estornuda con todo el cuerpo, y arriba, en el estante, todos los tarros tiemblan. Isa, subida en el banco con los brazos abiertos, voltea a verlo, asustada. Ruby lo mira con una ceja levantada."
+    },
+    {
+      "en": "p5.v4",
+      "personajes": [
+        "LUCHO",
+        "MISS_HAZEL",
+        "ISA"
+      ],
+      "accion": "Inside the wooden kitchen, at the big wooden table, seen from the front. In the middle, behind the table, stands {LUCHO}, holding his soccer ball under one arm; with the index finger of his other hand he slides golden coins one by one across the tabletop, counting them, his eyes down on the coins and his lips moving. On the table in front of him lies one empty glass jar on its side, next to one small heap of golden coins. At the left end of the table stands {MISS_HAZEL}, an elderly woman with her skin the same dark brown as in her reference image, with her two hands folded over her apron, watching him count with a calm, sure smile. At the right end of the table stands {ISA}, gripping the two straps of her backpack with both fists, staring at the coins with huge worried eyes and biting her lower lip. The boy and the girl are both twelve years old and the same height, their heads level with the grandmother's shoulder. The scene fills the whole frame, edge to edge",
+      "lugar": "inside a Caribbean wooden kitchen painted yellow and green: a wood stove, a window with lace curtains, a wooden table, a tall wooden cupboard",
+      "luz": "late morning light through the window",
+      "alt": "En la mesa de la cocina, Lucho, con la bola bajo el brazo, cuenta sus monedas una por una junto al frasco vacío. Miss Hazel lo mira contar, tranquila. Del otro lado, Isa aprieta las fajas del salveque y se muerde el labio."
+    },
+    {
+      "en": "p6.v2",
+      "personajes": [
+        "MISS_HAZEL",
+        "ISA"
+      ],
+      "accion": "Inside the wooden kitchen, in the quiet golden light of late afternoon, two figures sit facing each other, both seen from the side. At the left, {MISS_HAZEL}, an elderly woman with her skin the same dark brown as in her reference image, sits on one wooden chair, leaning a little forward with her two hands folded in her lap, speaking softly with a calm, serious, tender face. At the right, facing her, {ISA} sits on one low wooden stool, her shoulders slumped, her two hands gripping the front edge of the stool between her knees and her chin lowered, looking up at the grandmother from under her eyebrows, listening. On the floor beside the grandmother's chair rests one round wicker basket of sweet bread. High on the yellow wall behind them, almost at the ceiling, runs one long wooden shelf crowded with glass jars of coins and tin cans. The scene fills the whole frame, edge to edge",
+      "lugar": "inside a Caribbean wooden kitchen painted yellow and green: a wood stove, a window with lace curtains, a wooden table, a tall wooden cupboard",
+      "luz": "late afternoon, low golden light through the window and long soft shadows",
+      "alt": "En la cocina, Miss Hazel se sienta, con las manos en el regazo, y le habla a Isa sin levantar la voz. Isa la escucha desde el banco, con los hombros caídos. El canasto quedó en el piso; arriba, el estante lleno de tarros."
+    },
+    {
+      "en": "p7.v2",
+      "personajes": [
+        "ISA",
+        "CINCO"
+      ],
+      "accion": "On the plank floor of the wooden front porch of the house. At the left, {ISA} has stopped dead in the middle of a stride, up on the tips of her red boots, with one arm shot straight up and her index finger pointing at the sky; with her other arm she hugs one small closed red notebook against her chest, her eyes wide and shining, her mouth wide open in a shout of joy and her ponytail swinging. Right above her head bursts one big golden four-pointed spark with bright rays. On the plank floor at the right, just behind her heels, {CINCO} skids to a stop on his four legs, seen from the side, his snout pointing toward the LEFT edge of the picture and lifted up toward the spark, his eyes round with surprise, one ear standing up and his other ear folded over. The piglet is small, the size of a big cat: his back is only as high as her knee. The scene fills the whole frame, edge to edge",
+      "lugar": "CORREDOR_MISS_HAZEL",
+      "luz": "afternoon, bright sun outside and cool shade on the porch",
+      "alt": "¡¡Chispa!! En el corredor, Isa, a media zancada, apunta al cielo con un dedo y aprieta el cuaderno contra el pecho, y una chispa dorada le estalla sobre la cabeza. Detrás, Cinco la sigue al trote y mira hacia arriba."
+    },
+    {
+      "en": "p8.v5",
+      "personajes": [
+        "DON_TONO",
+        "RUBY",
+        "NAMU"
+      ],
+      "accion": "In the sandy village square, in the shade of the enormous sea-almond tree. In the middle, one wooden two-wheeled shaved-ice pushcart painted red and white, with a small striped awning, stands straight and level again: the wheel nearest the viewer is brand new, of pale fresh wood with a shiny metal rim. Beside that new wheel, at the right, {DON_TONO} kneels on one knee on the sand and tightens the nut at the hub of the wheel with one steel wrench held in both of his hands, squinting with care, with a small smile under his white moustache. At the left, two friends of the same height stand side by side and lean forward to watch the wrench from close: {RUBY}, hugging her closed spiral notebook against her chest with both arms, her two afro puffs both in view; and next to her {NAMU}, bending with his two hands on his own knees, calm and serious. Both are tall for their age, eleven and twelve years old: standing straight, their heads would reach the vendor's chest. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAZA",
+      "luz": "morning, bright sun and the cool shade of the big tree",
+      "alt": "En la plaza, bajo el almendro, don Toño, con una rodilla en la arena, aprieta la última tuerca de la rueda nueva del carrito. Ruby, abrazada a la libreta, y Namú, con las manos en las rodillas, se inclinan a mirar."
+    },
+    {
+      "en": "p9.v1",
+      "personajes": [
+        "ISA",
+        "RUBY"
+      ],
+      "accion": "On the wooden front porch of the house, under the edge of the zinc roof, in a heavy tropical downpour: beyond the porch railing the rain falls in thick grey sheets and pours off the edge of the roof, and the sand street and the palms are grey and blurred behind the water. Two girls of exactly the same height (the same age, their heads level) sit side by side on one wooden bench against the wall, seen from the front, watching the rain. At the left, {ISA} sits with her knees pulled up on the bench, one arm wrapped around her shins, biting the fingernails of her other hand, her eyebrows knotted with worry. At the right, {RUBY} sits upright with her feet on the floor, her two afro puffs both in view, her closed spiral notebook on her lap under her two folded hands, and she turns her head to look down calmly at one small bronze hand bell with a wooden handle, which stands alone on one small wooden table beside the bench. The scene fills the whole frame, edge to edge",
+      "lugar": "CORREDOR_MISS_HAZEL",
+      "luz": "a rainy grey afternoon, cool muted grey-blue light, everything wet",
+      "alt": "Bajo el alero, viendo caer el aguacero. Isa, con las rodillas recogidas en la banca, se come las uñas. A su lado, Ruby, con la libreta en el regazo, mira tranquila la campana de bronce, que sigue sobre la mesita."
+    },
+    {
+      "en": "p10.v4",
+      "personajes": [
+        "PATACON"
+      ],
+      "extras": true,
+      "accion": "On the pale sand of the beach at sunset. In the middle stands a tourist boy who is not from the reference images, seen full figure: about nine years old, tall and thin, with fair sunburnt skin, a wide floppy sun hat, a yellow t-shirt, blue swim shorts and sandals. He holds the end of one red leash in one raised fist and rests his other hand on his own chest, beaming with pride. At his feet, at the other end of the leash, sits {PATACON} on his haunches, wearing around his neck one brand-new bright red collar that the leash is clipped to. The dog is small next to the boy: sitting, the top of his head reaches only the boy's hip. The dog faces the viewer with his head tilted to one side, his mouth closed and his eyebrows raised, glancing up sideways at the boy, puzzled and unsure, one ear standing up and his other ear folded over. Far behind them, small in the distance under the palms, the boy's mother and father stand beside one white rental car. The scene fills the whole frame, edge to edge",
+      "lugar": "PLAYA",
+      "luz": "sunset, an orange and pink sky, warm golden light and long shadows",
+      "alt": "En la playa, al atardecer, Patacón, sentado y confundido, estrena un collar rojo. A su lado, un niño turista, de sombrero para el sol, sostiene en alto la correa, muy orgulloso. Al fondo, sus papás junto a un carro alquilado."
+    },
+    {
+      "en": "final",
+      "personajes": [
+        "NAMU"
+      ],
+      "extras": true,
+      "accion": "On the wooden front porch of the house at sunset. In the foreground at the left stands {NAMU}, seen from the side in profile, facing the right edge of the picture, perfectly still, with his two hands resting on the porch railing, gazing far away toward the beach with a serious, quiet face, the orange light of the sunset on his cheek. Beyond the railing, past the sand street and the palms, lie the pale beach and the calm sea. Far away at the right, tiny in the distance on the sand of the beach, sits one small golden dog beside one small boy in a wide sun hat, who holds one red leash. The scene fills the whole frame, edge to edge",
+      "lugar": "CORREDOR_MISS_HAZEL",
+      "luz": "sunset, an orange and pink sky, warm golden light and long shadows",
+      "alt": "Al atardecer, Namú, quieto en el corredor, con las manos en la baranda, mira hacia la playa. Allá lejos, chiquitos, un perro dorado sentado y un niño de sombrero que sostiene una correa roja."
+    }
+  ],
+  "acotaciones": {
+    "1.1": "La casa amarilla y verde de Miss Hazel, de noche, con la luz del corredor encendida. Una fila de niños baja las gradas y sigue por la calle; cada uno abraza un frasco, una lata o una media.",
+    "1.5": "La niña recibe un papelito. Se lee: «Tarro n.º 1 — ₡1 850».",
+    "3.5": "Isa mira el carrito roto. Luego mira, al fondo de la calle, la casa amarilla y verde. Piensa en el estante.",
+    "5.5": "Isa se lo imagina: Lucho sostiene un frasco medio vacío. Detrás, los veintidós niños de la fila, furiosos. Al fondo, el puesto de Miss Hazel sin un solo cliente.",
+    "6.3": "Un recuerdo, en sepia: un montón de gente frente a una puerta de madera cerrada.",
+    "8.6": "Sol, y fila en el carrito. Otra vez sol, y fila en el carrito. Después, aguacero: la plaza vacía y don Toño solo bajo el toldo.",
+    "10.5": "Namú, en el corredor, lo ve de lejos. No se mueve."
+  }
+}
