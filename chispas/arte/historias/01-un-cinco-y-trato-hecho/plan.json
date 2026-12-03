@@ -7,7 +7,7 @@
         "ISA",
         "CINCO"
       ],
-      "accion": "{ISA} stands in the middle of the sandy village street, laughing and looking at the viewer, proudly holding up one small silver coin between her thumb and finger. At her feet stands {CINCO}, looking up at the coin with his ears up. She is seen full figure, and the top quarter of the picture is only calm morning sky and palm fronds",
+      "accion": "{ISA} stands in the middle of the sandy village street, laughing and looking at the viewer, proudly holding up one small silver coin between her thumb and finger. At her feet stands {CINCO}, his snout pointing toward the LEFT edge of the picture, his head lifted to look up at the coin. She is seen full figure, and the top quarter of the picture is only calm morning sky and palm fronds",
       "lugar": "CALLE",
       "luz": "early morning, soft golden light",
       "alt": "Isa, en la calle de arena de Punta Candelilla, levanta un cinco entre los dedos. A sus pies, Cinco mira la moneda."
@@ -32,7 +32,7 @@
       ],
       "accion": "{DON_CHEPE} stands by the pig pen raising one finger, with a sly smile, making a deal. {ISA} looks up at him with her hands clasped together, pleading, eyes wide. {CINCO} pokes his head out between the wooden boards of the pen, looking at {ISA}",
       "lugar": "FINCA_DON_CHEPE",
-      "alt": "Don Chepe levanta un dedo: el trato es un cinco. Isa junta las manos y el chanchito espera a su lado, junto al corral."
+      "alt": "Don Chepe levanta un dedo: el trato es un cinco. Isa junta las manos y el chanchito la mira desde el corral, entre las tablas."
     },
     {
       "en": "p3.v5",
@@ -41,7 +41,7 @@
         "CINCO",
         "RUBY"
       ],
-      "accion": "{ISA} stands in front of the bakery holding {CINCO} in her arms. {CINCO} sneezes hard, with his eyes shut tight, his mouth wide open and his ears flapping, little droplets flying, and almost slips out of her arms. {ISA} leans back, startled, hugging him tighter. Right next to them stands {RUBY}, watching the piglet with one eyebrow raised",
+      "accion": "{ISA} stands in front of the bakery holding {CINCO} in her arms. {CINCO} sneezes hard toward the LEFT edge of the picture, with his eyes shut tight, his mouth wide open and his ears flapping, little droplets flying, and almost slips out of her arms. {ISA} leans back, startled, hugging him tighter. Right next to them stands {RUBY}, watching the piglet with one eyebrow raised",
       "lugar": "PANADERIA_AFUERA",
       "alt": "Frente a la panadería, el chanchito estornuda con todo el cuerpo en brazos de Isa. Ruby lo mira con la ceja levantada."
     },
@@ -72,7 +72,7 @@
         "NAMU",
         "CINCO"
       ],
-      "accion": "{ISA} and {NAMU} shake hands firmly in front of the wooden bench, looking each other in the eye, she grinning and he serious. On the ground between them {CINCO} sits calmly, wagging his curly tail",
+      "accion": "{ISA} and {NAMU} shake hands firmly in front of the wooden bench, looking each other in the eye, she grinning and he serious. On the ground between them {CINCO} sits calmly, his snout pointing toward the LEFT edge of the picture, wagging his curly tail",
       "lugar": "PARADA",
       "alt": "Isa y Namú se dan la mano: trato. Abajo, el chanchito mueve la colita, tranquilísimo."
     },
@@ -83,7 +83,7 @@
         "YANN",
         "NAMU"
       ],
-      "accion": "{RUBY} stands in the middle, proudly holding up her open spiral notebook with both hands to show her sums. On one side, behind the wooden counter, {YANN} leans in to read it, amazed. On the other side, {NAMU} watches calmly, holding a round chocolate tablet wrapped in a banana leaf",
+      "accion": "Seen from the side, across the wooden counter. On the left, behind the counter, stands {YANN}, leaning forward over it with both hands flat on the counter, eyes wide with amazement. On the right, in front of the counter, {RUBY} proudly holds her open spiral notebook up to him with both hands so he can read it; its pages are turned toward him, and the viewer sees only the notebook's cream cover with a few hand-drawn stars. Beside her, {NAMU} watches calmly, holding in both hands one round flat disc of dark chocolate wrapped in a green banana leaf",
       "lugar": "PANADERIA",
       "alt": "En la panadería, Ruby muestra las cuentas en su libreta. Yann se inclina a leerlas y Namú sostiene una tableta de chocolate."
     },
@@ -118,7 +118,7 @@
       ],
       "accion": "Close view of the inside of the old turquoise rowboat that rests on the sand. {CINCO} sits on the wooden bench in the middle of the boat, happily chewing the corner of a paper notebook. On one side of him {RUBY} kneels inside the boat and points at the chewed notebook with one open hand, eyebrows raised. On the other side {ISA} kneels inside the boat holding her own cheeks with both hands, worried. The legs of both girls are hidden inside the boat",
       "lugar": "LA_PANGA",
-      "alt": "En la Panga, Cinco se adueña del cuaderno de chispas, con un lápiz en el hocico. Ruby señala el cuaderno; Isa se agarra la cara.",
+      "alt": "En la Panga, Cinco mastica, feliz, una esquina del cuaderno de chispas. Ruby lo señala; Isa se agarra la cara.",
       "variante": 1
     },
     {
@@ -130,7 +130,7 @@
         "PATACON",
         "CINCO"
       ],
-      "accion": "Seen from behind, with their backs to the viewer: {NAMU}, {ISA} and {RUBY} sit side by side on the edge of the old turquoise rowboat, looking at the horizon. {PATACON} sits on the sand at one end and {CINCO} at the other end, also looking at the sea. Nobody looks at the viewer",
+      "accion": "Seen from behind, with their backs to the viewer: {NAMU}, {ISA} and {RUBY} sit side by side on the edge of the old turquoise rowboat, looking at the horizon. {PATACON} sits on the sand at the left end and {CINCO} at the right end, also looking at the sea. Nobody looks at the viewer",
       "lugar": "LA_PANGA_NOCHE",
       "alt": "Las Chispas, de espaldas en la Panga, miran las candelillas de la selva y el mar que chispea con la última luz."
     }
