@@ -18,7 +18,7 @@
         "ISA",
         "RUBY"
       ],
-      "accion": "{ISA} and {RUBY} walk side by side along the sandy village street. {ISA} proudly holds up an enormous shaved-ice cone, and her little coin purse hangs open and empty from her wrist. {RUBY} holds a small shaved-ice cone in one hand and drops a few coins into the pocket of her shorts with the other, looking at her friend with one eyebrow raised",
+      "accion": "{ISA} and {RUBY} walk side by side along the sandy village street. {ISA} proudly holds up one giant shaved-ice cone in one raised hand: a towering heap of rainbow-colored shaved ice, as tall as her own head and three times bigger than her friend's, in a wafer cone; it is a small, natural child's hand, with her fingers wrapped around the cone. Her other hand hangs down at her side and holds her one little cloth coin purse, limp and flat, open and empty. {RUBY} holds one small shaved-ice cone in one hand and drops a few coins into the pocket of her shorts with the other, looking at her friend with one eyebrow raised",
       "lugar": "CALLE",
       "luz": "bright morning",
       "alt": "Isa lleva un copo enorme y el monedero vacío; Ruby, un copo pequeño, se guarda el vuelto."
@@ -130,7 +130,7 @@
         "PATACON",
         "CINCO"
       ],
-      "accion": "Seen from behind, with their backs to the viewer: {NAMU}, {ISA} and {RUBY} sit side by side on the edge of the old turquoise rowboat, looking at the horizon. {PATACON} sits on the sand at the left end and {CINCO} at the right end, also looking at the sea. Nobody looks at the viewer",
+      "accion": "Seen from behind, with their backs to the viewer: {NAMU}, {ISA} and {RUBY} sit side by side inside the old turquoise rowboat, on its wooden bench, looking at the horizon. The picture is taken from the sand right behind the boat, at the height of the children's shoulders, so the near side of the boat is a tall band of turquoise planks that runs across the lower part of the picture and covers the bench and the children from the waist down: only their backs, shoulders and heads show above the edge of the boat. {PATACON} sits on the sand at the left end and {CINCO} at the right end, also looking at the sea. Nobody looks at the viewer",
       "lugar": "LA_PANGA_NOCHE",
       "alt": "Las Chispas, de espaldas en la Panga, miran las candelillas de la selva y el mar que chispea con la última luz."
     }
