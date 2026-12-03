@@ -259,7 +259,7 @@ Los personajes se citan por su ID de [personajes.md](../personajes.md). La histo
 
 ## PÁGINA 10
 
-**Viñeta 1** — Manos a la obra. Una cuerda pasa por encima de una rama del almendro. `NAMU` amarra la lata, ya rellena; `PATACON` jala la cuerda con los dientes; `ISA` dirige.
+**Viñeta 1** — Manos a la obra. Una cuerda pasa por encima de una rama del almendro. `NAMU` amarra la lata, ya rellena; `PATACON` espera sentado en la arena, mirando hacia arriba; `ISA` dirige.
 
 - ISA: ¿Y si lo de mañana lo guardamos donde el chanchito no alcanza?
 
