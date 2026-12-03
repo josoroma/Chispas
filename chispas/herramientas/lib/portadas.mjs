@@ -101,6 +101,23 @@ export function rotuloFinal(g) {
   return m ? `Continuará en «${m[1]}»` : 'Fin';
 }
 
+// El póster de un video, para el README y la portada del sitio: una ilustración a 4:3 (como los videos) con el
+// logotipo arriba y el botón de reproducir en el centro. No lleva texto: sirve en español y en inglés.
+export function planPoster(rutaIlustracion) {
+  const L = new Lienzo('poster');
+  const W = 1200;
+  const H = 900;
+  const lg = logo(L, {});
+  const ancho = 400;
+  let s = pon(lg, (W - ancho) / 2, 48, ancho / lg.ancho);
+  const cx = W / 2;
+  const cy = H / 2 + 30;
+  const r = 64;
+  s += `<circle cx="${cx}" cy="${cy}" r="${r + 7}" fill="#ffffff" opacity=".92"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="${LUMA.fondo}" opacity=".88"/>`
+    + `<path d="M${cx - 19},${cy - 29}L${cx + 33},${cy}L${cx - 19},${cy + 29}Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>`;
+  return { tipo: 'composicion', ancho: W, alto: H, densidad: 1, capas: [{ imagen: rutaIlustracion, caja: [0, 0, W, H], cubrir: true, fondo: '#fffdf6' }, { svg: L.svg(W, H, s) }] };
+}
+
 // Cartel de marca para un video (el inicio y el cierre de la promo): «Chispas by Josoroma» sobre el fondo oscuro
 // del tema Luma, y debajo lo que haga falta: un lema, un titular, un enlace en su tarjeta y un aviso.
 // Mide 1200 × 900 (4:3), como los videos. Los colores son los del modo oscuro de la guía de diseño

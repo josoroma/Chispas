@@ -97,13 +97,27 @@ export function historias() {
   });
 }
 
+// ── La promo ──────────────────────────────────────────────────────────────────
+// La promo de la serie, si ya está en YouTube. Su plan (arte/promo/video.json) dice dónde, en «youtube», y el póster
+// lo dibuja «video promo --carteles». Devuelve { id, enlace, poster } o null.
+const MARCO_VIDEO = 'https://www.youtube-nocookie.com';
+export function promoPublicada() {
+  const plan = join(ARTE, 'promo', 'video.json');
+  const poster = join(ARTE, 'promo', 'poster.png');
+  if (!existsSync(plan) || !existsSync(poster)) return null;
+  let enlace = '';
+  try { enlace = String(JSON.parse(readFileSync(plan, 'utf8')).youtube || ''); } catch { return null; }
+  const id = enlace.match(/^https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})$/)?.[1];
+  return id ? { id, enlace, poster } : null;
+}
+
 // ── Piezas comunes ───────────────────────────────────────────────────────────
-function cabeza({ titulo, descripcion, raiz }) {
+function cabeza({ titulo, descripcion, raiz, marcos = '' }) {
   return `<!doctype html>
 <html lang="es" class="dark" data-theme="dark">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self';${marcos ? ` frame-src ${marcos};` : ''} base-uri 'none'; object-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#0a0a0a">
@@ -124,7 +138,8 @@ function encabezado(raiz, salto) {
   <header class="site-header">
     <a class="marca" href="${raiz || './'}"><img src="${raiz}images/chispas-logo.webp" alt="Chispas, inicio" width="${m.w}" height="${m.h}"></a>
     <nav aria-label="Secciones">
-      <a href="${raiz}#historias">Historias</a>
+${promoPublicada() ? `      <a href="${raiz}#video">Video</a>
+` : ''}      <a href="${raiz}#historias">Historias</a>
       <a href="${raiz}#elenco">Elenco</a>
       <button class="theme-toggle" type="button" aria-label="Cambiar a modo claro">Modo claro</button>
     </nav>
@@ -338,7 +353,9 @@ export function htmlInicio(todas) {
   const grupo = join(ARTE, 'ilustraciones', 'las-chispas.png');
   const mGrupo = existsSync(grupo) ? paraWeb(grupo, join(SITIO, 'images', 'las-chispas.webp'), { ancho: 1600 }) : null;
   const primera = todas.find((x) => x.publicada);
-  let s = cabeza({ titulo: `Chispas · ${LEMA}`, descripcion: 'Isa, Ruby y Namú, con Cinco el chanchito y Patacón el perro, en Punta Candelilla, Caribe de Costa Rica. Historietas sobre tratos, ahorro y buenas ideas.', raiz });
+  const promo = promoPublicada();
+  const mPromo = promo ? paraWeb(promo.poster, join(SITIO, 'images', 'promo.webp'), { ancho: 1200 }) : null;
+  let s = cabeza({ titulo: `Chispas · ${LEMA}`, descripcion: 'Isa, Ruby y Namú, con Cinco el chanchito y Patacón el perro, en Punta Candelilla, Caribe de Costa Rica. Historietas sobre tratos, ahorro y buenas ideas.', raiz, marcos: promo ? MARCO_VIDEO : '' });
   s += encabezado(raiz, 'inicio');
   s += `  <main class="inicio" id="inicio" tabindex="-1">
     <section class="heroe">
@@ -347,7 +364,18 @@ export function htmlInicio(todas) {
         <p>Isa, Ruby y Namú viven en Punta Candelilla, en el Caribe de Costa Rica, donde el mar y la selva comparten la misma calle. Con ellos andan Cinco, el chanchito, y Patacón, el perro. En cada historia se les ocurre algo: un trato, un ahorro, un negocio.</p>
 ${primera ? `        <p><a class="boton" href="historias/${primera.carpeta}/">Leer el n.º ${primera.g.numero}</a></p>\n` : ''}      </div>
 ${mGrupo ? `      <figure>${img('images/las-chispas.webp', 'Namú, Patacón, Isa, Cinco y Ruby en la playa al atardecer, junto a una panga turquesa varada.', mGrupo)}</figure>\n` : ''}    </section>
-    <section aria-labelledby="historias">
+${promo ? `    <section class="promo" aria-labelledby="video">
+      <h2 id="video">La serie en un minuto</h2>
+      <div class="cine">
+        <a class="video" href="${promo.enlace}" data-youtube="${promo.id}" data-titulo="Chispas: la serie en un minuto">${img('images/promo.webp', 'Ver el video: Isa, Ruby y Namú comparten un copo en un tronco, en la playa.', mPromo, ' loading="lazy"')}</a>
+        <div>
+          <p>Doce historietas para aprender a cooperar en paz: ponerse de acuerdo, cumplir la palabra, trabajar en equipo, ayudar cuando hace falta y competir sin pelear.</p>
+          <p class="nota">Muy pronto, cada historieta será un video en nuestro canal de YouTube.</p>
+          <p><a class="boton suave" href="${promo.enlace}">Verlo en YouTube</a></p>
+        </div>
+      </div>
+    </section>
+` : ''}    <section aria-labelledby="historias">
       <h2 id="historias">Historias</h2>
       <ol class="estante">
 `;

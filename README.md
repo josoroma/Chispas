@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://josoroma.github.io/Chispas/"><b>Read it</b></a> ·
+  <a href="https://www.youtube.com/watch?v=PSr5P58LAvY">Watch the trailer</a> ·
   <a href="https://josoroma.github.io/Chispas/historias/01-un-cinco-y-trato-hecho/">Episode 1</a> ·
   <a href="https://josoroma.github.io/Chispas/#elenco">Meet the cast</a> ·
   <a href="chispas/personajes.md">Series bible</a>
@@ -18,6 +19,12 @@
 
 <p align="center">
   <img src="chispas/arte/ilustraciones/las-chispas.png" alt="Namú, Patacón, Isa, Cinco and Ruby on the beach at sunset, next to an old turquoise rowboat" width="860">
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=PSr5P58LAvY"><img src="chispas/arte/promo/poster.png" alt="Watch the Chispas trailer on YouTube: Ruby, Isa and Namú share a cup of shaved ice on a driftwood log" width="560"></a><br>
+  <a href="https://www.youtube.com/watch?v=PSr5P58LAvY"><b>▶ Watch the one-minute trailer</b></a> (in Spanish)<br>
+  <sub>Twelve stories about learning to cooperate in peace. Soon, every episode becomes a video on YouTube.</sub>
 </p>
 
 ## TL;DR

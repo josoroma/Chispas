@@ -4,6 +4,8 @@
   "resolucion": "720p",
   "proporcion": "4:3",
   "audio": true,
+  "youtube": "https://www.youtube.com/watch?v=PSr5P58LAvY",
+  "poster": "2/p6.v5",
   "carteles": [
     {
       "id": "cartel-inicio",

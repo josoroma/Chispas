@@ -46,3 +46,21 @@ if (indice) {
   }, { passive: true });
   marca();
 }
+
+// El video: sin JavaScript, el póster es un enlace a YouTube. Con JavaScript se ve aquí mismo, y el reproductor
+// se pide solo cuando la persona lo toca: hasta entonces la página no le pide nada a YouTube.
+for (const enlace of document.querySelectorAll('a[data-youtube]')) {
+  enlace.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;   // «abrir en otra pestaña» sigue siendo un enlace
+    e.preventDefault();
+    const marco = document.createElement('iframe');
+    marco.className = 'video';
+    marco.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(enlace.dataset.youtube)}?autoplay=1&rel=0`;
+    marco.title = enlace.dataset.titulo || 'Video de Chispas';
+    marco.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    marco.referrerPolicy = 'strict-origin-when-cross-origin';
+    marco.allowFullscreen = true;
+    enlace.replaceWith(marco);
+    marco.focus();
+  });
+}

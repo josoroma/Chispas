@@ -17,7 +17,7 @@ import { renderiza, navegador } from './tres/render.mjs';
 import { ESTILOS, promptPersonaje, promptGrupo, NOTA_REFERENCIA, promptSDXL, LORA_STORYBOOK } from './estilos.mjs';
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { leePlan, validaPlan, trabajosDePintura, nuevoPlan, rutaPlan, carpetaArte } from './lib/plan.mjs';
-import { planPortada, planFinal, rotuloFinal, planCartelMarca } from './lib/portadas.mjs';
+import { planPortada, planFinal, rotuloFinal, planCartelMarca, planPoster } from './lib/portadas.mjs';
 import { escribeSitio, estado, SITIO, REPO } from './lib/sitio.mjs';
 import { validaAlmas, rutaAlma, leeAlma, slugDe } from './lib/almas.mjs';
 import { leeVideo, validaVideo, nuevoVideo, rutaVideo, presupuesto, filma, monta, hoja, rutaToma, rutaHoja, promptToma, recorteDe, contextoPromo, seFilma, CARPETA_PROMO } from './lib/video.mjs';
@@ -308,7 +308,14 @@ async function principal() {
       if (o.carteles) {
         // Los carteles de marca de la promo («Chispas by Josoroma»): se dibujan aquí, no los filma nadie.
         if (!g.promo) throw new Error('Los carteles de marca son de la promo; la portada y el final de una historia los arma «publicar».');
-        const armar = (leeVideo(g).carteles || []).map((c) => ({ ...planCartelMarca(c), salida: join(CARPETA_PROMO, `${c.id}.png`) }));
+        const promo = leeVideo(g);
+        const armar = (promo.carteles || []).map((c) => ({ ...planCartelMarca(c), salida: join(CARPETA_PROMO, `${c.id}.png`) }));
+        // El póster (README y portada del sitio): la ilustración que diga «poster», con el logotipo y el botón de reproducir.
+        if (promo.poster) {
+          const il = plan.ilustraciones.find((i) => i.en === promo.poster);
+          if (!il || !existsSync(il.ruta)) throw new Error(`El «poster» de la promo («${promo.poster}») no es una ilustración pintada de una historia publicada.`);
+          armar.push({ ...planPoster(il.ruta), salida: join(CARPETA_PROMO, 'poster.png') });
+        }
         if (!armar.length) throw new Error('El plan de la promo no tiene «carteles».');
         await renderiza(armar, { espera: 120000 });
         for (const a of armar) console.log(`✓ ${aqui(a.salida)}`);

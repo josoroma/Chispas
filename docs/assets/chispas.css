@@ -198,6 +198,13 @@ strong { color: var(--foreground); font-weight: 650; }
 .heroe figure { margin: 0; }
 .heroe figure img { border-radius: var(--radius-4xl); border: 1px solid var(--border); box-shadow: var(--shadow-soft); background: var(--papel); }
 .inicio h2 { margin: 0 0 1.5rem; padding-top: 1.75rem; border-top: 1px solid var(--border); font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 650; }
+/* El video de la serie: un póster propio que enlaza a YouTube; al tocarlo, chispas.js lo cambia por el reproductor. */
+.cine { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 3rem; align-items: center; margin-bottom: 4rem; }
+.video { display: block; width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--border); border-radius: var(--radius-4xl); overflow: hidden; background: var(--papel); box-shadow: var(--shadow-soft); }
+.video img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+a.video:hover img, a.video:focus-visible img { transform: scale(1.02); }
+iframe.video { background: #000; }
+@media (prefers-reduced-motion: reduce) { .video img { transition: none; } }
 .estante { list-style: none; padding: 0; margin: 0 0 4rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1.5rem; }
 .tomo { display: flex; flex-direction: column; height: 100%; color: var(--card-foreground); background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-3xl); box-shadow: var(--shadow-soft); overflow: hidden; text-decoration: none; }
 a.tomo:hover { border-color: var(--ring); }
@@ -263,10 +270,10 @@ a.tomo:hover { border-color: var(--ring); }
   .contents { position: static; max-height: none; padding: 1rem; margin-bottom: 2rem; }
   .contents ol { columns: 2; column-gap: 1rem; }
   .contents li { break-inside: avoid; }
-  .portada, .heroe, .persona { grid-template-columns: 1fr; gap: 1.5rem; }
+  .portada, .heroe, .persona, .cine { grid-template-columns: 1fr; gap: 1.5rem; }
   .portada-imagen, .persona figure { max-width: 22rem; }
   .inicio { padding: 1.5rem 1rem; }
-  .lamina img, .heroe figure img { border-radius: var(--radius-2xl); }
+  .lamina img, .heroe figure img, .video { border-radius: var(--radius-2xl); }
   .site-footer { padding: 1.25rem 1rem 2rem; }
   .avatar { width: 2.2rem; height: 2.2rem; }
   .globo.sin-avatar { padding-left: 2.9rem; }

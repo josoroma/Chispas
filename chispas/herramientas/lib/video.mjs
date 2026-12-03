@@ -165,6 +165,7 @@ function nombra(texto) {
 }
 
 // Devuelve [{ nivel: 'error' | 'aviso', msg }].
+const YOUTUBE = /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/;
 export function validaVideo(g, plan, v) {
   const r = [];
   const error = (msg) => r.push({ nivel: 'error', msg });
@@ -172,6 +173,9 @@ export function validaVideo(g, plan, v) {
   if (!RESOLUCIONES.includes(v.resolucion)) error(`«resolucion» debe ser una de ${RESOLUCIONES.join(', ')} (es «${v.resolucion}»).`);
   if (!PROPORCIONES.includes(v.proporcion)) error(`«proporcion» debe ser una de ${PROPORCIONES.join(', ')} (es «${v.proporcion}»).`);
   if (!v.tomas.length) error('El plan no tiene tomas.');
+  // Dónde quedó publicado el video y de qué ilustración sale su póster (hoy los usa la promo: README y portada del sitio).
+  if (v.youtube !== undefined && !YOUTUBE.test(String(v.youtube))) error('«youtube» es la dirección del video ya subido, así: https://www.youtube.com/watch?v=XXXXXXXXXXX.');
+  if (v.poster !== undefined && !plan.ilustraciones.some((i) => i.en === v.poster)) error(`«poster»: «${v.poster}» no es una ilustración del plan${g.promo ? ' de ninguna historia publicada (se escribe «2/p6.v5»)' : ''}.`);
   const guion = dichos(g);
   const vistos = new Set();
   // Lo que se dice: quién puede hablar, con qué voz, y que el texto esté en el guion tal cual.
